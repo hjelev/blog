@@ -2,6 +2,7 @@
 layout: default
 ---
 <article class="post prose">
+  {%- if page.hero and page.categories contains "gaming" %}{% include game_hero.html %}{% endif %}
   {%- assign img_parts = content | split: '<img ' -%}
   {%- for part in img_parts -%}
     {%- if forloop.index == 1 -%}{{ part }}{%- elsif forloop.index == 2 -%}<img {{ part }}{%- else -%}<img loading="lazy" decoding="async" {{ part }}{%- endif -%}

@@ -6,9 +6,13 @@ description: "Steam Machine ($1,049) vs Steam Deck OLED ($789) in late 2026: spe
 seo_title: "Steam Machine vs Steam Deck (2026): Specs, Price, Which to Buy"
 image: /static/img/og/steam-machine-vs-deck-header.png
 thumbnail: /static/img/steam-machine-vs-deck-header.svg
+hero:
+  kicker: "SteamOS · Hardware"
+  title: ["Steam Machine", "vs Steam Deck"]
+  sub: "Specs, prices and who should buy which, now the waitlist is gone"
+  chip: "$1,049 vs $789 at 512 GB"
+  shots: [spelunky, steamworld-dig-2, retro-city-rampage-dx, banished, hammerwatch, 20-minutes-till-dawn, risk-of-rain-2013, door-kickers-action-squad, super-arcade-racing, vagante, bleed, realm-grinder]
 ---
-
-![Steam Machine vs Steam Deck: $1,049 vs $789 at 512 GB, compared on specs, price and who should buy which](/static/img/steam-machine-vs-deck-header.svg){: width="1000" height="360"}
 
 On 19 November Valve stopped taking Steam Machine waitlist signups. The 512 GB model can now be bought outright while stock lasts, and Valve has warned that prices may rise again because memory and storage keep getting more expensive. Meanwhile the Steam Deck costs far more than it did a year ago.
 

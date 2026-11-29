@@ -6,9 +6,13 @@ description: "The 20 smallest pixel-art games in my Steam library that I've play
 seo_title: "20 Small Pixel-Art Steam Games Under 170 MB (Steam Deck Friendly)"
 image: /static/img/og/small-pixel-games-header.png
 thumbnail: /static/img/small-pixel-games-header.svg
+hero:
+  kicker: "Gaming · Pixel art"
+  title: ["20 tiny pixel", "games I played"]
+  sub: "The smallest pixel-art games in my library, all 163 MB or less"
+  chip: "1.9 GB total · ~255 h"
+  shots: [retro-city-rampage-dx, bleed, 1001-spikes, relic-hunters-zero-remix, full-bore, caveblazers, door-kickers-action-squad, aqua-kitty-milk-mine-defender, deaths-hangover, dungeon-souls, you-have-to-win-the-game, reprisal-universe]
 ---
-
-![20 tiny pixel-art Steam games I have played for over an hour, each 163 MB or smaller, 1.9 GB in total](/static/img/small-pixel-games-header.svg){: width="1000" height="360"}
 
 In [my last post]({% post_url 2026-11-29-steam-games-under-300mb %}) I listed the 20 games I've played most that install in under 300 MB. That list turned out to be mostly pixel art, so this time I went straight for it: the **20 smallest pixel-art games in my library that I've played for more than an hour**.
 

@@ -6,9 +6,13 @@ description: "The 20 most-played games in my Steam library that install in under
 seo_title: "20 Small Steam Games Under 300 MB Worth Playing (Steam Deck Friendly)"
 image: /static/img/og/small-steam-games-header.png
 thumbnail: /static/img/small-steam-games-header.svg
+hero:
+  kicker: "Gaming · Steam library"
+  title: ["20 small games,", "480 hours"]
+  sub: "The most-played games in my Steam library that install in under 300 MB"
+  chip: "2.7 GB total · ~480 h"
+  shots: [banished, spelunky, risk-of-rain-2013, steamworld-dig-2, hammerwatch, vagante, unepic, steamworld-dig, megapolis, jetsnguns-gold, rampage-knights, super-house-of-dead-ninjas]
 ---
-
-![20 small Steam games, 480 hours: the most-played games in my library that each install in under 300 MB, 2.7 GB in total](/static/img/small-steam-games-header.svg){: width="1000" height="360"}
 
 A new AAA game wants 100–150 GB. That's a big chunk of a 512 GB Steam Deck, and a long download on a slow connection. So I went through my own Steam library to see which games are small, and which of those I keep coming back to.
 

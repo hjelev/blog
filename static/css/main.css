@@ -793,3 +793,122 @@ kbd {
   :root:not([data-theme="light"]) img.invert-dark { filter: invert(1); }
   :root:not([data-theme="light"]) img.light-bg { background: #f7f9f8; padding: 0.75rem; border-radius: 8px; }
 }
+
+/* ==========================================================================
+   Gaming post hero: dark card, text left, tilted columns of game screenshots
+   scrolling behind a fade on the right. Always dark, like the SVG headers.
+   ========================================================================== */
+.game-hero {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1000 / 360;
+  min-height: 15rem;
+  margin: 0 0 1.75rem;
+  border-radius: 14px;
+  background: var(--housing);
+  color: #fff;
+  isolation: isolate;
+}
+.game-hero__wall {
+  position: absolute;
+  inset: -30% -8% -30% 34%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+  transform: rotate(-9deg);
+  z-index: 0;
+}
+.game-hero__col { overflow: hidden; }
+.game-hero__track {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  animation: game-hero-up 38s linear infinite;
+  will-change: transform;
+}
+.game-hero__col--2 .game-hero__track { animation-name: game-hero-down; animation-duration: 46s; }
+.game-hero__col--3 .game-hero__track { animation-duration: 32s; }
+.prose .game-hero__track img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+/* Each track holds its shots three times; a third (plus a third of a gap) lands on the next copy. */
+@keyframes game-hero-up {
+  from { transform: translateY(0); }
+  to { transform: translateY(calc(-100% / 3 - 0.2rem)); }
+}
+@keyframes game-hero-down {
+  from { transform: translateY(calc(-100% / 3 - 0.2rem)); }
+  to { transform: translateY(0); }
+}
+.game-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, var(--housing) 0%, var(--housing) 36%, rgba(20, 22, 27, 0.82) 50%, rgba(20, 22, 27, 0.15) 78%, rgba(20, 22, 27, 0.05) 100%),
+    linear-gradient(0deg, rgba(20, 22, 27, 0.55), transparent 30%, transparent 70%, rgba(20, 22, 27, 0.55));
+}
+.game-hero__text {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  max-width: 56%;
+  padding: 1.5rem 0 1.5rem 6%;
+}
+.prose :where(.game-hero__text) p { margin: 0; }
+.game-hero__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.prose .game-hero__title {
+  margin-top: 0.45rem;
+  font-size: clamp(1.45rem, 3.6vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: #fff;
+}
+.game-hero__title span { display: block; }
+.prose .game-hero__sub {
+  margin-top: 0.7rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: #9aa3b2;
+}
+.prose .game-hero__chip {
+  align-self: flex-start;
+  margin-top: 0.9rem;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid #343946;
+  border-radius: 999px;
+  background: #1e222b;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #6aa7ff;
+}
+@media (max-width: 640px) {
+  .game-hero { aspect-ratio: auto; min-height: 15rem; }
+  .game-hero__wall { inset: -20% -15% -20% 10%; }
+  .game-hero::before {
+    background: linear-gradient(90deg, rgba(20, 22, 27, 0.95) 0%, rgba(20, 22, 27, 0.85) 55%, rgba(20, 22, 27, 0.45) 100%);
+  }
+  .game-hero__text { max-width: none; padding: 1.5rem 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-hero__track { animation: none; }
+}

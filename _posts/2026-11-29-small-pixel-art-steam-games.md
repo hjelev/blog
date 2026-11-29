@@ -1,7 +1,7 @@
 ---
 title: "20 Tiny Pixel-Art Steam Games I've Actually Played, All Under 170 MB"
 date: 2026-11-29
-categories: [linux]
+categories: [gaming, linux]
 description: "The 20 smallest pixel-art games in my Steam library that I've played for more than an hour, sorted by playtime: Risk of Rain, Caveblazers, Retro City Rampage and more."
 seo_title: "20 Small Pixel-Art Steam Games Under 170 MB (Steam Deck Friendly)"
 image: /static/img/og/small-pixel-games-header.png

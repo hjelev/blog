@@ -1,7 +1,7 @@
 ---
 title: "Steam Machine vs Steam Deck: Which SteamOS Box to Buy Now the Waitlist Is Gone"
 date: 2026-11-29
-categories: [linux]
+categories: [gaming, linux]
 description: "Steam Machine ($1,049) vs Steam Deck OLED ($789) in late 2026: specs, what Valve's 6x claim means in games, memory, ports, upgrades, and who should buy which."
 seo_title: "Steam Machine vs Steam Deck (2026): Specs, Price, Which to Buy"
 image: /static/img/og/steam-machine-vs-deck-header.png

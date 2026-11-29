@@ -1,6 +1,7 @@
 # Display names for category slugs (fallback: the slug itself)
 ai: AI
 cli: CLI
+gaming: Gaming
 linux: Linux
 macos: macOS
 python: Python

@@ -44,7 +44,7 @@ Steam Deck ratings and prices come from the Steam store. Prices are regular US p
 
 A survival game set in a Viking afterlife, for 1 to 10 players. You start with nothing in a peaceful meadow, then gather wood and stone, build a base, and work your way through more dangerous biomes: dark forests, swamps, mountains and plains, each with its own boss. Beating a boss unlocks the materials for the next tier of gear. The building system is the best part. Sturdy longhouses need proper supports, and fires need a roof with a gap for the smoke. Iron Gate, a small Swedish studio, released it in early access in February 2021, and it reached 1.0 in September 2026. It's my most-played game by a wide margin.
 
-**Iron Gate, 2021** · Steam Deck: Verified · native Linux · $29.99
+**Iron Gate, 2021** · Steam Deck: Verified · native Linux · $29.99 · [Steam page](https://store.steampowered.com/app/892970/){: rel="nofollow"}
 
 ## 2. Grim Dawn — 352 hours
 
@@ -52,7 +52,7 @@ A survival game set in a Viking afterlife, for 1 to 10 players. You start with n
 
 An action RPG in the style of Diablo, from Crate Entertainment, a studio founded by people from the team behind Titan Quest. The world of Cairn has been nearly wiped out by two rival otherworldly forces, and humanity is down to a few walled towns. Its best idea is the class system: you pick two of the available masteries and combine them, so a soldier can also be an occultist. On top of that there's a star map of devotion constellations that adds even more build options. It's the one game on this list I haven't opened since 2022.
 
-**Crate Entertainment, 2016** · Steam Deck: Playable · Windows only · $24.99
+**Crate Entertainment, 2016** · Steam Deck: Playable · Windows only · $24.99 · [Steam page](https://store.steampowered.com/app/219990/){: rel="nofollow"}
 
 ## 3. The Witcher 3: Wild Hunt — 288 hours
 
@@ -60,7 +60,7 @@ An action RPG in the style of Diablo, from Crate Entertainment, a studio founded
 
 You play Geralt of Rivia, a monster hunter for hire, looking for his adopted daughter Ciri while the Wild Hunt chases her. It's a huge open world, but what people remember are the quests: even small side jobs often turn into proper stories with hard choices. The two expansions, Hearts of Stone and Blood and Wine, are almost games of their own, and Gwent, the card game inside the game, has its own fans. After a free next-gen update in 2022, Steam now lists it as "The Witcher 3: Wild Hunt — Remastered".
 
-**CD Projekt Red, 2015** · Steam Deck: Verified · Windows only · $49.99
+**CD Projekt Red, 2015** · Steam Deck: Verified · Windows only · $49.99 · [Steam page](https://store.steampowered.com/app/292030/){: rel="nofollow"}
 
 ## 4. Assassin's Creed IV Black Flag — 219 hours
 
@@ -68,7 +68,7 @@ You play Geralt of Rivia, a monster hunter for hire, looking for his adopted dau
 
 The pirate one. You play Edward Kenway, a privateer turned pirate in the Caribbean in the early 1700s, who gets pulled into the war between the Assassins and the Templars. The assassin parts are standard for the series. The ship is what makes it special: you sail your own ship, the Jackdaw, between islands, attack and board other ships, dive for wrecks and upgrade your fleet. Your crew sings sea shanties while you sail. It's the game I played most recently, today.
 
-**Ubisoft Montreal, 2013** · Steam Deck: Playable · Windows only · $39.99
+**Ubisoft Montreal, 2013** · Steam Deck: Playable · Windows only · $39.99 · [Steam page](https://store.steampowered.com/app/242050/){: rel="nofollow"}
 
 ## 5. Diablo IV — 210 hours
 
@@ -76,7 +76,7 @@ The pirate one. You play Edward Kenway, a privateer turned pirate in the Caribbe
 
 Blizzard's return to darker Diablo, with Lilith, daughter of Hatred, as the villain. The world of Sanctuary is now one big open map that you share with other players, with dungeons, world bosses and strongholds to clear. After the campaign, the game runs on seasons: every few months there's a new theme, new mechanics and a fresh character to level. It came to Steam in October 2023, a few months after the Battle.net launch, and it still needs a Battle.net account.
 
-**Blizzard Entertainment, 2023** · Steam Deck: Verified · Windows only · $49.99
+**Blizzard Entertainment, 2023** · Steam Deck: Verified · Windows only · $49.99 · [Steam page](https://store.steampowered.com/app/2344520/){: rel="nofollow"}
 
 ## 6. Planet Centauri — 199 hours
 
@@ -84,7 +84,7 @@ Blizzard's return to darker Diablo, with Lilith, daughter of Hatred, as the vill
 
 A 2D pixel-art sandbox in the spirit of Terraria, from Permadeath, a small French studio. You land on an alien planet, dig, build and fight, but you can also capture and tame the monsters you meet, build a village and use them to defend it. There's also magic, crafting and plenty of dungeons to explore, alone or in co-op. It spent years in early access before its 1.0 release in December 2024. It's the least-known game on this list.
 
-**Permadeath, 2024** · Steam Deck: Playable · native Linux · $14.99
+**Permadeath, 2024** · Steam Deck: Playable · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/385380/){: rel="nofollow"}
 
 ## 7. Assassin's Creed Odyssey — 196 hours
 
@@ -92,7 +92,7 @@ A 2D pixel-art sandbox in the spirit of Terraria, from Permadeath, a small Frenc
 
 Ancient Greece during the Peloponnesian War, with you as Kassandra or Alexios, a mercenary from Sparta. It's Assassin's Creed turned into a full RPG, with levels, gear, dialogue choices and multiple endings. The map is enormous: the Greek mainland and dozens of islands, with naval combat taken from Black Flag. This is the only game on the list I've played almost entirely on the Steam Deck: 185 of my 196 hours. It's a good fit, because you can play it in short sessions.
 
-**Ubisoft Quebec, 2018** · Steam Deck: Playable · Windows only · $59.99
+**Ubisoft Quebec, 2018** · Steam Deck: Playable · Windows only · $59.99 · [Steam page](https://store.steampowered.com/app/812140/){: rel="nofollow"}
 
 ## 8. Stardew Valley — 195 hours
 
@@ -100,7 +100,7 @@ Ancient Greece during the Peloponnesian War, with you as Kassandra or Alexios, a
 
 You inherit your grandfather's overgrown farm and move to Pelican Town to start over. You plant crops, raise animals, fish, mine, and get to know the people in town, one of whom you can marry. There's no real way to lose, and that's the point. One person, Eric Barone (ConcernedApe), made the whole game, and he's kept adding free content for years, including co-op. Along with Banished in my small-games post, it's proof that one person can make a game people play for hundreds of hours.
 
-**ConcernedApe, 2016** · Steam Deck: Verified · native Linux · $14.99
+**ConcernedApe, 2016** · Steam Deck: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/413150/){: rel="nofollow"}
 
 ## 9. No Man's Sky — 170 hours
 
@@ -108,7 +108,7 @@ You inherit your grandfather's overgrown farm and move to Pelican Town to start 
 
 An exploration and survival game set in a procedurally generated universe with more planets than anyone could ever visit. You fly between star systems, land on planets, scan creatures, mine resources and build bases. It had one of the worst launches in gaming in 2016, because many promised features were missing. Hello Games then spent the next decade adding them in free updates: multiplayer, base building, freighters, settlements and much more. It's one of the best comeback stories in gaming.
 
-**Hello Games, 2016** · Steam Deck: Verified · Windows only · $59.99
+**Hello Games, 2016** · Steam Deck: Verified · Windows only · $59.99 · [Steam page](https://store.steampowered.com/app/275850/){: rel="nofollow"}
 
 ## 10. Far Cry 5 — 129 hours
 
@@ -116,22 +116,22 @@ An exploration and survival game set in a procedurally generated universe with m
 
 An open-world shooter set in Hope County, a fictional part of rural Montana taken over by a doomsday cult called Eden's Gate and its leader, Joseph Seed. You free the county one area at a time, with help from local resistance fighters and animal companions like Boomer the dog. The whole campaign can be played in two-player co-op. I haven't played it since 2023.
 
-**Ubisoft Montreal, 2018** · Steam Deck: Playable · Windows only · $59.99
+**Ubisoft Montreal, 2018** · Steam Deck: Playable · Windows only · $59.99 · [Steam page](https://store.steampowered.com/app/552520/){: rel="nofollow"}
 
 ## All 10 at a glance
 
 | # | Game | Released | Last played | Steam Deck | Native Linux | Price |
 |---|---|---|---|---|---|---:|
-| 1 | Valheim | 2021 | Oct 2026 | Verified | yes | $29.99 |
-| 2 | Grim Dawn | 2016 | Sep 2022 | Playable | no | $24.99 |
-| 3 | The Witcher 3 | 2015 | Oct 2026 | Verified | no | $49.99 |
-| 4 | AC IV Black Flag | 2013 | Nov 2026 | Playable | no | $39.99 |
-| 5 | Diablo IV | 2023 | Sep 2026 | Verified | no | $49.99 |
-| 6 | Planet Centauri | 2024 | Nov 2025 | Playable | yes | $14.99 |
-| 7 | AC Odyssey | 2018 | Oct 2026 | Playable | no | $59.99 |
-| 8 | Stardew Valley | 2016 | Mar 2025 | Verified | yes | $14.99 |
-| 9 | No Man's Sky | 2016 | Aug 2026 | Verified | no | $59.99 |
-| 10 | Far Cry 5 | 2018 | May 2023 | Playable | no | $59.99 |
+| 1 | [Valheim](https://store.steampowered.com/app/892970/){: rel="nofollow"} | 2021 | Oct 2026 | Verified | yes | $29.99 |
+| 2 | [Grim Dawn](https://store.steampowered.com/app/219990/){: rel="nofollow"} | 2016 | Sep 2022 | Playable | no | $24.99 |
+| 3 | [The Witcher 3](https://store.steampowered.com/app/292030/){: rel="nofollow"} | 2015 | Oct 2026 | Verified | no | $49.99 |
+| 4 | [AC IV Black Flag](https://store.steampowered.com/app/242050/){: rel="nofollow"} | 2013 | Nov 2026 | Playable | no | $39.99 |
+| 5 | [Diablo IV](https://store.steampowered.com/app/2344520/){: rel="nofollow"} | 2023 | Sep 2026 | Verified | no | $49.99 |
+| 6 | [Planet Centauri](https://store.steampowered.com/app/385380/){: rel="nofollow"} | 2024 | Nov 2025 | Playable | yes | $14.99 |
+| 7 | [AC Odyssey](https://store.steampowered.com/app/812140/){: rel="nofollow"} | 2018 | Oct 2026 | Playable | no | $59.99 |
+| 8 | [Stardew Valley](https://store.steampowered.com/app/413150/){: rel="nofollow"} | 2016 | Mar 2025 | Verified | yes | $14.99 |
+| 9 | [No Man's Sky](https://store.steampowered.com/app/275850/){: rel="nofollow"} | 2016 | Aug 2026 | Verified | no | $59.99 |
+| 10 | [Far Cry 5](https://store.steampowered.com/app/552520/){: rel="nofollow"} | 2018 | May 2023 | Playable | no | $59.99 |
 
 "Native Linux" means Steam lists a Linux build. The rest run through Proton on a Steam Deck or Linux desktop. Valheim's year is its early access launch, and Planet Centauri's is its 1.0 release.
 

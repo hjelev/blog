@@ -38,7 +38,7 @@ So the sizes are close to what Steam shows, but not always exact. Expansions tha
 
 A city builder where the enemy is winter, not an army. You start with a few families and a cart of supplies, and you have to keep them fed, warm and clothed. Your villagers are your only resource: they age, have children and die, and if you grow too fast you run out of food or firewood. One person, Luke Hodorowicz, made the whole game, and it only needs 182 MB. It's also the one I've played the most by a wide margin.
 
-**182 MB** · Shining Rock Software, 2014 · Steam Deck: Playable · Windows only · $19.99
+**182 MB** · Shining Rock Software, 2014 · Steam Deck: Playable · Windows only · $19.99 · [Steam page](https://store.steampowered.com/app/242920/){: rel="nofollow"}
 
 ## 2. Unepic — 48.6 hours
 
@@ -46,7 +46,7 @@ A city builder where the enemy is winter, not an army. You start with a few fami
 
 Daniel is a regular guy in the middle of a tabletop RPG session who gets teleported into a castle. He's sure it's a dream, so he makes jokes about it the whole time. Underneath the jokes there's a real RPG: a large castle to explore in the style of a Metroidvania, a proper skill tree, lots of spells and loot, and online co-op. It's long for its size.
 
-**251 MB** · Francisco Téllez de Meneses, 2014 · Steam Deck: Playable · native Linux · $12.99
+**251 MB** · Francisco Téllez de Meneses, 2014 · Steam Deck: Playable · native Linux · $12.99 · [Steam page](https://store.steampowered.com/app/233980/){: rel="nofollow"}
 
 ## 3. Risk of Rain (2013) — 46.1 hours
 
@@ -54,7 +54,7 @@ Daniel is a regular guy in the middle of a tabletop RPG session who gets telepor
 
 The original 2D Risk of Rain, the one that led to the 3D Risk of Rain 2. The clock is the main enemy: the longer you take, the harder the game gets. So you have to choose between exploring for more items and pushing on to the teleporter. Items stack, and by the end of a good run your screen is a mess of missiles and lightning. The whole game is 96 MB. Hopoo later remade it as Risk of Rain Returns, which is why this version now has "(2013)" in its name.
 
-**96 MB** · Hopoo Games, 2013 · Steam Deck: Playable · native Linux · $9.99
+**96 MB** · Hopoo Games, 2013 · Steam Deck: Playable · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/248820/){: rel="nofollow"}
 
 ## 4. Platformines — 36.1 hours
 
@@ -62,7 +62,7 @@ The original 2D Risk of Rain, the one that led to the 3D Risk of Rain 2. The clo
 
 A 16-bit platformer set in a big underground world, mixed with shooting and RPG elements. You explore, collect loot, upgrade weapons and dig deeper. It's the cheapest game on this list at $0.99, and I got 36 hours out of it.
 
-**118 MB** · Magiko Gaming, 2014 · Steam Deck: not tested · Windows only · $0.99
+**118 MB** · Magiko Gaming, 2014 · Steam Deck: not tested · Windows only · $0.99 · [Steam page](https://store.steampowered.com/app/264540/){: rel="nofollow"}
 
 ## 5. Rampage Knights — 34.6 hours
 
@@ -70,7 +70,7 @@ A 16-bit platformer set in a big underground world, mixed with shooting and RPG 
 
 A beat 'em up crossed with a roguelike dungeon crawler. Every run is a new set of randomly generated rooms with enemies, traps, bosses and loot. You can play it alone, but it's best in co-op with a friend, locally or online. It's from Rake in Grass, the Czech studio that also made Jets'n'Guns (number 13 below).
 
-**154 MB** · Rake in Grass, 2015 · Steam Deck: Playable · Windows only · $12.99
+**154 MB** · Rake in Grass, 2015 · Steam Deck: Playable · Windows only · $12.99 · [Steam page](https://store.steampowered.com/app/314410/){: rel="nofollow"}
 
 ## 6. Caveblazers — 31.5 hours
 
@@ -78,7 +78,7 @@ A beat 'em up crossed with a roguelike dungeon crawler. Every run is a new set o
 
 A roguelike platformer that's hard and punishing. You go down into a cave, fighting orcs and goblins with whatever weapons and magic items you find, and you meet bosses along the way. Every run is different, deaths are permanent, and it supports local co-op.
 
-**115 MB** · Deadpan Games, 2017 · Steam Deck: Verified · Windows only · $9.99
+**115 MB** · Deadpan Games, 2017 · Steam Deck: Verified · Windows only · $9.99 · [Steam page](https://store.steampowered.com/app/452060/){: rel="nofollow"}
 
 ## 7. Dungeon Souls — 29.9 hours
 
@@ -86,7 +86,7 @@ A roguelike platformer that's hard and punishing. You go down into a cave, fight
 
 A top-down roguelike dungeon crawler that openly lists its influences: Nuclear Throne, Risk of Rain and Overture. Each floor is randomly generated and you have to find and activate the beacons on it while monsters keep spawning, then get to the exit. Every class plays differently, and the screen fills with effects fast.
 
-**87 MB** · Lamina Studios, 2016 · Steam Deck: Playable · native Linux · $12.99
+**87 MB** · Lamina Studios, 2016 · Steam Deck: Playable · native Linux · $12.99 · [Steam page](https://store.steampowered.com/app/383230/){: rel="nofollow"}
 
 ## 8. Iron Fisticle — 20.0 hours
 
@@ -94,7 +94,7 @@ A top-down roguelike dungeon crawler that openly lists its influences: Nuclear T
 
 An arcade arena shooter in the style of Gauntlet and Robotron. You clear rooms full of enemies, pick up power-ups and keep your combo going. It's quick to start and good for short sessions, alone or with a second player.
 
-**80 MB** · Confused Pelican, 2014 · Steam Deck: Verified · Windows only · $8.99
+**80 MB** · Confused Pelican, 2014 · Steam Deck: Verified · Windows only · $8.99 · [Steam page](https://store.steampowered.com/app/306700/){: rel="nofollow"}
 
 ## 9. Super House of Dead Ninjas — 16.1 hours
 
@@ -102,7 +102,7 @@ An arcade arena shooter in the style of Gauntlet and Robotron. You clear rooms f
 
 You go down a tower, floor after floor, with a 30-second timer that only refills when you kill enemies. That keeps you moving fast, and it's easy to fall into a trap. You unlock new weapons, magic and bombs as you go. Adult Swim Games published it.
 
-**86 MB** · Megadev, 2013 · Steam Deck: Playable · Windows only · $19.99
+**86 MB** · Megadev, 2013 · Steam Deck: Playable · Windows only · $19.99 · [Steam page](https://store.steampowered.com/app/224820/){: rel="nofollow"}
 
 ## 10. 20 Minutes Till Dawn — 16.0 hours
 
@@ -110,7 +110,7 @@ You go down a tower, floor after floor, with a 30-second timer that only refills
 
 A survivors-like roguelite: endless waves of Lovecraftian monsters come at you, and you have to survive for 20 minutes. Unlike Vampire Survivors you aim and shoot yourself, and you build your run by choosing upgrades that work together. One run is 20 minutes, which makes it a good Steam Deck game.
 
-**133 MB** · flanne, 2023 · Steam Deck: Verified · Windows and macOS · $4.99
+**133 MB** · flanne, 2023 · Steam Deck: Verified · Windows and macOS · $4.99 · [Steam page](https://store.steampowered.com/app/1966900/){: rel="nofollow"}
 
 ## 11. Hammerwatch — 15.7 hours
 
@@ -118,7 +118,7 @@ A survivors-like roguelite: endless waves of Lovecraftian monsters come at you, 
 
 A pixel-art hack-and-slash that plays like Gauntlet. You fight your way up through Castle Hammerwatch, floor by floor, against huge crowds of enemies. It's at its best in co-op with up to four players, and it supports mods. There's now a Hammerwatch II, but the original still holds up.
 
-**189 MB** · Crackshell, 2013 · Steam Deck: Playable · native Linux · $9.99
+**189 MB** · Crackshell, 2013 · Steam Deck: Playable · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/239070/){: rel="nofollow"}
 
 ## 12. Super Arcade Racing — 13.8 hours
 
@@ -126,7 +126,7 @@ A pixel-art hack-and-slash that plays like Gauntlet. You fight your way up throu
 
 A top-down retro racer in the style of the 80s. It has a story mode, more than 60 tracks, car upgrades, leaderboards, and local and online multiplayer. At 58 MB it's the smallest game here except for Realm Grinder.
 
-**58 MB** · OutOfTheBit, 2019 · Steam Deck: Verified · native Linux · $12.99
+**58 MB** · OutOfTheBit, 2019 · Steam Deck: Verified · native Linux · $12.99 · [Steam page](https://store.steampowered.com/app/1103770/){: rel="nofollow"}
 
 ## 13. Jets'n'Guns Gold — 12.9 hours
 
@@ -134,7 +134,7 @@ A top-down retro racer in the style of the 80s. It has a story mode, more than 6
 
 A side-scrolling shoot 'em up with absurd humour, a huge shop of weapons, and a metal soundtrack by Machinae Supremacy. Expect the screen to be covered in explosions most of the time. The Gold edition is the original game with extra content.
 
-**98 MB** · Rake in Grass, 2014 · Steam Deck: not tested · Windows only · $7.99
+**98 MB** · Rake in Grass, 2014 · Steam Deck: not tested · Windows only · $7.99 · [Steam page](https://store.steampowered.com/app/262260/){: rel="nofollow"}
 
 ## 14. SteamWorld Dig 2 — 12.5 hours
 
@@ -142,7 +142,7 @@ A side-scrolling shoot 'em up with absurd humour, a huge shop of weapons, and a 
 
 You dig down, collect ore, sell it in town and buy better tools, then dig deeper. This time you play Dorothy, who is looking for Rusty from the first game. It's a bigger and more polished version of the first game, and it has the highest Metacritic score on this list after Spelunky (85).
 
-**228 MB** · Image & Form, 2017 · Steam Deck: Verified · native Linux · $19.99
+**228 MB** · Image & Form, 2017 · Steam Deck: Verified · native Linux · $19.99 · [Steam page](https://store.steampowered.com/app/571310/){: rel="nofollow"}
 
 ## 15. SteamWorld Dig — 12.3 hours
 
@@ -150,7 +150,7 @@ You dig down, collect ore, sell it in town and buy better tools, then dig deeper
 
 The first game in the series. Rusty, a steam-powered robot, arrives in the mining town of Tumbleton and starts digging. It's shorter and simpler than the sequel. I played the two for almost exactly the same amount of time, and you can finish both in a weekend.
 
-**80 MB** · Image & Form, 2013 · Steam Deck: Verified · native Linux · $9.99
+**80 MB** · Image & Form, 2013 · Steam Deck: Verified · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/252410/){: rel="nofollow"}
 
 ## 16. Realm Grinder — 8.9 hours
 
@@ -158,7 +158,7 @@ The first game in the series. Rusty, a steam-powered robot, arrives in the minin
 
 An idle game, so most of those 8.9 hours were really the game running in the background. You build up a kingdom, ally with fairies, elves, demons or other factions, and reset for permanent bonuses. It's much deeper than it looks. It's free and the smallest game on this list at 49 MB.
 
-**49 MB** · Divine Games, 2017 · Steam Deck: Verified · Windows and macOS · free to play
+**49 MB** · Divine Games, 2017 · Steam Deck: Verified · Windows and macOS · free to play · [Steam page](https://store.steampowered.com/app/610080/){: rel="nofollow"}
 
 ## 17. Super Bit Blaster XL — 8.6 hours
 
@@ -166,7 +166,7 @@ An idle game, so most of those 8.9 hours were really the game running in the bac
 
 A fast arcade shoot 'em up in the style of 80s arcade games. You fly a tiny ship in a black arena and shoot down waves of neon enemies. It's simple and addictive, and at $2.99 it's one of the cheapest games here.
 
-**125 MB** · Adamvision Studios, 2020 · Steam Deck: Verified · native Linux · $2.99
+**125 MB** · Adamvision Studios, 2020 · Steam Deck: Verified · native Linux · $2.99 · [Steam page](https://store.steampowered.com/app/865040/){: rel="nofollow"}
 
 ## 18. Vagante — 8.2 hours
 
@@ -174,7 +174,7 @@ A fast arcade shoot 'em up in the style of 80s arcade games. You fly a tiny ship
 
 A roguelike platformer with randomly generated levels and permanent death. It's dark and very hard, with a lot of RPG detail: classes, blessings, curses and unidentified items. It supports up to four players, locally or online.
 
-**174 MB** · Nuke Nine, 2018 · Steam Deck: Playable · native Linux · $14.99
+**174 MB** · Nuke Nine, 2018 · Steam Deck: Playable · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/323220/){: rel="nofollow"}
 
 ## 19. Spelunky — 8.0 hours
 
@@ -182,7 +182,7 @@ A roguelike platformer with randomly generated levels and permanent death. It's 
 
 The game behind a lot of the roguelike platformers on this list. Every level is randomly generated, every death is permanent, and the game expects you to learn how all its parts interact: shopkeepers, traps, bombs and ropes. It started as a free game in 2008, and this HD version came to PC in 2013. Its Metacritic score of 90 is the highest here. Spelunky 2 is bigger, but this one is still worth playing.
 
-**194 MB** · Mossmouth, 2013 · Steam Deck: Verified · Windows only · $14.99
+**194 MB** · Mossmouth, 2013 · Steam Deck: Verified · Windows only · $14.99 · [Steam page](https://store.steampowered.com/app/239350/){: rel="nofollow"}
 
 ## 20. Megapolis — 7.9 hours
 
@@ -190,32 +190,32 @@ The game behind a lot of the roguelike platformers on this list. Every level is 
 
 A casual city builder (not the mobile game with the same name). You zone districts, build blocks and keep enough power, materials and workers, through a campaign or a sandbox. It's the relaxed counterpart to Banished at the top of the list: nobody freezes to death here.
 
-**196 MB** · Lonely Troops, 2016 · Steam Deck: not tested · native Linux · $4.99
+**196 MB** · Lonely Troops, 2016 · Steam Deck: not tested · native Linux · $4.99 · [Steam page](https://store.steampowered.com/app/485080/){: rel="nofollow"}
 
 ## All 20 at a glance
 
 | # | Game | Played | Size | Steam Deck | Native Linux |
 |---|---|---:|---:|---|---|
-| 1 | Banished | 93.9 h | 182 MB | Playable | no |
-| 2 | Unepic | 48.6 h | 251 MB | Playable | yes |
-| 3 | Risk of Rain (2013) | 46.1 h | 96 MB | Playable | yes |
-| 4 | Platformines | 36.1 h | 118 MB | not tested | no |
-| 5 | Rampage Knights | 34.6 h | 154 MB | Playable | no |
-| 6 | Caveblazers | 31.5 h | 115 MB | Verified | no |
-| 7 | Dungeon Souls | 29.9 h | 87 MB | Playable | yes |
-| 8 | Iron Fisticle | 20.0 h | 80 MB | Verified | no |
-| 9 | Super House of Dead Ninjas | 16.1 h | 86 MB | Playable | no |
-| 10 | 20 Minutes Till Dawn | 16.0 h | 133 MB | Verified | no |
-| 11 | Hammerwatch | 15.7 h | 189 MB | Playable | yes |
-| 12 | Super Arcade Racing | 13.8 h | 58 MB | Verified | yes |
-| 13 | Jets'n'Guns Gold | 12.9 h | 98 MB | not tested | no |
-| 14 | SteamWorld Dig 2 | 12.5 h | 228 MB | Verified | yes |
-| 15 | SteamWorld Dig | 12.3 h | 80 MB | Verified | yes |
-| 16 | Realm Grinder | 8.9 h | 49 MB | Verified | no |
-| 17 | Super Bit Blaster XL | 8.6 h | 125 MB | Verified | yes |
-| 18 | Vagante | 8.2 h | 174 MB | Playable | yes |
-| 19 | Spelunky | 8.0 h | 194 MB | Verified | no |
-| 20 | Megapolis | 7.9 h | 196 MB | not tested | yes |
+| 1 | [Banished](https://store.steampowered.com/app/242920/){: rel="nofollow"} | 93.9 h | 182 MB | Playable | no |
+| 2 | [Unepic](https://store.steampowered.com/app/233980/){: rel="nofollow"} | 48.6 h | 251 MB | Playable | yes |
+| 3 | [Risk of Rain (2013)](https://store.steampowered.com/app/248820/){: rel="nofollow"} | 46.1 h | 96 MB | Playable | yes |
+| 4 | [Platformines](https://store.steampowered.com/app/264540/){: rel="nofollow"} | 36.1 h | 118 MB | not tested | no |
+| 5 | [Rampage Knights](https://store.steampowered.com/app/314410/){: rel="nofollow"} | 34.6 h | 154 MB | Playable | no |
+| 6 | [Caveblazers](https://store.steampowered.com/app/452060/){: rel="nofollow"} | 31.5 h | 115 MB | Verified | no |
+| 7 | [Dungeon Souls](https://store.steampowered.com/app/383230/){: rel="nofollow"} | 29.9 h | 87 MB | Playable | yes |
+| 8 | [Iron Fisticle](https://store.steampowered.com/app/306700/){: rel="nofollow"} | 20.0 h | 80 MB | Verified | no |
+| 9 | [Super House of Dead Ninjas](https://store.steampowered.com/app/224820/){: rel="nofollow"} | 16.1 h | 86 MB | Playable | no |
+| 10 | [20 Minutes Till Dawn](https://store.steampowered.com/app/1966900/){: rel="nofollow"} | 16.0 h | 133 MB | Verified | no |
+| 11 | [Hammerwatch](https://store.steampowered.com/app/239070/){: rel="nofollow"} | 15.7 h | 189 MB | Playable | yes |
+| 12 | [Super Arcade Racing](https://store.steampowered.com/app/1103770/){: rel="nofollow"} | 13.8 h | 58 MB | Verified | yes |
+| 13 | [Jets'n'Guns Gold](https://store.steampowered.com/app/262260/){: rel="nofollow"} | 12.9 h | 98 MB | not tested | no |
+| 14 | [SteamWorld Dig 2](https://store.steampowered.com/app/571310/){: rel="nofollow"} | 12.5 h | 228 MB | Verified | yes |
+| 15 | [SteamWorld Dig](https://store.steampowered.com/app/252410/){: rel="nofollow"} | 12.3 h | 80 MB | Verified | yes |
+| 16 | [Realm Grinder](https://store.steampowered.com/app/610080/){: rel="nofollow"} | 8.9 h | 49 MB | Verified | no |
+| 17 | [Super Bit Blaster XL](https://store.steampowered.com/app/865040/){: rel="nofollow"} | 8.6 h | 125 MB | Verified | yes |
+| 18 | [Vagante](https://store.steampowered.com/app/323220/){: rel="nofollow"} | 8.2 h | 174 MB | Playable | yes |
+| 19 | [Spelunky](https://store.steampowered.com/app/239350/){: rel="nofollow"} | 8.0 h | 194 MB | Verified | no |
+| 20 | [Megapolis](https://store.steampowered.com/app/485080/){: rel="nofollow"} | 7.9 h | 196 MB | not tested | yes |
 
 "Native Linux" means Steam lists a Linux build. The rest run through Proton on a Steam Deck or Linux desktop. "Not tested" means Valve hasn't rated the game for Steam Deck, not that it doesn't work.
 

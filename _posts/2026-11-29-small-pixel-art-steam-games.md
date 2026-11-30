@@ -35,7 +35,7 @@ Sizes are Windows install sizes from each game's depot manifests (base game, Eng
 
 The game I've played most on this list. A roguelike platformer where the difficulty rises with the clock, so every minute you spend looking for items makes the next fight harder. Items stack, and a good run ends in a screen full of missiles and lightning. The 3D sequel, Risk of Rain 2, is what most people know now, but the original is 96 MB and still great.
 
-**96 MB** · Hopoo Games, 2013 · Steam Deck: Playable · native Linux · $9.99
+**96 MB** · Hopoo Games, 2013 · Steam Deck: Playable · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/248820/){: rel="nofollow"}
 
 ## 2. Platformines — 36.1 hours
 
@@ -43,7 +43,7 @@ The game I've played most on this list. A roguelike platformer where the difficu
 
 A 16-bit platformer set in a large underground world, with shooting, loot and RPG upgrades. It's $0.99, the cheapest paid game here, and I've played it for 36 hours.
 
-**118 MB** · Magiko Gaming, 2014 · Steam Deck: not tested · Windows only · $0.99
+**118 MB** · Magiko Gaming, 2014 · Steam Deck: not tested · Windows only · $0.99 · [Steam page](https://store.steampowered.com/app/264540/){: rel="nofollow"}
 
 ## 3. Caveblazers — 31.5 hours
 
@@ -51,7 +51,7 @@ A 16-bit platformer set in a large underground world, with shooting, loot and RP
 
 A hard roguelike platformer: you go down a randomly generated cave, fight orcs, goblins and bosses with whatever you find, and start over when you die. It has local co-op.
 
-**115 MB** · Deadpan Games, 2017 · Steam Deck: Verified · Windows only · $9.99
+**115 MB** · Deadpan Games, 2017 · Steam Deck: Verified · Windows only · $9.99 · [Steam page](https://store.steampowered.com/app/452060/){: rel="nofollow"}
 
 ## 4. Dungeon Souls — 29.9 hours
 
@@ -59,7 +59,7 @@ A hard roguelike platformer: you go down a randomly generated cave, fight orcs, 
 
 A top-down roguelike dungeon crawler inspired by Nuclear Throne and Risk of Rain. Each floor is randomly generated and full of monsters, and every class plays differently.
 
-**87 MB** · Lamina Studios, 2016 · Steam Deck: Playable · native Linux · $12.99
+**87 MB** · Lamina Studios, 2016 · Steam Deck: Playable · native Linux · $12.99 · [Steam page](https://store.steampowered.com/app/383230/){: rel="nofollow"}
 
 ## 5. Iron Fisticle — 20.0 hours
 
@@ -67,7 +67,7 @@ A top-down roguelike dungeon crawler inspired by Nuclear Throne and Risk of Rain
 
 An arcade arena shooter in the style of Gauntlet and Robotron: clear the room, grab power-ups, keep your combo going. Quick to pick up and good with a second player.
 
-**80 MB** · Confused Pelican, 2014 · Steam Deck: Verified · Windows only · $8.99
+**80 MB** · Confused Pelican, 2014 · Steam Deck: Verified · Windows only · $8.99 · [Steam page](https://store.steampowered.com/app/306700/){: rel="nofollow"}
 
 ## 6. Super House of Dead Ninjas — 16.1 hours
 
@@ -75,7 +75,7 @@ An arcade arena shooter in the style of Gauntlet and Robotron: clear the room, g
 
 You fall down a tower floor by floor with a 30-second timer that only refills when you kill something. It's fast, frantic, and full of traps. Adult Swim Games published it.
 
-**86 MB** · Megadev, 2013 · Steam Deck: Playable · Windows only · $19.99
+**86 MB** · Megadev, 2013 · Steam Deck: Playable · Windows only · $19.99 · [Steam page](https://store.steampowered.com/app/224820/){: rel="nofollow"}
 
 ## 7. 20 Minutes Till Dawn — 16.0 hours
 
@@ -83,7 +83,7 @@ You fall down a tower floor by floor with a 30-second timer that only refills wh
 
 Survive 20 minutes against endless waves of Lovecraftian monsters. Unlike most survivors-likes you aim and shoot yourself, and you build each run from upgrades that combine. One run fits in a coffee break.
 
-**133 MB** · flanne, 2023 · Steam Deck: Verified · Windows and macOS · $4.99
+**133 MB** · flanne, 2023 · Steam Deck: Verified · Windows and macOS · $4.99 · [Steam page](https://store.steampowered.com/app/1966900/){: rel="nofollow"}
 
 ## 8. Super Arcade Racing — 13.8 hours
 
@@ -91,7 +91,7 @@ Survive 20 minutes against endless waves of Lovecraftian monsters. Unlike most s
 
 A top-down racer in the style of the 80s, with a story mode, over 60 tracks, car upgrades and local and online multiplayer, all in 58 MB.
 
-**58 MB** · OutOfTheBit, 2019 · Steam Deck: Verified · native Linux · $12.99
+**58 MB** · OutOfTheBit, 2019 · Steam Deck: Verified · native Linux · $12.99 · [Steam page](https://store.steampowered.com/app/1103770/){: rel="nofollow"}
 
 ## 9. Realm Grinder — 8.9 hours
 
@@ -99,7 +99,7 @@ A top-down racer in the style of the 80s, with a story mode, over 60 tracks, car
 
 A free idle game where you grow a kingdom, ally with a faction and reset for permanent bonuses. Most of those 8.9 hours it was running in the background. Steam players tag it as pixel art, though it looks more hand-drawn to me.
 
-**49 MB** · Divine Games, 2017 · Steam Deck: Verified · Windows and macOS · free to play
+**49 MB** · Divine Games, 2017 · Steam Deck: Verified · Windows and macOS · free to play · [Steam page](https://store.steampowered.com/app/610080/){: rel="nofollow"}
 
 ## 10. Super Bit Blaster XL — 8.6 hours
 
@@ -107,7 +107,7 @@ A free idle game where you grow a kingdom, ally with a faction and reset for per
 
 A fast arcade shoot 'em up in the style of 80s arcade games: a tiny ship, a black arena and waves of neon enemies. Simple, addictive, and $2.99.
 
-**125 MB** · Adamvision Studios, 2020 · Steam Deck: Verified · native Linux · $2.99
+**125 MB** · Adamvision Studios, 2020 · Steam Deck: Verified · native Linux · $2.99 · [Steam page](https://store.steampowered.com/app/865040/){: rel="nofollow"}
 
 ## 11. You Have to Win the Game — 5.2 hours
 
@@ -115,7 +115,7 @@ A fast arcade shoot 'em up in the style of 80s arcade games: a tiny ship, a blac
 
 A free exploration platformer made to look like an early 1980s PC game, with a four-colour CGA palette and a curved CRT screen around it. You explore one big interconnected map, collect coins and find upgrades that open new areas. At 10 MB it's the smallest game on this list, and it's free.
 
-**10 MB** · Minor Key Games, 2014 · Steam Deck: Verified · native Linux · free
+**10 MB** · Minor Key Games, 2014 · Steam Deck: Verified · native Linux · free · [Steam page](https://store.steampowered.com/app/286100/){: rel="nofollow"}
 
 ## 12. Reprisal Universe — 4.0 hours
 
@@ -123,7 +123,7 @@ A free exploration platformer made to look like an early 1980s PC game, with a f
 
 A god game in the style of the old Populous. You don't control your tribe directly. Instead you raise and lower the land so they can spread, and use fire, water and other powers against the enemy tribes.
 
-**54 MB** · electrolyte, 2014 · Steam Deck: not tested · Windows and macOS · $6.99
+**54 MB** · electrolyte, 2014 · Steam Deck: not tested · Windows and macOS · $6.99 · [Steam page](https://store.steampowered.com/app/319560/){: rel="nofollow"}
 
 ## 13. Full Bore — 4.0 hours
 
@@ -131,7 +131,7 @@ A god game in the style of the old Populous. You don't control your tribe direct
 
 You play a small boar digging through an open underground world. It's a block-pushing puzzle game more than a platformer: every room is a puzzle about which blocks to dig, push or drop, and the world is full of secrets.
 
-**157 MB** · Whole Hog Games, 2014 · Steam Deck: Verified · native Linux · $14.99
+**157 MB** · Whole Hog Games, 2014 · Steam Deck: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/264060/){: rel="nofollow"}
 
 ## 14. Aqua Kitty – Milk Mine Defender — 4.0 hours
 
@@ -139,7 +139,7 @@ You play a small boar digging through an open underground world. It's a block-pu
 
 A side-scrolling submarine shooter in the style of the arcade classic Defender. You pilot a kitty submarine and protect the kittens mining milk on the sea floor from mechanical sea monsters. It has local co-op for two players. Valve rates it **Unsupported** on Steam Deck, so it's one for a Windows PC.
 
-**163 MB** · TIKIPOD, 2014 · Steam Deck: Unsupported · Windows only · $6.99
+**163 MB** · TIKIPOD, 2014 · Steam Deck: Unsupported · Windows only · $6.99 · [Steam page](https://store.steampowered.com/app/263880/){: rel="nofollow"}
 
 ## 15. 1001 Spikes — 2.9 hours
 
@@ -147,7 +147,7 @@ A side-scrolling submarine shooter in the style of the arcade classic Defender. 
 
 A very hard platformer: you start with 1,001 lives and you'll need a lot of them. As explorer Aban Hawkins you go through temples where spikes shoot out of the floor and walls without warning, and you have to learn every trap. Valve rates it **Unsupported** on Steam Deck.
 
-**124 MB** · Nicalis, 2014 · Steam Deck: Unsupported · native Linux · $14.99
+**124 MB** · Nicalis, 2014 · Steam Deck: Unsupported · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/260790/){: rel="nofollow"}
 
 ## 16. Bleed — 2.4 hours
 
@@ -155,7 +155,7 @@ A very hard platformer: you start with 1,001 lives and you'll need a lot of them
 
 A fast run-and-gun game. Wryn wants to be the greatest video-game hero ever, so she sets out to defeat all the current ones. She can triple-jump, dash in the air and slow down time, and the boss fights are the best part. It's short, which explains my 2.4 hours.
 
-**146 MB** · Ian Campbell, 2013 · Steam Deck: Playable · native Linux · $4.99
+**146 MB** · Ian Campbell, 2013 · Steam Deck: Playable · native Linux · $4.99 · [Steam page](https://store.steampowered.com/app/239800/){: rel="nofollow"}
 
 ## 17. Death's Hangover — 1.6 hours
 
@@ -163,7 +163,7 @@ A fast run-and-gun game. Wryn wants to be the greatest video-game hero ever, so 
 
 A Breakout-style ball-and-bat game with horror themes and adult comedy between the levels. A different take on a very old idea.
 
-**119 MB** · Retro Army, 2017 · Steam Deck: Playable · Windows only · $4.99
+**119 MB** · Retro Army, 2017 · Steam Deck: Playable · Windows only · $4.99 · [Steam page](https://store.steampowered.com/app/521920/){: rel="nofollow"}
 
 ## 18. Retro City Rampage DX — 1.5 hours
 
@@ -171,7 +171,7 @@ A Breakout-style ball-and-bat game with horror themes and adult comedy between t
 
 An 8-bit open-world parody of early Grand Theft Auto, packed with 80s and 90s game and film references. You steal cars, run missions and cause chaos in a whole city that fits in 20 MB. It's mostly the work of one developer, Brian Provinciano.
 
-**20 MB** · Vblank Entertainment, 2014 · Steam Deck: Verified · native Linux · $14.99
+**20 MB** · Vblank Entertainment, 2014 · Steam Deck: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/204630/){: rel="nofollow"}
 
 ## 19. Door Kickers: Action Squad — 1.2 hours
 
@@ -179,7 +179,7 @@ An 8-bit open-world parody of early Grand Theft Auto, packed with 80s and 90s ga
 
 A side-scrolling SWAT action game, a spin-off of the top-down tactics game Door Kickers. You breach rooms, rescue hostages and defuse bombs, alone or in online or couch co-op.
 
-**65 MB** · PixelShard / KillHouse Games, 2018 · Steam Deck: Verified · Windows only · $13.99
+**65 MB** · PixelShard / KillHouse Games, 2018 · Steam Deck: Verified · Windows only · $13.99 · [Steam page](https://store.steampowered.com/app/686200/){: rel="nofollow"}
 
 ## 20. Relic Hunters Zero: Remix — 1.1 hours
 
@@ -187,32 +187,32 @@ A side-scrolling SWAT action game, a spin-off of the top-down tactics game Door 
 
 A free top-down shooter about blasting evil space ducks and turtles with tiny guns. It's a remaster of the original free Relic Hunters Zero, with more weapons, characters and relics to unlock.
 
-**116 MB** · Rogue Snail, 2015 · Steam Deck: Playable · native Linux · free
+**116 MB** · Rogue Snail, 2015 · Steam Deck: Playable · native Linux · free · [Steam page](https://store.steampowered.com/app/382490/){: rel="nofollow"}
 
 ## All 20 at a glance
 
 | # | Game | Played | Size | Steam Deck | Price |
 |---|---|---:|---:|---|---:|
-| 1 | Risk of Rain (2013) | 46.1 h | 96 MB | Playable | $9.99 |
-| 2 | Platformines | 36.1 h | 118 MB | not tested | $0.99 |
-| 3 | Caveblazers | 31.5 h | 115 MB | Verified | $9.99 |
-| 4 | Dungeon Souls | 29.9 h | 87 MB | Playable | $12.99 |
-| 5 | Iron Fisticle | 20.0 h | 80 MB | Verified | $8.99 |
-| 6 | Super House of Dead Ninjas | 16.1 h | 86 MB | Playable | $19.99 |
-| 7 | 20 Minutes Till Dawn | 16.0 h | 133 MB | Verified | $4.99 |
-| 8 | Super Arcade Racing | 13.8 h | 58 MB | Verified | $12.99 |
-| 9 | Realm Grinder | 8.9 h | 49 MB | Verified | free |
-| 10 | Super Bit Blaster XL | 8.6 h | 125 MB | Verified | $2.99 |
-| 11 | You Have to Win the Game | 5.2 h | 10 MB | Verified | free |
-| 12 | Reprisal Universe | 4.0 h | 54 MB | not tested | $6.99 |
-| 13 | Full Bore | 4.0 h | 157 MB | Verified | $14.99 |
-| 14 | Aqua Kitty – Milk Mine Defender | 4.0 h | 163 MB | Unsupported | $6.99 |
-| 15 | 1001 Spikes | 2.9 h | 124 MB | Unsupported | $14.99 |
-| 16 | Bleed | 2.4 h | 146 MB | Playable | $4.99 |
-| 17 | Death's Hangover | 1.6 h | 119 MB | Playable | $4.99 |
-| 18 | Retro City Rampage DX | 1.5 h | 20 MB | Verified | $14.99 |
-| 19 | Door Kickers: Action Squad | 1.2 h | 65 MB | Verified | $13.99 |
-| 20 | Relic Hunters Zero: Remix | 1.1 h | 116 MB | Playable | free |
+| 1 | [Risk of Rain (2013)](https://store.steampowered.com/app/248820/){: rel="nofollow"} | 46.1 h | 96 MB | Playable | $9.99 |
+| 2 | [Platformines](https://store.steampowered.com/app/264540/){: rel="nofollow"} | 36.1 h | 118 MB | not tested | $0.99 |
+| 3 | [Caveblazers](https://store.steampowered.com/app/452060/){: rel="nofollow"} | 31.5 h | 115 MB | Verified | $9.99 |
+| 4 | [Dungeon Souls](https://store.steampowered.com/app/383230/){: rel="nofollow"} | 29.9 h | 87 MB | Playable | $12.99 |
+| 5 | [Iron Fisticle](https://store.steampowered.com/app/306700/){: rel="nofollow"} | 20.0 h | 80 MB | Verified | $8.99 |
+| 6 | [Super House of Dead Ninjas](https://store.steampowered.com/app/224820/){: rel="nofollow"} | 16.1 h | 86 MB | Playable | $19.99 |
+| 7 | [20 Minutes Till Dawn](https://store.steampowered.com/app/1966900/){: rel="nofollow"} | 16.0 h | 133 MB | Verified | $4.99 |
+| 8 | [Super Arcade Racing](https://store.steampowered.com/app/1103770/){: rel="nofollow"} | 13.8 h | 58 MB | Verified | $12.99 |
+| 9 | [Realm Grinder](https://store.steampowered.com/app/610080/){: rel="nofollow"} | 8.9 h | 49 MB | Verified | free |
+| 10 | [Super Bit Blaster XL](https://store.steampowered.com/app/865040/){: rel="nofollow"} | 8.6 h | 125 MB | Verified | $2.99 |
+| 11 | [You Have to Win the Game](https://store.steampowered.com/app/286100/){: rel="nofollow"} | 5.2 h | 10 MB | Verified | free |
+| 12 | [Reprisal Universe](https://store.steampowered.com/app/319560/){: rel="nofollow"} | 4.0 h | 54 MB | not tested | $6.99 |
+| 13 | [Full Bore](https://store.steampowered.com/app/264060/){: rel="nofollow"} | 4.0 h | 157 MB | Verified | $14.99 |
+| 14 | [Aqua Kitty – Milk Mine Defender](https://store.steampowered.com/app/263880/){: rel="nofollow"} | 4.0 h | 163 MB | Unsupported | $6.99 |
+| 15 | [1001 Spikes](https://store.steampowered.com/app/260790/){: rel="nofollow"} | 2.9 h | 124 MB | Unsupported | $14.99 |
+| 16 | [Bleed](https://store.steampowered.com/app/239800/){: rel="nofollow"} | 2.4 h | 146 MB | Playable | $4.99 |
+| 17 | [Death's Hangover](https://store.steampowered.com/app/521920/){: rel="nofollow"} | 1.6 h | 119 MB | Playable | $4.99 |
+| 18 | [Retro City Rampage DX](https://store.steampowered.com/app/204630/){: rel="nofollow"} | 1.5 h | 20 MB | Verified | $14.99 |
+| 19 | [Door Kickers: Action Squad](https://store.steampowered.com/app/686200/){: rel="nofollow"} | 1.2 h | 65 MB | Verified | $13.99 |
+| 20 | [Relic Hunters Zero: Remix](https://store.steampowered.com/app/382490/){: rel="nofollow"} | 1.1 h | 116 MB | Playable | free |
 
 "Not tested" means Valve hasn't rated the game for Steam Deck yet, not that it doesn't run. "Unsupported" means Valve tested it and found problems.
 

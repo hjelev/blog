@@ -2,11 +2,19 @@ import os; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "p
 
 # fortnite on linux / EAC v2
 SLUG = "fortnite-linux-easy-anti-cheat-v2"
-m = [logo("linux", 590, 70, 96)]
-m += [link(700, 118, 760, 118)]
-m += [box(770, 50, 190, 140, "panel", "green", rx=14, sw=2) + icon("shield-check", 820, 66, 90, accent="green") + T(865, 178, "EAC v2", 17, "green", bold=True, mono=True, anchor="middle")]
-m += [box(590, 222, 370, 40, "panel", "line", rx=10) + T(610, 248, "Secure Boot · TPM 2.0 · IOMMU", 16, "text", mono=True)]
-m += [box(590, 272, 370, 40, "panel", "line", rx=10) + T(610, 298, "Steam Deck", 16, "text", mono=True) + T(940, 298, "not yet", 16, "red", bold=True, mono=True, anchor="end")]
+# right side: Epic's official Chapter 7 Season 4 key art (from the Epic Games Store content API), cropped, unmodified
+import base64
+ART = "/tmp/claude-1000/s/773532811312/scratchpad/fn-dl/header-art.jpg"
+b64 = base64.b64encode(open(ART, "rb").read()).decode()
+m = ['<defs><clipPath id="artclip"><path d="M520 0 H986 a14 14 0 0 1 14 14 V346 a14 14 0 0 1 -14 14 H520 Z"/></clipPath>'
+     '<linearGradient id="artfade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#14161b"/>'
+     '<stop offset="0.38" stop-color="#14161b" stop-opacity="0"/></linearGradient>'
+     '<linearGradient id="artbot" x1="0" x2="0" y1="0" y2="1"><stop offset="0.62" stop-color="#14161b" stop-opacity="0"/>'
+     '<stop offset="1" stop-color="#14161b" stop-opacity="0.85"/></linearGradient></defs>'
+     f'<g clip-path="url(#artclip)"><image x="520" y="0" width="480" height="360" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{b64}"/>'
+     '<rect x="520" y="0" width="480" height="360" fill="url(#artbot)"/>'
+     '<rect x="520" y="0" width="480" height="360" fill="url(#artfade)"/></g>']
+m += [pill(700, 300, "EAC v2 · Secure Boot · TPM", "green", size=14, h=36)[0]]
 header(IMG + "fortnite-linux-header.svg", "Gaming · Linux · Anti-cheat", ["Fortnite runs on", "Linux (beta)"],
        "Easy Anti-Cheat v2 needs a trusted boot chain. Here's how to check your PC.",
        chip="Dec 2, 2026 · via Proton", accent="green", chip_color="yellow", motif=m)

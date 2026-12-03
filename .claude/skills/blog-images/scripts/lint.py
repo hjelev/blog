@@ -73,7 +73,7 @@ walk(root, [])
 if root.find(NS + "rect") is None:
     warnings.append("no background rect: image should paint its own background")
 raw = open(path, encoding="utf-8").read()
-if "<image" in raw and "http" in raw:
+if re.search(r'<image[^>]+href="(https?:|//)', raw):
     problems.append("external <image> reference: inline everything")
 
 for w in warnings: print(f"warn {path}: {w}")

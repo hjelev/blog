@@ -14,6 +14,9 @@ On 2 December Epic announced that **Fortnite now runs on Linux in beta**. In Epi
 
 The change that makes it possible is **Easy Anti-Cheat Linux v2** (EAC v2). It doesn't install a kernel driver. Instead it checks that your PC booted through a chain it can verify, and then uses eBPF to keep other processes away from the game. That makes it much harder to cheat, but it also means many Linux PCs won't qualify out of the box. The **Steam Deck and Steam Machine can't run it at all**.
 
+![Fortnite Battle Royale key art for the current season: a player hunched over a glowing PC in a dark room full of monitors](/static/img/fortnite-linux/keyart.webp){: width="1600" height="900"}
+*Fortnite Battle Royale key art. Image: Epic Games.*
+
 This post covers what EAC v2 checks, a short script that tells you whether your PC passes, which distros work, why SteamOS is left out, and what it could mean for other games.
 
 > **TL;DR**
@@ -141,6 +144,9 @@ Valve could fix this with a firmware update and a signed SteamOS. Whether it wan
 Fortnite is the test. Epic says it will make EAC v2 available to other developers once it has been tested in Fortnite, and it's asking more distro maintainers to get in touch. Games that already use the old Linux EAC can choose between the old version and v2.
 
 That could matter more than Fortnite itself. Most big multiplayer games that don't work on Linux today are blocked by anti-cheat, not by Proton. GamingOnLinux keeps an [anti-cheat compatibility list](https://www.gamingonlinux.com/anticheat/) if you want to see what's still blocked. A kernel-driver-free anti-cheat that studios trust would change that list. The cost is that Linux gaming would start to depend on Secure Boot and distro-signed kernels, which much of the Linux community has always been free to ignore.
+
+![Fortnite gameplay screenshot: a sunny town street with a ruined brick tower, wooden buildings and an old car](/static/img/fortnite-linux/gameplay.webp){: width="1600" height="900"}
+*On Linux you get the same Windows build of Fortnite, just running through Proton. Official screenshot: Epic Games.*
 
 For now, if you're on Ubuntu, Fedora or Bazzite with a reasonably recent PC, run the script, turn on Secure Boot, and you can probably be playing tonight. On a Steam Deck, it's up to Valve.
 

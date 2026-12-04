@@ -12,6 +12,9 @@ thumbnail: /static/img/ai-self-hosting-header.svg
 
 On 26 November Jan-Lukas Else posted a short essay called [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting). By the next morning it was the top story on [Hacker News](https://news.ycombinator.com/item?id=50660180), with 1,126 points and 526 comments, and his server was at 90% CPU until he put the blog behind a CDN.
 
+![A small home server with a Tux sticker, running Debian](/static/img/photos/home-server-debian.webp){: width="1600" height="900" loading="lazy"}
+*Photo: PauleMiranda, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Home_Server_Debian.jpg), via Wikimedia Commons.*
+
 The essay is calm and the claim is modest. The thread was neither. It turned into the argument the self-hosting community has been having all year: is an AI agent a power tool for your homelab, or does it take away the whole point of having one?
 
 Here's what he wrote, what people objected to, and the setup I'd suggest if you want the upside without handing a chatbot root on your server.

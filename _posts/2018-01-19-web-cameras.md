@@ -14,6 +14,9 @@ image: /static/img/og/web-cameras-header.png
 
 ![Free live webcams: sites that stream public cameras from around the world](/static/img/web-cameras-header.svg){: width="1000" height="360"}
 
+![An outdoor webcam mounted on a balcony, looking over a snowy city](/static/img/photos/webcam-outdoor.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Timo Newton-Syms, [CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Webcam_(5282372873).jpg), via Wikimedia Commons.*
+
 ## Collection of sites offering free live webcamera feeds from around the world
 
 - [webcamhopper.com](http://www.webcamhopper.com/){:target="_blank"} - Live Webcams from Around the World

@@ -12,6 +12,9 @@ thumbnail: /static/img/codeberg-clienthold-header.svg
 
 This morning [Codeberg](https://codeberg.org), the non-profit Git host behind Forgejo, Zig, GNU Guix, Libreboot and a lot of other projects, disappeared from the internet. The servers were fine and nobody hacked anything. Its domain registrar, NameSilo, put `codeberg.org` on **clientHold**, and DNS for the domain stopped working.
 
+![The Codeberg and Forgejo stand at FOSDEM 2024](/static/img/photos/codeberg-fosdem.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Nemo bis, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:2024-02-04_FOSDEM_027.jpg), via Wikimedia Commons.*
+
 Things are back now. But the outage shows a weak spot that almost every self-hosted service has, and that most of us never think about: the company you pay $15 a year for your domain can switch your whole service off, and it doesn't have to tell you first.
 
 > **TL;DR**

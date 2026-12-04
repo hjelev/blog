@@ -12,6 +12,9 @@ thumbnail: /static/img/rpi-price-rise-header.svg
 
 On **November 2**, Raspberry Pi raised the price of the **16GB Pi 5** by another $80, to **$385**. It launched at **$120** in January 2025. The bare board now costs more than a complete N150 mini PC with memory, an SSD, a case and a power supply.
 
+![A Raspberry Pi 5 board on a black background](/static/img/photos/rpi5-board-dark.webp){: width="1600" height="900" loading="lazy"}
+*Photo: SimonWaldherr, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_Board.jpg), via Wikimedia Commons.*
+
 That doesn't mean the Pi is a bad buy now. The cheaper models have gone up far less, and for a lot of projects they're still the right choice. You just need to be more careful about which one you pick.
 
 > **TL;DR**

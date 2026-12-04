@@ -14,6 +14,9 @@ redirect_from:
 
 ![Software for a Raspberry Pi: Pi-hole, AdGuard Home, PiVPN, Home Assistant and CUPS](/static/img/rpi-software-header.svg){: width="1000" height="360"}
 
+![An original Raspberry Pi next to newer Raspberry Pi boards](/static/img/photos/rpi-old-and-new.webp){: width="1600" height="900" loading="lazy"}
+*Photo: SimonWaldherr, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_old_and_new.jpg), via Wikimedia Commons.*
+
 Collection of software for raspberry pi
 ---------
 - [PiVPN](http://www.pivpn.io/){:target="_blank"} - Simplest OpenVPN setup and configuration, designed for Raspberry Pi.

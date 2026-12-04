@@ -12,6 +12,9 @@ thumbnail: /static/img/shirudo-header.svg
 
 On 23 November, OpenAI and Cisco released [Shirudo](https://openai.com/index/introducing-shirudo/), an open-source tool that blocks an exploit on a running Linux machine while you wait for the real patch. No reboot, no restart of the service. Most coverage made it sound like something you install next to `unattended-upgrades`.
 
+![Servers and network cabling in a data center rack](/static/img/photos/wikimedia-servers.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Helpameout, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Wikimedia_Servers-0001_42.jpg), via Wikimedia Commons.*
+
 It isn't, at least not yet. I read the [repository](https://github.com/shirudo-dev/shirudo) and its documentation and checked my own machine against the requirements. This post explains what Shirudo does, what it needs, and what it switches off once it's running.
 
 > **TL;DR**

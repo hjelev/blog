@@ -15,6 +15,9 @@ redirect_from:
 
 Mosquitto is a small, fast MQTT broker that runs happily on any Raspberry Pi. I use it as the message bus between my sensors and Home Assistant. These are the steps to install it and lock it down with a username and password.
 
+![A Raspberry Pi 5 board seen from an angle](/static/img/photos/rpi5-angle.webp){: width="1600" height="900" loading="lazy"}
+*Photo: LeGeekLinux, [CC0](https://commons.wikimedia.org/wiki/File:Raspberry-Pi_5.jpg), via Wikimedia Commons.*
+
 ## 1. Install Mosquitto
 
 ```

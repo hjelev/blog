@@ -15,6 +15,9 @@ redirect_from:
 
 Typing a password every time you SSH into a Raspberry Pi or a server gets old fast. SSH keys fix that: you create a key pair once, put the public half on the remote machine, and from then on you log in without a password. Keys are also a lot harder to brute-force than a password.
 
+![A brass padlock with its keys on a wooden table](/static/img/photos/padlock-keys.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Trougnouf, [CC BY 4.0](https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg), via Wikimedia Commons.*
+
 ## 1. Generate a key pair
 
 Run this on the machine you are going to log in **from**:

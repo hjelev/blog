@@ -12,6 +12,9 @@ redirect_from:
 
 ![Free Windows software: file transfer, SSH, archives, search, USB imaging and service tools](/static/img/free-windows-software-header.svg){: width="1000" height="360"}
 
+![A Windows laptop on display in an electronics store](/static/img/photos/windows-laptop-store.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Rowanswiki, [CC0](https://commons.wikimedia.org/wiki/File:HP_Laptop_at_Best_Buy_Edmonton_2020.jpg), via Wikimedia Commons.*
+
 - [Yawcam](http://www.yawcam.com/){:target="_blank"} - is a webcam software for Windows written in Java.
 
 ![The free Windows tools grouped by job: files and SSH, disks and USB, media and cameras, editors, system, and Android](/static/img/free-windows-software-groups.svg){: width="1000" height="416"}

@@ -15,6 +15,9 @@ redirect_from:
 
 This is the iptables configuration I have used to secure my pihole instance before exposing it publicly.  
 
+![A tangle of blue network cables in a server closet](/static/img/photos/network-cable-closet.webp){: width="1600" height="900" loading="lazy"}
+*Photo: [Public domain](https://commons.wikimedia.org/wiki/File:Cable_closet_bh.jpg), via Wikimedia Commons.*
+
 This configuration will close all ports, then allow connections on port 80, 443, 123 and allow ping to IP 192.168.0.103 which is hosting my pihole.
 Allow access to port 53 from your local network. 
 Then it will open port 53 only to IP 46.249.76.212 (you can allow multiple IPs by cloning the 4 lines from the configuration for IP 46.249.76.212 )

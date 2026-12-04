@@ -14,6 +14,9 @@ redirect_from:
 
 Let's Encrypt [announced on October 7](https://letsencrypt.org/2026/10/07/64-day-certs) that its default certificates will drop from **90 days to 64 days** on **February 10, 2027**. A further cut to 45 days is coming in 2028.
 
+![Three padlocks: two combination locks and one with a key](/static/img/photos/three-padlocks.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Mx. Granger, [CC0](https://commons.wikimedia.org/wiki/File:Three_padlocks.jpg), via Wikimedia Commons.*
+
 If your renewals are fully automated and your ACME client is reasonably recent, you probably don't need to do anything. If you have a cron job someone wrote in 2019 that renews "every 60 days", you have until February to fix it. This post covers what is changing and how to check your setup in about five minutes.
 
 > **TL;DR**

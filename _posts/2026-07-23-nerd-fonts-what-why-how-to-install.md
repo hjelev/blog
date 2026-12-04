@@ -14,6 +14,9 @@ redirect_from:
 
 If you spend time in a terminal, you've probably seen screenshots where file listings, prompts, and status bars are full of clean little icons — a folder glyph next to directories, a language logo next to source files, a Git branch symbol in the prompt. Most of the time, that's not a special app doing custom rendering. It's just a **Nerd Font**.
 
+![A terminal tree view where each folder and file type has its own Nerd Font icon](/static/img/photos/shot-eza-tree-icons.webp){: width="1600" height="900" loading="lazy"}
+*eza --tree --icons rendered with JetBrainsMono Nerd Font: every file type gets its own glyph.*
+
 ## What is a Nerd Font?
 
 [Nerd Fonts](https://www.nerdfonts.com/) is an open-source project (maintained on [GitHub](https://github.com/ryanoasis/nerd-fonts)) that takes existing popular monospace fonts — things like Fira Code, JetBrains Mono, Hack, or Cascadia Code — and "patches" them by adding thousands of extra glyphs. Those glyphs are pulled from icon sets such as Font Awesome, Devicons, Octicons, Powerline, Material Design Icons, and a few others, and merged into the font at code points that aren't used by normal text.

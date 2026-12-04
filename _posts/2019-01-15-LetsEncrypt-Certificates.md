@@ -15,6 +15,9 @@ image: /static/img/og/letsencrypt-certbot-header.png
 
 In this article I'll show you how I installed LetsEncrypt certificate for my home-assistant instance that is behind a nginx reverse proxy.
 
+![A red padlock hanging on a metal post](/static/img/photos/padlock-red.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Sniper Zeta, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Padlock_in_Solna.jpg), via Wikimedia Commons.*
+
 1. We need to install Let’s Encrypt:
    <pre>$sudo apt-get install certbot</pre>
   

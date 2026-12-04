@@ -35,24 +35,6 @@
   "artist": "KKPCW",
   "license": "CC BY-SA 4.0"
  },
- "ubuntu-desktop": {
-  "title": "File:Ubuntu 25.10 default desktop - English.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_25.10_default_desktop_-_English.png",
-  "artist": "Canonical Limited",
-  "license": "GPL"
- },
- "ubuntu-desktop-dock-off": {
-  "title": "File:Ubuntu 25.10 desktop dock off - English.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_25.10_desktop_dock_off_-_English.png",
-  "artist": "Canonical Limited",
-  "license": "GPL"
- },
- "ubuntu-desktop-dark": {
-  "title": "File:Ubuntu 25.04 default desktop dark - English.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_25.04_default_desktop_dark_-_English.png",
-  "artist": "Canonical Limited",
-  "license": "GPL"
- },
  "php-elephpant": {
   "title": "File:Blue Open Goodies ElePHPant (23626304652).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Blue_Open_Goodies_ElePHPant_(23626304652).jpg",
@@ -173,12 +155,6 @@
   "artist": "Rowanswiki",
   "license": "CC0"
  },
- "wordpress-7-dashboard": {
-  "title": "File:WordPress 7.0 Dashboard.png",
-  "page": "https://commons.wikimedia.org/wiki/File:WordPress_7.0_Dashboard.png",
-  "artist": "WordPress Foundation",
-  "license": "GPL"
- },
  "wordcamp-cubes": {
   "title": "File:Large pyramid of cubes as decoration at WordCamp Asia 2025 - RSKY - 08.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Large_pyramid_of_cubes_as_decoration_at_WordCamp_Asia_2025_-_RSKY_-_08.jpg",
@@ -251,12 +227,6 @@
   "artist": "African Studies Centre Leiden",
   "license": "CC BY-SA 4.0"
  },
- "windows-10-laptop": {
-  "title": "File:Windows 10 Surface Laptop 2 at the Media Markt Sontplein, Groningen (2020).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Windows_10_Surface_Laptop_2_at_the_Media_Markt_Sontplein,_Groningen_(2020).jpg",
-  "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
-  "license": "CC BY-SA 4.0"
- },
  "ubuntu-release-cake": {
   "title": "File:Linux App Summit 2022 – Ubuntu release party 07.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Linux_App_Summit_2022_%E2%80%93_Ubuntu_release_party_07.jpg",
@@ -286,5 +256,21 @@
   "page": "https://commons.wikimedia.org/wiki/File:Tecla_de_windows.JPG",
   "artist": "EEIM",
   "license": "CC BY-SA 4.0"
+ },
+ "shot-eza": {
+  "own": true,
+  "caption": "eza -l --icons --git and eza --grid in this blog's repo, recorded with vhs."
+ },
+ "shot-eza-tree-icons": {
+  "own": true,
+  "caption": "eza --tree --icons rendered with JetBrainsMono Nerd Font: every file type gets its own glyph."
+ },
+ "shot-yazi": {
+  "own": true,
+  "caption": "Yazi browsing this blog's _posts folder, with a live preview of the selected post."
+ },
+ "shot-lazygit": {
+  "own": true,
+  "caption": "lazygit on a copy of this blog's repo: commits on the left, the selected commit's diff on the right."
  }
 }

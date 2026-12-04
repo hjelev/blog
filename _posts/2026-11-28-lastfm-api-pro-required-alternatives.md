@@ -12,6 +12,9 @@ thumbnail: /static/img/lastfm-api-pro-header.svg
 
 On 18 November 2026 Last.fm [announced](https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030) that from **1 December** its API would need a paid Pro subscription. After a week of complaints from people running scrobblers, it [walked part of that back](https://support.last.fm/t/api-update-pro-will-not-be-required-to-use-scrobbling-methods/121188) on 26 November: **scrobbling stays free**, and almost everything else doesn't.
 
+![A vinyl record spinning on a turntable](/static/img/photos/turntable-vinyl.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Ryankusumojr, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Vinyl_Player_Original.jpg), via Wikimedia Commons.*
+
 If you self-host music, this probably touches you: Navidrome, Jellyfin, multi-scrobbler, a homemade "now playing" widget, or a stats dashboard. Here's exactly what changes, who has to pay, and what to do in the three days before it starts. The most urgent item is exporting your listening history while it's still easy.
 
 > **TL;DR**

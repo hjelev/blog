@@ -11,6 +11,9 @@ thumbnail: /static/img/trending-tui-header.svg
 
 These are the ten terminal UI tools that gained the most GitHub stars over the last two weeks, from the [trending list](https://cli.masoko.net/?sort=trending) on The Terminal Index, the directory of terminal tools I run. It tracks 333 of them, so this is the top ten of that list, not of all GitHub.
 
+![lazygit in a terminal showing commits and a diff](/static/img/photos/shot-lazygit.webp){: width="1600" height="900" loading="lazy"}
+*lazygit on a copy of this blog's repo: commits on the left, the selected commit's diff on the right.*
+
 > **TL;DR**
 > - **AI agents take the top four places:** OpenCode, Herdr, Claude Code and Codex.
 > - **dnsglobe grew fastest for its size,** up 20% in two weeks.

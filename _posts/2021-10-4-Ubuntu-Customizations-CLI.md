@@ -14,6 +14,9 @@ thumbnail: /static/img/ubuntu-gsettings-header.svg
 
 ![Ubuntu dock and terminal: gsettings commands for minimize-on-click and dock transparency](/static/img/ubuntu-gsettings-header.svg){: width="1000" height="360"}
 
+![A laptop showing the Ubuntu boot screen](/static/img/photos/ubuntu-laptop.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Simon Law, [CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Ubuntu_laptop.jpg), via Wikimedia Commons.*
+
 ![Four Ubuntu tweaks: minimize on click, transparent dock, full path in Files, wallpaper slideshow](/static/img/ubuntu-gsettings-tweaks.svg){: width="1000" height="378"}
 
 ## How do I enable 'minimize on click' on Ubuntu dock

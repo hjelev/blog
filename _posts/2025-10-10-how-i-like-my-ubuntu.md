@@ -15,6 +15,9 @@ redirect_from:
 
 These are the GNOME extensions and apps I install right after a fresh Ubuntu install. They make the desktop feel closer to a classic taskbar layout.
 
+![A System76 laptop running Ubuntu with the GNOME desktop](/static/img/photos/ubuntu-laptop-system76.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Remember the dot, [CC0](https://commons.wikimedia.org/wiki/File:System76_lemu4.jpeg), via Wikimedia Commons.*
+
 For the command-line tweaks I apply (dock behaviour, transparency, a wallpaper slideshow), see [Ubuntu customizations from the command line]({% post_url 2021-10-4-Ubuntu-Customizations-CLI %}).
 
 ![Dash to Panel, Desktop Clock and ArcMenu extensions plus the Variety and AppImageLauncher apps](/static/img/my-ubuntu-setup.svg){: width="1000" height="397"}

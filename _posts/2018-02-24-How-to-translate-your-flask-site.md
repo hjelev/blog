@@ -14,6 +14,9 @@ redirect_from:
 
 This article will show you how to translate your Fask site using the python module Babel on a Debian based system running python 3.
 
+![A row of dictionaries in several languages](/static/img/photos/dictionaries.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Obaid Raza, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Dictionaries_in_different_languages.JPG), via Wikimedia Commons.*
+
 ![Flask-Babel workflow: tag strings with gettext, extract to messages.pot, init a locale, translate the .po file, compile to .mo; on changes re-extract and update](/static/img/flask-babel-flow.svg){: width="1000" height="273"}
 
 ## Install Flask-Babel

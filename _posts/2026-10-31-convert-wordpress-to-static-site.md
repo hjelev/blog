@@ -14,6 +14,9 @@ redirect_from:
 
 This month's [PHP2Shell vulnerabilities]({% post_url 2026-10-31-php2shell-php-vulnerabilities-october-2026 %}) were a good reminder of something a lot of us already knew: most WordPress sites don't need to run code on every page view. A blog, a portfolio, a docs site, a small business page. The content changes a few times a month, but the server boots PHP, opens a MySQL connection and runs a few dozen plugins for **every single visitor**.
 
+![A pyramid of WordPress-branded cubes at WordCamp Asia 2025](/static/img/photos/wordcamp-cubes.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Robert Sim, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Large_pyramid_of_cubes_as_decoration_at_WordCamp_Asia_2025_-_RSKY_-_08.jpg), via Wikimedia Commons.*
+
 A static site turns that around. You generate the HTML once, upload the files, and the web server just hands them out. No PHP, no database, no `wp-login.php` getting hammered by bots, no plugin updates at 2 AM. It's also faster and can be hosted for free.
 
 This blog has been static for years (it's Jekyll on GitHub Pages; I wrote about [building a static site with Pelican]({% post_url 2018-03-08-How-to-create-a-static-site-and-host-it %}) back in 2018). Here's how to get a WordPress site there.

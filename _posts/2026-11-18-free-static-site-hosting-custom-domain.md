@@ -12,6 +12,9 @@ thumbnail: /static/img/free-hosting-custom-domain-header.svg
 
 You don't need to pay for hosting to run a personal site, a project page, docs or a blog. If the site is **static**, meaning plain HTML, CSS, JavaScript and images, several big providers will host it for free. They'll serve it over HTTPS on **your own domain**, they won't inject ads or banners, and they won't put "Powered by X" in your footer.
 
+![A small home server setup: modem, router and drives on a desk](/static/img/photos/home-server-equipment.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Alan Levine, [CC BY 2.0](https://commons.wikimedia.org/wiki/File:Home_server_equipment.jpg), via Wikimedia Commons.*
+
 This blog is one of them: it's Jekyll on GitHub Pages, and the only thing I pay for is the domain.
 
 Below are the services that pass three tests: **$0 hosting**, **custom domain with free HTTPS**, and **no ads or forced branding**. After that comes a short list of services that look free but fail one of the tests.

@@ -13,6 +13,9 @@ redirect_from:
 
 `ls` has been listing files the same basic way for decades, and for plain output it's still fine. But a handful of modern replacements add colored, icon-annotated, Git-aware output while staying just as fast (or close to it) — and they're common enough now that you'll see them in a lot of dotfiles repos. Here's a rundown of the main options.
 
+![eza listing a project with icons, git status and a file grid in a terminal](/static/img/photos/shot-eza.webp){: width="1600" height="900" loading="lazy"}
+*eza -l --icons --git and eza --grid in this blog's repo, recorded with vhs.*
+
 ## eza
 
 [eza](https://github.com/eza-community/eza) is the most widely used option today, and it's specifically the **community-maintained continuation of `exa`** (more on that below) — `exa` was declared unmaintained, and a group of contributors forked it as `eza` to keep development going.

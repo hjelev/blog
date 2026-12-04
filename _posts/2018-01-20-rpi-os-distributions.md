@@ -14,6 +14,9 @@ redirect_from:
 
 ![Raspberry Pi operating systems: DietPi, RetroPie, Volumio and motionEyeOS SD cards](/static/img/rpi-os-header.svg){: width="1000" height="360"}
 
+![A Raspberry Pi 1, a Raspberry Pi 400 keyboard computer and a Raspberry Pi 5](/static/img/photos/rpi-1-400-5.webp){: width="1600" height="900" loading="lazy"}
+*Photo: SimonWaldherr, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_400_and_Pi_5.jpg), via Wikimedia Commons.*
+
 Collection of different OS Distributions for the SBC Raspberry Pi
 ------------
 - [motionEyeOS](https://github.com/ccrisan/motioneyeos){:target="_blank"} - a Linux distribution that turns your single board computer into a video surveillance system.
@@ -43,6 +46,5 @@ Collection of different OS Distributions for the SBC Raspberry Pi
 - [Minibian-wifi](https://sourceforge.net/p/minibian){:target="_blank"} - MINIBIAN is a minimal Raspbian-based Linux image for Raspberry Pi that fits on a 1GB SD card.
 
 [Raspberry Pi Disk Images – Definitive List](https://www.reddit.com/r/SBCGaming/wiki/pidiskimages_definitivelist){:target="_blank"}
-
 
 [//]: # "- [](){:target="_blank"} - "

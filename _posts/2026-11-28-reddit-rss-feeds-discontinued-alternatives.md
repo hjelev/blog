@@ -12,6 +12,9 @@ thumbnail: /static/img/reddit-rss-shutdown-header.svg
 
 If your feed reader has gone quiet on Reddit lately, it's not because nobody's posting. Reddit [announced on 30 September 2026](https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/) that it would end RSS support, and the feeds have now stopped. Every `/r/whatever/.rss` subscription in FreshRSS, Miniflux, Feedly or NetNewsWire is dead.
 
+![A tall stack of old newspapers](/static/img/photos/newspaper-stack.webp){: width="1600" height="900" loading="lazy"}
+*Photo: African Studies Centre Leiden, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Library_-_South_African_newspaper_stack_of_Die_Burger_-_2012.jpg), via Wikimedia Commons.*
+
 This post covers what the old URLs return now (it's a little sneaky), how to find the dead feeds in your reader, and what you can replace them with. Most replacements are stopgaps, and I explain why below.
 
 > **TL;DR**

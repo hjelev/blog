@@ -17,6 +17,9 @@ thumbnail: /static/img/squeezelite-header.svg
 
 The Squeezelite audio player is a wonderful headless solution, but getting it to run as a reliable, shareable background service on modern Linux distributions (like Ubuntu, Debian, or Fedora, especially those using PipeWire) can be a nightmare.
 
+![A pair of white KEF bookshelf speakers with a Hegel amplifier](/static/img/photos/hifi-speakers.webp){: width="1600" height="900" loading="lazy"}
+*Photo: david falkner, [CC BY 2.0](https://commons.wikimedia.org/wiki/File:KEF_and_Hegel_hifi_(31759558627).jpg), via Wikimedia Commons.*
+
 This post documents a common, frustrating error and the simple fix that allows Squeezelite to play music alongside other applications, like your browser (YouTube, Spotify Web, etc.).
 
 ## The Problem: The Audio "Host is Down" Loop

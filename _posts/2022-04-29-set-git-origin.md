@@ -15,6 +15,9 @@ redirect_from:
 
 GitHub no longer accepts your account password for Git over HTTPS. You need a personal access token, and typing it on every `git push` gets old quickly. Here are three ways to make Git remember it.
 
+![Two GitHub 'social coding' mugs](/static/img/photos/github-mug.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Jun OHWADA, [CC BY 2.0](https://commons.wikimedia.org/wiki/File:GitHub_Mug_2011_(5645541784).jpg), via Wikimedia Commons.*
+
 ## Option 1: put the token in the remote URL
 
 This is what I used originally. Set this in your `.bashrc` or `.zshrc` file:

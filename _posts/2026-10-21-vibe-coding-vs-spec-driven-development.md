@@ -13,6 +13,9 @@ redirect_from:
 
 AI coding agents have made writing code cheap. Knowing *what* code to write, and whether the result is right, hasn't gotten any cheaper. Two very different ways of working with AI have grown out of that: **vibe coding**, where you chat with the agent and react to what it builds, and **spec-driven development (SDD)**, where you write down what you want first and let the agent build from that document.
 
+![Two developers talking over a laptop](/static/img/photos/developers-laptop.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Wilfredo Rodríguez (Wilfredor), [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:FLISOL_2012_in_Venezuela,_Maracaibo_22.JPG), via Wikimedia Commons.*
+
 Neither one is "correct". They solve different problems, and knowing when to switch between them is the useful skill.
 
 ## What is vibe coding?

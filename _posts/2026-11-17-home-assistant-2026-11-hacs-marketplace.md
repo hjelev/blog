@@ -12,6 +12,9 @@ thumbnail: /static/img/ha-marketplace-2026-11-header.svg
 
 For years, the first thing almost everyone did after installing Home Assistant was install **HACS**. It's how you got the custom integrations, dashboard cards and themes that aren't in core: Mushroom cards, Bubble Card, Alexa Media Player, half the integrations for cheap Chinese devices.
 
+![The Home Assistant web dashboard with rooms, media and controls](/static/img/photos/home-assistant-frontend.webp){: width="1600" height="900" loading="lazy"}
+*Screenshot: Fabian.a, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Screenshot_of_Home_Assistant_Frontend.png), via Wikimedia Commons.*
+
 With **Home Assistant 2026.11** (released November 4) that's over, in a good way. HACS is now built into Home Assistant as the **Marketplace**, under **Settings → Marketplace**. There's nothing to install, it works on every installation type including plain Docker, and existing HACS setups are migrated automatically on the first start after the update.
 
 For most people this really is a non-event. But there are a few things worth checking before you click Update, and a few things that quietly stop working afterwards.

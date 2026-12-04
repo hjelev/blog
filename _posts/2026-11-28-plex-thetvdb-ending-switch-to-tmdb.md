@@ -12,6 +12,9 @@ thumbnail: /static/img/plex-thetvdb-header.svg
 
 On 20 November Plex [announced](https://forums.plex.tv/t/upcoming-change-thetvdb-metadata-support-ending-on-december-3rd/946215) that from **3 December 2026** "TheTVDB will no longer be available as a metadata source." The reason was short: "we weren't able to reach terms with the company that owns TheTVDB on a new agreement."
 
+![A bright living room with a TV and a laptop](/static/img/photos/living-room-tv.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Oliur Rahman ultralinx, [CC0](https://commons.wikimedia.org/wiki/File:Laptop_in_the_living_room_(Unsplash).jpg), via Wikimedia Commons.*
+
 Plex's advice is to switch to The Movie Database (TMDB). For most shows that takes a couple of clicks. For some it will scramble your episode titles. The deciding factor is which **episode order** your files are numbered in, so this post sorts your library into "switch now" and "leave alone", walks through the switch, and covers the options for shows that can't move yet.
 
 > **TL;DR**

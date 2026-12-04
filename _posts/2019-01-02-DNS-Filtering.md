@@ -19,6 +19,9 @@ redirect_from:
 It is very easy to block more than 90% of the ads you see when you browse the web or use applications on your phone. All you have to do is use filtered dns service.
 There are a couple of them lately and they all offer slightly different services. Some of them block advertisement and malware-serving domains other also offer "Family protection". 
 
+![A home broadband router with its status lights on](/static/img/photos/home-router-o2.webp){: width="1600" height="900" loading="lazy"}
+*Photo: GoddersUK, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:O2_Wireless_Box_IV.jpg), via Wikimedia Commons.*
+
 If you create an account at opendns.com you'll be able to choose from more than 50 customizable filtering categories and control what websites your children visit at home.
 
 The easiest way to change the DNS provider for your home network is to change your router network settings by pointing it to some of the DNS providers listed below.

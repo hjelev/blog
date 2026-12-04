@@ -13,6 +13,9 @@ redirect_from:
 
 Terminal file managers hit a sweet spot for a lot of people: faster than clicking through a GUI file browser, but with a real interface instead of typing `cd` and `ls` over and over. Below are some of the more actively-discussed options going into 2026, including a newer entry worth knowing about — **Shell Buddy**.
 
+![The Yazi file manager in a terminal with three panes and a file preview](/static/img/photos/shot-yazi.webp){: width="1600" height="900" loading="lazy"}
+*Yazi browsing this blog's _posts folder, with a live preview of the selected post.*
+
 
 ## Shell Buddy (sb)
 

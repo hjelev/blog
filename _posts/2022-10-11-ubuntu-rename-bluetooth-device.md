@@ -16,6 +16,9 @@ thumbnail: /static/img/bt-rename-header.svg
 
 Some Bluetooth devices show up in Ubuntu with unhelpful names like `S530` or a bare MAC address. You can give them an alias that's used in the Settings panel and the sound menu.
 
+![A JBL Flip Bluetooth speaker on a wooden table](/static/img/photos/bluetooth-speaker.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Trougnouf, [CC BY 4.0](https://commons.wikimedia.org/wiki/File:JBL_Flip_3_bluetooth_speaker_(DSCF2653).jpg), via Wikimedia Commons.*
+
 ![Option 1, bt-device, needs bluez-tools and renames by MAC or name in one command; option 2, bluetoothctl, is preinstalled: connect to the device, then set-alias](/static/img/bt-rename-options.svg){: width="1000" height="418"}
 
 ## Option 1: bt-device

@@ -16,6 +16,9 @@ redirect_from:
 
 To mount a Samba share every time Ubuntu boots, you add a line to `/etc/fstab`. Here's the quick version and a slightly safer one that keeps your password out of fstab.
 
+![A two-bay Synology NAS](/static/img/photos/nas-synology.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Piotr Doroszewski, [CC BY 4.0](https://commons.wikimedia.org/wiki/File:Synology_DS213%2B_-_2.jpg), via Wikimedia Commons.*
+
 ## Install cifs-utils
 
 ```

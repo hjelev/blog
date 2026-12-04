@@ -14,6 +14,9 @@ redirect_from:
 
 October has been a bad month for web runtimes. A week after [Brotli2Shell]({% post_url 2026-10-31-brotli2shell-cve-2026-111497 %}) hit Node.js and Python, PHP shipped emergency releases for **two critical bugs in the interpreter itself**. They're collectively called **PHP2Shell**: **CVE-2026-109618** and **CVE-2026-109619**, both rated **9.2 (CVSS v4.0)**.
 
+![A blue plush elePHPant, the PHP mascot](/static/img/photos/php-elephpant.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Atomic Taco, [CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Blue_Open_Goodies_ElePHPant_(23626304652).jpg), via Wikimedia Commons.*
+
 What makes these nasty is that they aren't WordPress bugs, or Laravel bugs, or plugin bugs. They sit in the code PHP runs **before your application even starts**. Any PHP script reachable over HTTP is enough, even one that only prints `hello`. No login, no special route, and your app's input filtering never gets a chance to run.
 
 Two days later PHP disclosed a third, narrower bug, **CVE-2026-115560**, which is **not fixed yet**.

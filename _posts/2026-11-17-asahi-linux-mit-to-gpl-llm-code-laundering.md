@@ -12,6 +12,9 @@ thumbnail: /static/img/asahi-mit-to-gpl-header.svg
 
 Asahi Linux, the project that made Linux actually usable on Apple Silicon Macs, is changing its license. In the [Linux 7.3 progress report](https://asahilinux.org/2026/11/progress-report-7-3/) (November 7, written by James Calligeros), the team announced they've decided to:
 
+![An open Apple MacBook Air with the M1 chip](/static/img/photos/macbook-air-m1.webp){: width="1600" height="900" loading="lazy"}
+*Photo: KKPCW, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Macbook_Air_2020_(M1)_-_1.jpg), via Wikimedia Commons.*
+
 > "begin the process of transitioning all of our repositories to the GNU General Public License version 2 or later."
 
 And, more bluntly:

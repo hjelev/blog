@@ -17,6 +17,9 @@ image: /static/img/og/nginx-multi-apps-header.png
 
 In this tutorial we assume that there are two python applications / sites running on ports 8000 and 8001 and we need to point example1.com to the application on port 8000 and example2.com to the application on port 8001.
 
+![A technician with a laptop working on a server rack](/static/img/photos/server-rack-technician.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Derrick Coetzee, [CC0](https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg), via Wikimedia Commons.*
+
 ![example1.com and example2.com both point at the server; nginx on port 80 forwards each to its own Python app on 127.0.0.1:8000 or 8001](/static/img/nginx-multi-apps-flow.svg){: width="1000" height="410"}
 
 First we need to make sure that the domains DNS is pointing to the external IP of our server.

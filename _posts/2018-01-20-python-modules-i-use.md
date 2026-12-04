@@ -12,6 +12,9 @@ redirect_from:
 
 ![Python modules I use: feedparser, paho-mqtt, BeautifulSoup and Fabric](/static/img/python-modules-header.svg){: width="1000" height="360"}
 
+![Python code in an editor next to a matplotlib plot](/static/img/photos/python-code-screen.webp){: width="1600" height="900" loading="lazy"}
+*Screenshot: MikeRun, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg), via Wikimedia Commons.*
+
 - [Markdown](https://pypi.python.org/pypi/Markdown) - Python implementation of Markdown.
 
 ![Python modules grouped: text and web parsing, remote and APIs, hardware and IoT, storage](/static/img/python-modules-groups.svg){: width="1000" height="356"}

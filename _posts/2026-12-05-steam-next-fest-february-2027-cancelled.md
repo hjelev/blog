@@ -18,18 +18,25 @@ This post covers what Valve said, the numbers behind it, what the cancellation m
 
 ## What Valve said
 
-The announcement is short. The key part, as quoted by [Aftermath](https://aftermath.site/valve-cancel-next-fest-steam/):
+The [announcement](https://store.steampowered.com/news/group/4145017/view/696530069632320391) is titled "An update on February 2027 Next Fest". Valve lists three problems. The first is the big one:
 
 > "The recent substantial increase in games and their associated content (like demos and DLCs) shipping on Steam has led to significant delays in our review process. These delays only get worse in the lead up to Next Fest due to the volume of demos seeking review in time to participate."
 
-Valve gave two more reasons:
+The other two:
 
 - **Next Fest has outgrown its format.** "The increase in games participating in Next Fest means we have to rework some aspects of how the fest works and how we merchandise games in order to present the best possible event to players."
 - **New developer accounts are stuck too.** "A significant influx in new partner signups via Steam Direct are waiting longer than normal to complete the onboarding process." Valve says it will share improvements to that process "in the coming weeks."
 
-There's no replacement event. Valve says its goal is to be ready with the changes "in time for the June fest", but that's a goal, not a promise. [Game Developer](https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements) points out that Valve didn't give a firm date. More details are due in early 2027.
+Valve also apologised: "We're sorry to be making this call, especially knowing how disruptive this is to the release plans of many developers." It isn't running a replacement fest later in the spring, and it has postponed the developer Q&A it had planned for 8 December. More details are due in early 2027.
 
-![Timeline: October 2026 Next Fest, cancellation on November 30, no February 2027 fest, details in early 2027, June 2027 as Valve's goal](/static/img/next-fest-cancel-timeline.svg){: width="1000" height="270"}
+Valve's goal is to be ready with the changes "in time for the June fest". The June 2027 Next Fest page is already up on Steam, and Valve's art for it lists **14–21 June, starting 10 AM PT**:
+
+![Valve's official banner for Steam Next Fest June 2027: NEXT FEST, a celebration of upcoming games, June 14 to 21 at 10 AM PT](/static/img/next-fest-cancel/june-2027-banner.webp){: width="1600" height="518" loading="lazy"}
+*Valve's art for the June 2027 edition, from the Next Fest page on Steam. Image: Valve.*
+
+Remember that Valve calls June a goal, not a promise. If the changes aren't ready, that edition could slip too.
+
+![Timeline: October 2026 Next Fest, cancellation on November 30, no February 2027 fest, details in early 2027, June 14–21, 2027 as Valve's goal](/static/img/next-fest-cancel-timeline.svg){: width="1000" height="270"}
 
 ## The numbers behind the backlog
 
@@ -50,8 +57,8 @@ For players this is a small loss: one fewer week of free demos. For small studio
 The rules make February's cancellation hurt more:
 
 - **Next Fest is for unreleased games only.** If your game launches before June, you can't take part in the June edition.
-- **There's no exception.** Game Developer notes that Valve's FAQ doesn't make one for games that planned around February.
-- **February registrations don't carry over automatically.** According to iTechPost, games registered for February are deregistered and stay eligible for a later fest, but you'll need to register again for June.
+- **There's no exception.** Valve's FAQ asks exactly this question: if you registered for February and ship before the next fest, can you still take part? The answer is "No, only unreleased games are eligible."
+- **February registrations don't carry over.** Valve's FAQ says it will deregister every February entry automatically. That keeps the game eligible for later fests, but you have to register for the June edition yourself, and you can do that now in Steamworks.
 
 So if you'd planned a spring launch after a February Next Fest, you now have three options:
 
@@ -95,6 +102,6 @@ Two caveats:
 
 Cancelling a Next Fest is the right call if it gets Valve's review times under control. A rushed event with 8,000 demos and a weeks-long queue doesn't help anyone, least of all small developers who lose the lottery for a front-page spot.
 
-What I'd like to see from the June edition is the discovery tools Valve hinted at: "a more personalized experience" and better ways to "drill down into their favorite genres and themes." With thousands of entries, the problem isn't getting a demo onto Steam anymore. It's getting anyone to see it.
+What I'd like to see in June are the player-side changes Valve listed: "a more personalized experience" from day one, "a measured amount of randomness to ensure that new games have a chance," and better tools to "drill down into their favorite genres and themes." The randomness part matters most to me. With thousands of entries, the problem isn't getting a demo onto Steam anymore. It's getting anyone to see it.
 
 Until then: keep an eye on Steam's demo filter, follow the developers you like, and keep an eye on itch.io's festival.

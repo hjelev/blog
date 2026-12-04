@@ -1,0 +1,290 @@
+{
+ "network-cable-closet": {
+  "title": "File:Cable closet bh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cable_closet_bh.jpg",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "data-center-blue": {
+  "title": "File:BalticServers data center.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+  "artist": "BalticServers.com",
+  "license": "CC BY-SA 3.0"
+ },
+ "data-center-aisle": {
+  "title": "File:Virginia Tech - data center.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+  "artist": "Christopher Bowns",
+  "license": "CC BY-SA 2.0"
+ },
+ "data-center-technicians": {
+  "title": "File:Data Center của CMC Telecom (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Data_Center_c%E1%BB%A7a_CMC_Telecom_(2).jpg",
+  "artist": "Daoducquan",
+  "license": "CC BY-SA 4.0"
+ },
+ "mikrotik-hap-ac2": {
+  "title": "File:MikroTik hAP ac2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MikroTik_hAP_ac2.jpg",
+  "artist": "Uhernandez",
+  "license": "CC BY 3.0"
+ },
+ "macbook-air-m1": {
+  "title": "File:Macbook Air 2020 (M1) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Macbook_Air_2020_(M1)_-_1.jpg",
+  "artist": "KKPCW",
+  "license": "CC BY-SA 4.0"
+ },
+ "ubuntu-desktop": {
+  "title": "File:Ubuntu 25.10 default desktop - English.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_25.10_default_desktop_-_English.png",
+  "artist": "Canonical Limited",
+  "license": "GPL"
+ },
+ "ubuntu-desktop-dock-off": {
+  "title": "File:Ubuntu 25.10 desktop dock off - English.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_25.10_desktop_dock_off_-_English.png",
+  "artist": "Canonical Limited",
+  "license": "GPL"
+ },
+ "ubuntu-desktop-dark": {
+  "title": "File:Ubuntu 25.04 default desktop dark - English.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_25.04_default_desktop_dark_-_English.png",
+  "artist": "Canonical Limited",
+  "license": "GPL"
+ },
+ "php-elephpant": {
+  "title": "File:Blue Open Goodies ElePHPant (23626304652).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Open_Goodies_ElePHPant_(23626304652).jpg",
+  "artist": "Atomic Taco from Seattle, WA, USA",
+  "license": "CC BY-SA 2.0"
+ },
+ "webcam-outdoor": {
+  "title": "File:Webcam (5282372873).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Webcam_(5282372873).jpg",
+  "artist": "Timo Newton-Syms from Helsinki, Finland and Chalfont St Giles, Bucks, UK",
+  "license": "CC BY-SA 2.0"
+ },
+ "padlock-keys": {
+  "title": "File:Solex 99 30 padlock with keys (DSCF2659).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
+  "artist": "Trougnouf",
+  "license": "CC BY 4.0"
+ },
+ "padlock-red": {
+  "title": "File:Padlock in Solna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Padlock_in_Solna.jpg",
+  "artist": "Sniper Zeta",
+  "license": "CC BY-SA 4.0"
+ },
+ "three-padlocks": {
+  "title": "File:Three padlocks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_padlocks.jpg",
+  "artist": "Mx. Granger",
+  "license": "CC0"
+ },
+ "nas-synology": {
+  "title": "File:Synology DS213+ - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Synology_DS213%2B_-_2.jpg",
+  "artist": "Piotr Doroszewski",
+  "license": "CC BY 4.0"
+ },
+ "bluetooth-speaker": {
+  "title": "File:JBL Flip 3 bluetooth speaker (DSCF2653).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JBL_Flip_3_bluetooth_speaker_(DSCF2653).jpg",
+  "artist": "Trougnouf",
+  "license": "CC BY 4.0"
+ },
+ "hifi-speakers": {
+  "title": "File:KEF and Hegel hifi (31759558627).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:KEF_and_Hegel_hifi_(31759558627).jpg",
+  "artist": "david falkner from Birmingham, England",
+  "license": "CC BY 2.0"
+ },
+ "developers-laptop": {
+  "title": "File:FLISOL 2012 in Venezuela, Maracaibo 22.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:FLISOL_2012_in_Venezuela,_Maracaibo_22.JPG",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC BY-SA 3.0"
+ },
+ "container-terminal": {
+  "title": "File:Container Terminal Tollerort, Vorhafen, Hamburg (P1080405).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Container_Terminal_Tollerort,_Vorhafen,_Hamburg_(P1080405).jpg",
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0"
+ },
+ "home-assistant-frontend": {
+  "title": "File:Screenshot of Home Assistant Frontend.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Screenshot_of_Home_Assistant_Frontend.png",
+  "artist": "Fabian.a",
+  "license": "CC BY-SA 4.0"
+ },
+ "server-rack-technician": {
+  "title": "File:Technician with laptop working on server rack at NERSC.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+  "artist": "Derrick Coetzee from Berkeley, CA, USA",
+  "license": "CC0"
+ },
+ "wikimedia-servers": {
+  "title": "File:Wikimedia Servers-0001 42.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wikimedia_Servers-0001_42.jpg",
+  "artist": "Helpameout",
+  "license": "CC BY-SA 3.0"
+ },
+ "home-server-debian": {
+  "title": "File:Home Server Debian.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Home_Server_Debian.jpg",
+  "artist": "PauleMiranda",
+  "license": "CC BY-SA 4.0"
+ },
+ "home-server-equipment": {
+  "title": "File:Home server equipment.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Home_server_equipment.jpg",
+  "artist": "Alan Levine",
+  "license": "CC BY 2.0"
+ },
+ "android-phone": {
+  "title": "File:OnePlus Nord smartphone displaying Android home screen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg",
+  "artist": "Gannu03",
+  "license": "CC BY-SA 4.0"
+ },
+ "turntable-vinyl": {
+  "title": "File:Vinyl Player Original.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vinyl_Player_Original.jpg",
+  "artist": "Ryankusumojr",
+  "license": "CC BY-SA 4.0"
+ },
+ "home-router": {
+  "title": "File:Huawei HG520V Home Gateway.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huawei_HG520V_Home_Gateway.jpg",
+  "artist": "Mk2010",
+  "license": "CC BY-SA 3.0"
+ },
+ "home-router-o2": {
+  "title": "File:O2 Wireless Box IV.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:O2_Wireless_Box_IV.jpg",
+  "artist": "GoddersUK",
+  "license": "CC BY-SA 3.0"
+ },
+ "windows-laptop-store": {
+  "title": "File:HP Laptop at Best Buy Edmonton 2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HP_Laptop_at_Best_Buy_Edmonton_2020.jpg",
+  "artist": "Rowanswiki",
+  "license": "CC0"
+ },
+ "wordpress-7-dashboard": {
+  "title": "File:WordPress 7.0 Dashboard.png",
+  "page": "https://commons.wikimedia.org/wiki/File:WordPress_7.0_Dashboard.png",
+  "artist": "WordPress Foundation",
+  "license": "GPL"
+ },
+ "wordcamp-cubes": {
+  "title": "File:Large pyramid of cubes as decoration at WordCamp Asia 2025 - RSKY - 08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Large_pyramid_of_cubes_as_decoration_at_WordCamp_Asia_2025_-_RSKY_-_08.jpg",
+  "artist": "Robert Sim",
+  "license": "CC BY-SA 4.0"
+ },
+ "codeberg-fosdem": {
+  "title": "File:2024-02-04 FOSDEM 027.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-02-04_FOSDEM_027.jpg",
+  "artist": "Nemo bis",
+  "license": "CC BY-SA 4.0"
+ },
+ "python-code-screen": {
+  "title": "File:Screen-python-code-matplotlib-physics-simulation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg",
+  "artist": "MikeRun",
+  "license": "CC BY-SA 4.0"
+ },
+ "github-mug": {
+  "title": "File:GitHub Mug 2011 (5645541784).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GitHub_Mug_2011_(5645541784).jpg",
+  "artist": "Jun OHWADA",
+  "license": "CC BY 2.0"
+ },
+ "living-room-tv": {
+  "title": "File:Laptop in the living room (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_in_the_living_room_(Unsplash).jpg",
+  "artist": "Oliur Rahman ultralinx",
+  "license": "CC0"
+ },
+ "dictionaries": {
+  "title": "File:Dictionaries in different languages.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Dictionaries_in_different_languages.JPG",
+  "artist": "Obaid Raza",
+  "license": "CC BY-SA 4.0"
+ },
+ "rpi-old-and-new": {
+  "title": "File:Raspberry Pi old and new.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_old_and_new.jpg",
+  "artist": "SimonWaldherr",
+  "license": "CC BY-SA 4.0"
+ },
+ "rpi-1-400-5": {
+  "title": "File:Raspberry Pi 1, Pi 400 and Pi 5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_400_and_Pi_5.jpg",
+  "artist": "SimonWaldherr",
+  "license": "CC BY-SA 4.0"
+ },
+ "rpi5-angle": {
+  "title": "File:Raspberry-Pi 5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raspberry-Pi_5.jpg",
+  "artist": "LeGeekLinux",
+  "license": "CC0"
+ },
+ "rpi5-board-dark": {
+  "title": "File:Raspberry Pi 5 Board.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_Board.jpg",
+  "artist": "SimonWaldherr",
+  "license": "CC BY-SA 4.0"
+ },
+ "rpi5-active-cooler": {
+  "title": "File:Raspberry Pi 5 with active cooler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5_with_active_cooler.jpg",
+  "artist": "SimonWaldherr",
+  "license": "CC BY 4.0"
+ },
+ "newspaper-stack": {
+  "title": "File:ASC Leiden - Library - South African newspaper stack of Die Burger - 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Library_-_South_African_newspaper_stack_of_Die_Burger_-_2012.jpg",
+  "artist": "African Studies Centre Leiden",
+  "license": "CC BY-SA 4.0"
+ },
+ "windows-10-laptop": {
+  "title": "File:Windows 10 Surface Laptop 2 at the Media Markt Sontplein, Groningen (2020).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Windows_10_Surface_Laptop_2_at_the_Media_Markt_Sontplein,_Groningen_(2020).jpg",
+  "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
+  "license": "CC BY-SA 4.0"
+ },
+ "ubuntu-release-cake": {
+  "title": "File:Linux App Summit 2022 – Ubuntu release party 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Linux_App_Summit_2022_%E2%80%93_Ubuntu_release_party_07.jpg",
+  "artist": "Elia Bona",
+  "license": "CC BY 4.0"
+ },
+ "ubuntu-laptop-system76": {
+  "title": "File:System76 lemu4.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:System76_lemu4.jpeg",
+  "artist": "Remember the dot",
+  "license": "CC0"
+ },
+ "ubuntu-laptop": {
+  "title": "File:Ubuntu laptop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ubuntu_laptop.jpg",
+  "artist": "Simon Law",
+  "license": "CC BY-SA 2.0"
+ },
+ "wordcamp-contributors": {
+  "title": "File:End of Contributor's Day at WordCamp Asia 2025 - RSKY - 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:End_of_Contributor%27s_Day_at_WordCamp_Asia_2025_-_RSKY_-_01.jpg",
+  "artist": "Robert Sim",
+  "license": "CC BY-SA 4.0"
+ },
+ "windows-key": {
+  "title": "File:Tecla de windows.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tecla_de_windows.JPG",
+  "artist": "EEIM",
+  "license": "CC BY-SA 4.0"
+ }
+}

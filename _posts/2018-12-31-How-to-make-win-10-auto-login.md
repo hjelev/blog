@@ -15,8 +15,8 @@ redirect_from:
 
 If you are like me and don't like to enter passwords each time you use your home computer, you'll like this.
 
-![A single Windows key cap from a keyboard](/static/img/photos/windows-key.webp){: width="1600" height="900" loading="lazy"}
-*Photo: EEIM, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tecla_de_windows.JPG), via Wikimedia Commons.*
+![An open golden padlock in front of a glowing four-pane blue window](/static/img/win-autologin/unlocked-window.webp){: width="1600" height="900" loading="lazy"}
+*Illustration made for this post.*
 
 This is the easiest way to automatically log in to Windows 10 without entering a password. It works on Windows 11 too.
 

@@ -23,12 +23,6 @@
   "artist": "Daoducquan",
   "license": "CC BY-SA 4.0"
  },
- "mikrotik-hap-ac2": {
-  "title": "File:MikroTik hAP ac2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:MikroTik_hAP_ac2.jpg",
-  "artist": "Uhernandez",
-  "license": "CC BY 3.0"
- },
  "macbook-air-m1": {
   "title": "File:Macbook Air 2020 (M1) - 1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Macbook_Air_2020_(M1)_-_1.jpg",
@@ -39,12 +33,6 @@
   "title": "File:Blue Open Goodies ElePHPant (23626304652).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Blue_Open_Goodies_ElePHPant_(23626304652).jpg",
   "artist": "Atomic Taco from Seattle, WA, USA",
-  "license": "CC BY-SA 2.0"
- },
- "webcam-outdoor": {
-  "title": "File:Webcam (5282372873).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Webcam_(5282372873).jpg",
-  "artist": "Timo Newton-Syms from Helsinki, Finland and Chalfont St Giles, Bucks, UK",
   "license": "CC BY-SA 2.0"
  },
  "padlock-keys": {
@@ -64,12 +52,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Three_padlocks.jpg",
   "artist": "Mx. Granger",
   "license": "CC0"
- },
- "nas-synology": {
-  "title": "File:Synology DS213+ - 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Synology_DS213%2B_-_2.jpg",
-  "artist": "Piotr Doroszewski",
-  "license": "CC BY 4.0"
  },
  "bluetooth-speaker": {
   "title": "File:JBL Flip 3 bluetooth speaker (DSCF2653).jpg",
@@ -125,29 +107,11 @@
   "artist": "Alan Levine",
   "license": "CC BY 2.0"
  },
- "android-phone": {
-  "title": "File:OnePlus Nord smartphone displaying Android home screen.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg",
-  "artist": "Gannu03",
-  "license": "CC BY-SA 4.0"
- },
  "turntable-vinyl": {
   "title": "File:Vinyl Player Original.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Vinyl_Player_Original.jpg",
   "artist": "Ryankusumojr",
   "license": "CC BY-SA 4.0"
- },
- "home-router": {
-  "title": "File:Huawei HG520V Home Gateway.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Huawei_HG520V_Home_Gateway.jpg",
-  "artist": "Mk2010",
-  "license": "CC BY-SA 3.0"
- },
- "home-router-o2": {
-  "title": "File:O2 Wireless Box IV.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:O2_Wireless_Box_IV.jpg",
-  "artist": "GoddersUK",
-  "license": "CC BY-SA 3.0"
  },
  "windows-laptop-store": {
   "title": "File:HP Laptop at Best Buy Edmonton 2020.jpg",
@@ -251,12 +215,6 @@
   "artist": "Robert Sim",
   "license": "CC BY-SA 4.0"
  },
- "windows-key": {
-  "title": "File:Tecla de windows.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Tecla_de_windows.JPG",
-  "artist": "EEIM",
-  "license": "CC BY-SA 4.0"
- },
  "shot-eza": {
   "own": true,
   "caption": "eza -l --icons --git and eza --grid in this blog's repo, recorded with vhs."
@@ -272,5 +230,29 @@
  "shot-lazygit": {
   "own": true,
   "caption": "lazygit on a copy of this blog's repo: commits on the left, the selected commit's diff on the right."
+ },
+ "tunnel-light-painting": {
+  "title": "File:Centrifugal Force 4 (152103017).jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Centrifugal_Force_4_(152103017).jpeg",
+  "artist": "Jan Bambach",
+  "license": "CC BY-SA 3.0"
+ },
+ "times-square-neon-ads": {
+  "title": "File:Times Square (delgaudm).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Times_Square_(delgaudm).jpg",
+  "artist": "delgaudm",
+  "license": "CC BY 2.0"
+ },
+ "tux-revoy-painting": {
+  "title": "File:2023-11-12 Linux-dev-fix-my-styluses by-David-Revoy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-11-12_Linux-dev-fix-my-styluses_by-David-Revoy.jpg",
+  "artist": "David Revoy",
+  "license": "CC BY 4.0"
+ },
+ "iss-live-cam-italy": {
+  "title": "File:ISSclouds over Italy05162014.png",
+  "page": "https://commons.wikimedia.org/wiki/File:ISSclouds_over_Italy05162014.png",
+  "artist": "NASA",
+  "license": "Public domain"
  }
 }

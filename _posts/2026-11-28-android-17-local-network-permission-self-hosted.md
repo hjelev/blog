@@ -12,8 +12,8 @@ thumbnail: /static/img/android-17-local-network-header.svg
 
 You update an app on your Android 17 phone and it can't reach your server any more. Login hangs. Sync never finishes. The server log shows **no request at all**, but the same app still works on mobile data through your reverse proxy, and other apps on the same phone reach the server fine.
 
-![An Android phone showing its home screen](/static/img/photos/android-phone.webp){: width="1600" height="900" loading="lazy"}
-*Photo: Gannu03, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg), via Wikimedia Commons.*
+![The official Android 17 badge: a green planet inside a magenta star shape](/static/img/android-17-local-network/android-17-badge.webp){: width="1600" height="900" loading="lazy"}
+*Image: Google, from the [Android 17 release announcement](https://android-developers.googleblog.com/2026/06/Android-17.html).*
 
 It's not your firewall or your DNS. Android 17 added a new runtime permission, `ACCESS_LOCAL_NETWORK`, and apps that target Android 17 can't open connections to your LAN without it. If the app doesn't ask for it, you get no prompt and no error message. The connection just times out.
 

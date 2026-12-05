@@ -15,8 +15,8 @@ redirect_from:
 
 Remote access is a cornerstone of any robust home lab or small business network. While there are many VPN flavors out there, WireGuard has quickly become the gold standard due to its incredible speed, lightweight footprint, and cryptographic security.
 
-![A MikroTik hAP ac2 router in front of its box](/static/img/photos/mikrotik-hap-ac2.webp){: width="1600" height="900" loading="lazy"}
-*Photo: Uhernandez, [CC BY 3.0](https://commons.wikimedia.org/wiki/File:MikroTik_hAP_ac2.jpg), via Wikimedia Commons.*
+![A spiral of sparks from a steel-wool light painting inside a dark tunnel](/static/img/photos/tunnel-light-painting.webp){: width="1600" height="900" loading="lazy"}
+*Photo: Jan Bambach, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Centrifugal_Force_4_(152103017).jpeg), via Wikimedia Commons.*
 
 If you run a MikroTik router (RouterOS v7+), you have a powerful enterprise-grade WireGuard server sitting right in your living room. In this article, we’ll walk through setting up WireGuard on your MikroTik router and configuring clients for both Android and Windows 11.
 

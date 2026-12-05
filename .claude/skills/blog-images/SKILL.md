@@ -8,6 +8,10 @@ description: Design and produce the image set for a blog post in this Jekyll rep
 Every post gets an **image set**, not a single header. Images are hand-written SVG in
 `static/img/`, one consistent visual system, rendered to PNG and *looked at* before they ship.
 
+**Mandatory: at least one eye-catching raster image per post** (artwork, an illustration, official
+art, a striking screenshot, or a photo) on top of the SVG set. It does not have to be a photo: a plain
+product shot (an old router, a NAS box) is a weak pick. A vector-only post is not finished. See §3b.
+
 ## 1. Plan the set first (before drawing anything)
 
 Read the whole post, then write a short plan listing each image, where it goes, and what
@@ -130,6 +134,31 @@ that built every image on the blog (Nov 2026). Copy the closest one when startin
 - Every claim in a figure must come from the post. Re-read the section before writing labels.
 - A figure must not repeat a code block or table that is already in the post.
 
+## 3b. The raster image (required for every post)
+
+It does not have to be a photo. Ask "would this stop someone scrolling?" A literal shot of the device
+the post mentions (an old router, a beige NAS) usually would not; artwork, an illustration or bold key
+art usually would. Pick the best on-topic source, in this order:
+1. **Official art from the subject itself**, e.g. a game's key art, an event's capsule (Steam:
+   `store.steampowered.com/events/ajaxgetpartnerevent?clan_accountid=…&announcement_gid=…`, sale-page
+   `localized_capsule_image`), or press-kit images. Credit as "Image: <owner>."
+2. **A real screenshot you record yourself** for CLI/TUI/app posts: vhs on a copy of this repo
+   (`PATH=/usr/bin:$PATH vhs tape`, because Homebrew's ttyd is broken). Set `HOME` to the scratch dir so the prompt shows
+   `~/blog` and no personal paths. Use `--icons=always --color=always` when piping, and set FontSize before `Hide`.
+3. **CC-licensed illustrations or artwork** (Commons and Openverse have illustrations, not only photos),
+   or a stylized composition you build and render to raster (dramatic lighting and depth, not a flat diagram).
+4. **A Wikimedia Commons photo**, only when the photo is itself striking, via `scripts/commons.py`:
+   `sheet "<query>"` → view the contact sheet → `get "File:…" <name> [gravity|fit]` →
+   `place <post-slug> <name> "<alt>"`. That writes a 1600×900 webp to `static/img/photos/` and inserts it
+   after the intro paragraph with the credit caption from `credits.json`. Register your own screenshots with
+   `commons.own(name, caption)`.
+
+Rules: look at every candidate and at the final crop. Reject near-blank desktops, white admin
+dashboards and crops that cut off the subject. Use `fit` for portrait photos. Never place the image
+between "run this" and its command: in list-style posts, put it right after the header. Alt text
+says what is actually in the photo (e.g. an older phone model), not what the post is about.
+Worked example: `examples/photos-2026-12-05.py`.
+
 ## 4. Files and naming
 
 - `static/img/<slug>-header.svg` — header (`<slug>` = short post slug, already used for the header)
@@ -169,5 +198,6 @@ View the resulting PNG too.
 
 ## 6. Finish
 
+- Confirm the post has its raster image (§3b) with a credit caption.
 - Report the image list (file, type, placement) to the user.
 - Never commit — leave the files for the user to review.

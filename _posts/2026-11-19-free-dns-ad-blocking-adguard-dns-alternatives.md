@@ -13,8 +13,8 @@ thumbnail: /static/img/free-dns-filtering-header.svg
 
 Changing one setting, your DNS server, blocks most ads and trackers on every device behind it, including smart TVs, phone apps and other things you can't install an ad blocker on. You don't need to install software, sign up or pay.
 
-![A black home router with an antenna](/static/img/photos/home-router.webp){: width="1600" height="900" loading="lazy"}
-*Photo: Mk2010, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Huawei_HG520V_Home_Gateway.jpg), via Wikimedia Commons.*
+![Agnar, AdGuard's Viking mascot, holding a green shield with a check mark](/static/img/free-dns-filtering/adguard-agnar.webp){: width="1600" height="900" loading="lazy"}
+*Image: AdGuard, from the [AdGuard media kit](https://adguard.com/en/media-materials.html).*
 
 I wrote about [DNS filtering]({% post_url 2019-01-02-DNS-Filtering %}) back in 2019, and the landscape has changed a lot since then. **dns0.eu shut down** in October 2025. **Mullvad closed its public DNS** on 2 November 2026. The EU launched its own resolver, **DNS4EU**, which has an ad-blocking profile. So here's a fresh list.
 

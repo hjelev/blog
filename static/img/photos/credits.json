@@ -254,5 +254,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:ISSclouds_over_Italy05162014.png",
   "artist": "NASA",
   "license": "Public domain"
+ },
+ "forgotten-dirty-computer": {
+  "title": "File:Old dirty working computer (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_dirty_working_computer_(Unsplash).jpg",
+  "artist": "Igor Ovsyannykov igorovsyannykov",
+  "license": "CC0"
+ },
+ "ibm-quantum-system-one": {
+  "title": "File:IBM Quantum System One.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg",
+  "artist": "OJB Quantum",
+  "license": "CC BY 4.0"
  }
 }

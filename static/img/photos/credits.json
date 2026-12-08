@@ -266,5 +266,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg",
   "artist": "OJB Quantum",
   "license": "CC BY 4.0"
+ },
+ "backblaze-storage-pod-red": {
+  "title": "File:StoragePod.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:StoragePod.jpg",
+  "artist": "ChrisDag",
+  "license": "CC BY 2.0"
+ },
+ "malicious-javascript-keyboard": {
+  "title": "File:Locky ransomware source code.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Locky_ransomware_source_code.jpg",
+  "artist": "Christiaan Colen",
+  "license": "CC BY-SA 2.0"
  }
 }

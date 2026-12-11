@@ -1,53 +1,53 @@
 ---
-title: "The Game Awards 2026 on Linux: Which Winners Can You Play on a Steam Deck?"
+title: "The Game Awards 2026 on Steam Machine: Which Winners Can You Play?"
 date: 2026-12-11
 categories: [gaming, linux]
-description: "GTA VI swept The Game Awards 2026, but it isn't on PC. Here are the winners that are on Steam, with Steam Deck, Steam Machine and ProtonDB ratings for each, what's blocked and why, and which announcements to wishlist."
-seo_title: "Game Awards 2026 Winners on Steam Deck and Linux"
+description: "GTA VI swept The Game Awards 2026, but it isn't on PC. Here are the winners that are on Steam, with Steam Machine and ProtonDB ratings for each, what's blocked and why, and which announcements to wishlist."
+seo_title: "Game Awards 2026 Winners on Steam Machine and Linux"
 image: /static/img/og/game-awards-2026-header.png
 thumbnail: /static/img/game-awards-2026-header.svg
 hero:
   kicker: "Gaming · The Game Awards"
-  title: ["Game Awards 2026", "on Steam Deck"]
+  title: ["Game Awards 2026", "on Steam Machine"]
   sub: "Which winners can you actually play on Linux?"
-  chip: "5 of 10 are Deck Verified"
+  chip: "6 of 10 are Verified"
   shots: [tga26-pbz-3, tga26-mina-2, tga26-witcher3-0, tga26-bigwalk-3, tga26-racer-2, tga26-dawnwalker-0, tga26-tokon-3, tga26-crimson-1, tga26-wwm-0, tga26-ac-3, tga26-w4-0, tga26-tokon-1]
 ---
 
-The Game Awards 2026 took place last night, and **Grand Theft Auto VI** won eight awards, including Game of the Year. If you play on Linux or a Steam Deck, that's the one winner everyone is talking about and you can't play it.
+The Game Awards 2026 took place last night, and **Grand Theft Auto VI** won eight awards, including Game of the Year. If you play on a Steam Machine or any other Linux PC, that's the one winner everyone is talking about and you can't play it.
 
-The rest of the list is much better. Ten of the winning games are on Steam, and five of those are Steam Deck Verified. I checked each one.
+The rest of the list is much better. Ten of the winning games are on Steam, and six of those are Steam Machine Verified. I have both a Steam Deck and a Steam Machine, but I mainly play on the Machine now, so that's the one I checked them for.
 
 ![Phantom Blade Zero: a swordsman in a wide hat faces a huge burning creature in a dark forest](/static/img/game-awards-2026/pbz.webp){: width="1600" height="900"}
-*Phantom Blade Zero won Best Action Game, and it's Deck Verified. Image: S-GAME.*
+*Phantom Blade Zero won Best Action Game, and it's Steam Machine Verified. Image: S-GAME.*
 
 > **TL;DR**
-> - **Play on the Deck today:** Mina the Hollower, Big Walk, Phantom Blade Zero, The Witcher 3 and Star Wars: Galactic Racer. All five are Verified.
-> - **Better on a Steam Machine or PC:** The Blood of Dawnwalker and Crimson Desert are too heavy for the Deck.
+> - **Play today:** Mina the Hollower, The Blood of Dawnwalker, Big Walk, Phantom Blade Zero, The Witcher 3 and Star Wars: Galactic Racer. All six are Verified.
+> - **Playable, but change the settings:** Crimson Desert. Valve says the defaults don't run well.
 > - **Blocked on Linux:** Marvel Tōkon: Fighting Souls, because of its anti-cheat.
 > - **Not on PC:** Grand Theft Auto VI, with no PC date from Rockstar.
 > - **Before you buy:** the Steam Winter Sale starts on 17 December.
 
-![Stat cards: 8 awards for GTA VI, 10 winners on Steam, 5 of them Steam Deck Verified, 1 with a native Linux build](/static/img/game-awards-2026-stats.svg){: width="1000" height="320"}
+![Stat cards: 8 awards for GTA VI, 10 winners on Steam, 6 of them Steam Machine Verified, 1 with a native Linux build](/static/img/game-awards-2026-stats.svg){: width="1000" height="320"}
 
 ## The winners, rated for Linux
 
-The Deck and Steam Machine columns are Valve's own ratings. ProtonDB is what Linux players report. I checked all three on 11 December.
+The Steam Machine column is Valve's own rating, where Verified means 1080p at 30 fps or better. ProtonDB is what Linux players report. I checked both on 11 December.
 
-| Game | Won | Steam Deck | Steam Machine | ProtonDB |
-|---|---|---|---|---|
-| [Mina the Hollower](https://store.steampowered.com/app/1875580/){: rel="nofollow"} | Best Independent Game | **Verified** | Verified | Platinum |
-| [Big Walk](https://store.steampowered.com/app/1478500/){: rel="nofollow"} | Best Multiplayer, Games for Impact | **Verified** | Verified | Platinum |
-| [Phantom Blade Zero](https://store.steampowered.com/app/4115450/){: rel="nofollow"} | Best Action Game | **Verified** | Verified | Platinum |
-| [The Witcher 3](https://store.steampowered.com/app/292030/){: rel="nofollow"} | Best Ongoing Game | **Verified** | Verified | Platinum |
-| [Star Wars: Galactic Racer](https://store.steampowered.com/app/4078430/){: rel="nofollow"} | Best Sports/Racing Game | **Verified** | Verified | Gold |
-| [The Blood of Dawnwalker](https://store.steampowered.com/app/3751260/){: rel="nofollow"} | Best RPG | Unsupported | Verified | Platinum |
-| [Crimson Desert](https://store.steampowered.com/app/3321460/){: rel="nofollow"} | Best Community Support | Unsupported | Playable | Gold |
-| [Where Winds Meet](https://store.steampowered.com/app/3564740/){: rel="nofollow"} | Best Mobile Game | Unsupported | Unsupported | Platinum |
-| [Marvel Tōkon: Fighting Souls](https://store.steampowered.com/app/3787240/){: rel="nofollow"} | Best Fighting Game | Unsupported | Unsupported | Borked |
-| [Little Nightmares VR](https://store.steampowered.com/app/2482940/){: rel="nofollow"} | Best VR/AR Game | Unsupported | Not rated | Too few reports |
+| Game | Won | Steam Machine | ProtonDB |
+|---|---|---|---|
+| [Mina the Hollower](https://store.steampowered.com/app/1875580/){: rel="nofollow"} | Best Independent Game | **Verified** | Platinum |
+| [Big Walk](https://store.steampowered.com/app/1478500/){: rel="nofollow"} | Best Multiplayer, Games for Impact | **Verified** | Platinum |
+| [Phantom Blade Zero](https://store.steampowered.com/app/4115450/){: rel="nofollow"} | Best Action Game | **Verified** | Platinum |
+| [The Witcher 3](https://store.steampowered.com/app/292030/){: rel="nofollow"} | Best Ongoing Game | **Verified** | Platinum |
+| [Star Wars: Galactic Racer](https://store.steampowered.com/app/4078430/){: rel="nofollow"} | Best Sports/Racing Game | **Verified** | Gold |
+| [The Blood of Dawnwalker](https://store.steampowered.com/app/3751260/){: rel="nofollow"} | Best RPG | **Verified** | Platinum |
+| [Crimson Desert](https://store.steampowered.com/app/3321460/){: rel="nofollow"} | Best Community Support | Playable | Gold |
+| [Where Winds Meet](https://store.steampowered.com/app/3564740/){: rel="nofollow"} | Best Mobile Game | Unsupported | Platinum |
+| [Marvel Tōkon: Fighting Souls](https://store.steampowered.com/app/3787240/){: rel="nofollow"} | Best Fighting Game | Unsupported | Borked |
+| [Little Nightmares VR](https://store.steampowered.com/app/2482940/){: rel="nofollow"} | Best VR/AR Game | Not rated | Too few reports |
 
-## The five to play on the Deck
+## The six to play on the Steam Machine
 
 ### Mina the Hollower
 
@@ -57,6 +57,15 @@ The Deck and Steam Machine columns are Valve's own ratings. ProtonDB is what Lin
 If you only pick one, pick this. It's a top-down action-adventure in a Game Boy Color style from the makers of Shovel Knight: you whip enemies, burrow underground and explore a cursed island. It's also the only winner with a **native Linux build**.
 
 Regular price: $19.99.
+
+### The Blood of Dawnwalker
+
+![The Blood of Dawnwalker: a swordsman seen from behind fights town guards at night by the light of a fire](/static/img/game-awards-2026/dawnwalker.webp){: width="1600" height="900" loading="lazy"}
+*Image: Rebel Wolves / Bandai Namco.*
+
+The Best RPG winner, and the one that shows what the Steam Machine is for. Valve rates it Unsupported on the Steam Deck because the graphics are too heavy, but it's Verified here. There's more on that gap in [Steam Machine vs Steam Deck]({% post_url 2026-11-29-steam-machine-vs-steam-deck %}).
+
+On sale for $63.99 (20% off).
 
 ### Big Walk
 
@@ -72,7 +81,7 @@ On sale for $14.99 (25% off) as I write this.
 ![Star Wars: Galactic Racer: low-flying racers speed across ice past a glowing orange tunnel](/static/img/game-awards-2026/racer.webp){: width="1600" height="900" loading="lazy"}
 *Image: Fuse Games.*
 
-High-speed racing in the Outer Rim, built around runs. It's the only one of the five below Platinum on ProtonDB, so skim the recent reports first. It also uses Denuvo with a limit of five machine activations, which is worth knowing if you like switching Proton versions.
+High-speed racing in the Outer Rim, built around runs. It's the only one of the six below Platinum on ProtonDB, so skim the recent reports first. It also uses Denuvo with a limit of five machine activations, which is worth knowing if you like switching Proton versions.
 
 On sale for $55.99 (30% off).
 
@@ -82,22 +91,19 @@ On sale for $55.99 (30% off).
 
 **The Witcher 3** won Best Ongoing Game eleven years after launch. Steam now sells it as the Remastered edition at $49.99. The base game is third on my [most-played list]({% post_url 2026-11-29-top-10-steam-games-last-five-years %}), so I'm not neutral.
 
-## Why the other five are "Unsupported"
+## What's wrong with the other four
 
-Valve uses one label for very different problems. Some you can work around and one you can't.
+The other four each have a different problem. Some you can work around and one you can't.
 
-![Four reasons winners are Unsupported: Dawnwalker and Crimson Desert are too heavy, Marvel Tōkon is blocked by anti-cheat, Where Winds Meet isn't supported on SteamOS but players report it runs, Little Nightmares VR needs a headset](/static/img/game-awards-2026-unsupported.svg){: width="1000" height="416"}
+![Why four winners aren't Verified: Crimson Desert needs lower settings, Marvel Tōkon is blocked by anti-cheat, Where Winds Meet isn't supported on SteamOS but players report it runs, Little Nightmares VR needs a headset](/static/img/game-awards-2026-unsupported.svg){: width="1000" height="416"}
 
-**The Blood of Dawnwalker and Crimson Desert** fail on graphics performance. Both start on SteamOS, so Linux isn't the problem. Dawnwalker is Verified on the Steam Machine, and Crimson Desert is Playable there. If you're choosing between the two devices, this is a good example of the gap: see [Steam Machine vs Steam Deck]({% post_url 2026-11-29-steam-machine-vs-steam-deck %}).
+**Crimson Desert** is Playable rather than Verified because the default settings are too heavy. It starts fine on SteamOS and the controller works, so lower the graphics settings before you judge it. It costs $69.99, and it's Gold on ProtonDB.
 
-![The Blood of Dawnwalker: a swordsman seen from behind fights town guards at night by the light of a fire](/static/img/game-awards-2026/dawnwalker.webp){: width="1600" height="900" loading="lazy"}
-*The Blood of Dawnwalker, Best RPG. Image: Rebel Wolves / Bandai Namco.*
-
-**Marvel Tōkon** is the real block. Valve lists its anti-cheat configuration as the reason on both devices, and [players get an anti-cheat error](https://www.digitalcitizen.life/marvel-tokon-fighting-souls-open-beta-fails-to-run-on-steam-deck-due-to-anti-cheat-error/) when they try to start it. It uses Easy Anti-Cheat, which can work under Proton if the developer turns it on. I wrote about [where that's heading]({% post_url 2026-12-03-fortnite-linux-easy-anti-cheat-v2 %}) when Fortnite came to Linux.
+**Marvel Tōkon** is the real block. Valve lists its anti-cheat configuration as the reason, so faster hardware won't help, and [players get an anti-cheat error](https://www.digitalcitizen.life/marvel-tokon-fighting-souls-open-beta-fails-to-run-on-steam-deck-due-to-anti-cheat-error/) when they try to start it. It uses Easy Anti-Cheat, which can work under Proton if the developer turns it on. I wrote about [where that's heading]({% post_url 2026-12-03-fortnite-linux-easy-anti-cheat-v2 %}) when Fortnite came to Linux.
 
 **Where Winds Meet** is the odd one. Valve says SteamOS isn't supported, but ProtonDB has it at Platinum from 261 reports. It's free, so trying it costs nothing, but a game without official support can stop working after any update.
 
-**Little Nightmares VR** needs a headset. It's Verified on Valve's Steam Frame.
+**Little Nightmares VR** needs a headset, so it has no Steam Machine rating. It's Verified on Valve's Steam Frame.
 
 ## What about GTA VI?
 
@@ -119,14 +125,14 @@ These were [shown at the awards](https://www.digitaltrends.com/gaming/the-game-a
 - **[Injustice 3](https://store.steampowered.com/app/4266320/){: rel="nofollow"}** (27 April 2027): DC fighting game. Wait for the anti-cheat details.
 - **[The Witcher 4](https://store.steampowered.com/app/5660540/){: rel="nofollow"}** (targeting 2028): won Most Anticipated Game.
 - **[It Takes Another Two](https://store.steampowered.com/app/4377440/){: rel="nofollow"}** and **[Dead Rising Wreckoning](https://store.steampowered.com/app/4270810/){: rel="nofollow"}** (2028).
-- **[Ace Attorney: Next Chapter](https://store.steampowered.com/app/5785190/){: rel="nofollow"}** (no date): the one most likely to suit a handheld.
+- **[Ace Attorney: Next Chapter](https://store.steampowered.com/app/5785190/){: rel="nofollow"}** (no date): probably the easiest of these to run.
 
 ![Armored Core: Prisoner's Vigil: a large mech with an arm cannon crackling with blue electricity](/static/img/game-awards-2026/ac.webp){: width="1600" height="900" loading="lazy"}
 *Armored Core: Prisoner's Vigil. Image: FromSoftware / Bandai Namco.*
 
 ![Timeline: Steam Winter Sale on December 17 2026, Injustice 3 on April 27 2027, Armored Core, Judas and KOTOR Remake in 2027, The Witcher 4, Dead Rising and It Takes Another Two in 2028, Ace Attorney with no date](/static/img/game-awards-2026-timeline.svg){: width="1000" height="290"}
 
-Steam lists all of them as Windows-only for now, so expect Proton. None has a Deck rating yet.
+Steam lists all of them as Windows-only for now, so expect Proton. None has a Steam Machine rating yet.
 
 ## Buy now or wait?
 
@@ -134,7 +140,7 @@ The [Steam Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}) s
 
 Two Game of the Year nominees also have big discounts right now:
 
-- **[007 First Light](https://store.steampowered.com/app/3768760/){: rel="nofollow"}:** $39.99 (50% off), Deck Verified.
-- **[Resident Evil Requiem](https://store.steampowered.com/app/3764200/){: rel="nofollow"}:** $39.89 (43% off), Deck Playable.
+- **[007 First Light](https://store.steampowered.com/app/3768760/){: rel="nofollow"}:** $39.99 (50% off), Steam Machine Verified.
+- **[Resident Evil Requiem](https://store.steampowered.com/app/3764200/){: rel="nofollow"}:** $39.89 (43% off), Steam Machine Verified.
 
-My pick for the holidays is Mina the Hollower: cheap, native on Linux, and made for a handheld.
+My pick for the holidays is Mina the Hollower: cheap, native on Linux, and Verified on the Steam Machine.

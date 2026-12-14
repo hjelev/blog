@@ -26,6 +26,7 @@ My library has 767 games, and 181 of them are tagged as pixel art. The 32 here a
 > - **Best rated:** Stardew Valley (98.5%), Vampire Survivors (98.4%) and Katana ZERO (98.0%).
 > - **Most reviewed:** Terraria with 1.26 million reviews.
 > - **Steam Machine:** 25 are Verified, the other 7 Playable. 23 also have native Linux versions.
+> - **Price history:** the 31 paid games cost $457 at full price, but $109 at their lowest ever prices. 19 of them have been $3 or less at some point.
 > - **My backlog:** Katana ZERO, Hotline Miami and Gunpoint are all in Steam's top five here, and I've played less than an hour of the three combined.
 
 ![Four numbers: I've played about 718 hours of these games, all are 93% positive or better, they have 3.4 million Steam reviews between them, and 25 of 32 are Steam Machine Verified](/static/img/top-pixel-games-numbers.svg){: width="1000" height="320"}
@@ -36,7 +37,7 @@ My library has 767 games, and 181 of them are tagged as pixel art. The 32 here a
 - **Enough reviews:** at least 500, so a small game with 40 reviews at 100% can't beat Terraria.
 - **Rating:** positive reviews divided by all reviews, in all languages. I took the 35 best-rated games that pass both tests and left out three: VVVVVV, Chroma Squad and Technobabylon. The lowest score left is 93.0% (rounded).
 - **Order:** by my playtime on Steam. The info line under each game shows its rating and where it ranks by rating among the 32.
-- **Data:** Steam's own review API wasn't answering when I checked, so the review counts come from SteamSpy, which copies them from Steam. They can be a few days behind. Steam Machine ratings and regular US prices come from the Steam store on December 15, 2026. The [Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}) starts on December 17, and most of these will be cheaper then.
+- **Data:** Steam's own review API wasn't answering when I checked, so the review counts come from SteamSpy, which copies them from Steam. They can be a few days behind. Steam Machine ratings and regular US prices come from the Steam store on December 15, 2026. Lowest-ever prices come from [IsThereAnyDeal](https://isthereanydeal.com/){: rel="nofollow"}: the lowest US price at any store it tracks, and the Steam low when another store was cheaper. The [Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}) starts on December 17, and most of these will be cheaper then.
 
 ## 1. Stardew Valley: 194.6 h
 
@@ -44,7 +45,7 @@ My library has 767 games, and 181 of them are tagged as pixel art. The 32 here a
 
 You inherit your grandfather's run-down farm and turn it into something. Crops, animals, fishing, a mine to dig through, a town full of people to befriend or marry, and co-op with friends. One person, Eric Barone, made all of it, and he's still adding free updates. It's my most-played game on this list by far.
 
-**98.5% positive** of 910,583 reviews (#1 of 32) · ConcernedApe, 2016 · Steam Machine: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/413150/){: rel="nofollow"}
+**98.5% positive** of 910,583 reviews (#1 of 32) · ConcernedApe, 2016 · Steam Machine: Verified · native Linux · $14.99, lowest ever [$7.49](https://isthereanydeal.com/game/stardew-valley/info/){: rel="nofollow"} on Steam (Feb 2021) · [Steam page](https://store.steampowered.com/app/413150/){: rel="nofollow"}
 
 ## 2. Terraria: 81.6 h
 
@@ -52,7 +53,7 @@ You inherit your grandfather's run-down farm and turn it into something. Crops, 
 
 Dig, build, explore and fight your way through a 2D world, from the surface down to hell. Over time it becomes a boss-rush game with hundreds of items to craft. It came out in 2011 and Re-Logic kept updating it for free for more than a decade. With 1.26 million reviews it's the most-reviewed game on this list.
 
-**97.5% positive** of 1,255,119 reviews (#4 of 32) · Re-Logic, 2011 · Steam Machine: Verified · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/105600/){: rel="nofollow"}
+**97.5% positive** of 1,255,119 reviews (#4 of 32) · Re-Logic, 2011 · Steam Machine: Verified · native Linux · $9.99, lowest ever [$1.99](https://isthereanydeal.com/game/terraria/info/){: rel="nofollow"} on Steam (Jun 2014) · [Steam page](https://store.steampowered.com/app/105600/){: rel="nofollow"}
 
 ## 3. Dave the Diver: 70.8 h
 
@@ -60,7 +61,7 @@ Dig, build, explore and fight your way through a 2D world, from the surface down
 
 By day you dive into a strange, ever-changing blue hole to catch fish. By night you run a sushi restaurant with what you caught. It keeps adding new systems, mini-games and silly story scenes. The 3D backgrounds with pixel-art characters on top look great on a big screen. I played it for 71 hours.
 
-**96.6% positive** of 146,590 reviews (#9 of 32) · MINTROCKET, 2023 · Steam Machine: Verified · Windows and macOS · $19.99 · [Steam page](https://store.steampowered.com/app/1868140/){: rel="nofollow"}
+**96.6% positive** of 146,590 reviews (#9 of 32) · MINTROCKET, 2023 · Steam Machine: Verified · Windows and macOS · $19.99, lowest ever [$7.10](https://isthereanydeal.com/game/dave-the-diver/info/){: rel="nofollow"} at GreenManGaming (Dec 2026), on Steam $9.99 · [Steam page](https://store.steampowered.com/app/1868140/){: rel="nofollow"}
 
 ## 4. Dead Cells: 68.0 h
 
@@ -68,7 +69,7 @@ By day you dive into a strange, ever-changing blue hole to catch fish. By night 
 
 A roguelike Metroidvania. You play a blob of cells that takes over a body and fights its way off a cursed island, dying and starting again with a few permanent unlocks each time. The combat is fast and precise and the animation is beautiful. Motion Twin and Evil Empire kept adding DLC for years, including a Castlevania crossover.
 
-**97.0% positive** of 158,137 reviews (#6 of 32) · Motion Twin, 2018 · Steam Machine: Verified · native Linux · $24.99 · [Steam page](https://store.steampowered.com/app/588650/){: rel="nofollow"}
+**97.0% positive** of 158,137 reviews (#6 of 32) · Motion Twin, 2018 · Steam Machine: Verified · native Linux · $24.99, lowest ever [$9.13](https://isthereanydeal.com/game/dead-cells/info/){: rel="nofollow"} at AllYouPlay (Dec 2023), on Steam $9.99 · [Steam page](https://store.steampowered.com/app/588650/){: rel="nofollow"}
 
 ## 5. Necesse: 56.7 h
 
@@ -76,7 +77,7 @@ A roguelike Metroidvania. You play a blob of cells that takes over a body and fi
 
 A sandbox survival game in an endless top-down world. You explore, fight bosses and build a settlement, and settlers move in and do the farming, cooking and crafting for you. It left Early Access in October 2025, and with 57 hours it's one of my most-played games in this post.
 
-**93.0% positive** of 25,096 reviews (#32 of 32) · Fair Games ApS, 2025 · Steam Machine: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/1169040/){: rel="nofollow"}
+**93.0% positive** of 25,096 reviews (#32 of 32) · Fair Games ApS, 2025 · Steam Machine: Verified · native Linux · $14.99, lowest ever [$3.34](https://isthereanydeal.com/game/necesse/info/){: rel="nofollow"} at AllYouPlay (Nov 2023), on Steam $4.99 · [Steam page](https://store.steampowered.com/app/1169040/){: rel="nofollow"}
 
 ## 6. Risk of Rain (2013): 46.1 h
 
@@ -84,7 +85,7 @@ A sandbox survival game in an endless top-down world. You explore, fight bosses 
 
 The original roguelike action platformer. You're stranded on an alien planet, the difficulty rises the longer you take, and items stack until your character is ridiculous. Hopoo Games later made the 3D Risk of Rain 2, and there's also a remake called Risk of Rain Returns. I've played the original for 46 hours.
 
-**93.0% positive** of 20,793 reviews (#31 of 32) · Hopoo Games, 2013 · Steam Machine: Playable · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/248820/){: rel="nofollow"}
+**93.0% positive** of 20,793 reviews (#31 of 32) · Hopoo Games, 2013 · Steam Machine: Playable · native Linux · $9.99, lowest ever [$1.64](https://isthereanydeal.com/game/risk-of-rain/info/){: rel="nofollow"} at Fanatical (Nov 2026), on Steam $1.99 · [Steam page](https://store.steampowered.com/app/248820/){: rel="nofollow"}
 
 ## 7. Teenage Mutant Ninja Turtles: Shredder's Revenge: 33.0 h
 
@@ -92,7 +93,7 @@ The original roguelike action platformer. You're stranded on an alien planet, th
 
 A beat 'em up made in the style of the 1987 cartoon and the old Konami arcade games. Up to six players, each with their own moves, and it's short and replayable. My 33 hours were mostly couch co-op.
 
-**94.5% positive** of 13,105 reviews (#21 of 32) · Tribute Games, 2022 · Steam Machine: Verified · native Linux · $24.99 · [Steam page](https://store.steampowered.com/app/1361510/){: rel="nofollow"}
+**94.5% positive** of 13,105 reviews (#21 of 32) · Tribute Games, 2022 · Steam Machine: Verified · native Linux · $24.99, lowest ever [$9.99](https://isthereanydeal.com/game/teenage-mutant-ninja-turtles-shredders-revenge/info/){: rel="nofollow"} at Humble Store (Jun 2026), on Steam $9.99 · [Steam page](https://store.steampowered.com/app/1361510/){: rel="nofollow"}
 
 ## 8. Crawl: 20.2 h
 
@@ -100,7 +101,7 @@ A beat 'em up made in the style of the 1987 cartoon and the old Konami arcade ga
 
 A dungeon crawler for up to four players where one of you is the hero and everyone else is a ghost. Ghosts possess traps and monsters to kill the hero, and whoever lands the killing blow becomes the hero. It's great fun on the couch, and it also works with bots.
 
-**95.1% positive** of 5,635 reviews (#17 of 32) · Powerhoof, 2017 · Steam Machine: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/293780/){: rel="nofollow"}
+**95.1% positive** of 5,635 reviews (#17 of 32) · Powerhoof, 2017 · Steam Machine: Verified · native Linux · $14.99, lowest ever [$2.78](https://isthereanydeal.com/game/crawl/info/){: rel="nofollow"} at Nuuvem (Aug 2015), on Steam $2.99 · [Steam page](https://store.steampowered.com/app/293780/){: rel="nofollow"}
 
 ## 9. Vampire Survivors: 19.9 h
 
@@ -108,7 +109,7 @@ A dungeon crawler for up to four players where one of you is the hero and everyo
 
 You only move. Your weapons fire on their own, the screen fills with thousands of monsters, and a run lasts 30 minutes. It started the whole survivors-like genre, and at $4.99 it's one of the cheapest games here. It's easy to lose an evening to one more run.
 
-**98.4% positive** of 254,695 reviews (#2 of 32) · poncle, 2022 · Steam Machine: Verified · Windows and macOS · $4.99 · [Steam page](https://store.steampowered.com/app/1794680/){: rel="nofollow"}
+**98.4% positive** of 254,695 reviews (#2 of 32) · poncle, 2022 · Steam Machine: Verified · Windows and macOS · $4.99, lowest ever [$2.69](https://isthereanydeal.com/game/vampire-survivors/info/){: rel="nofollow"} on Steam (Dec 2021) · [Steam page](https://store.steampowered.com/app/1794680/){: rel="nofollow"}
 
 ## 10. Halls of Torment: 19.4 h
 
@@ -116,7 +117,7 @@ You only move. Your weapons fire on their own, the screen fills with thousands o
 
 A survivors-like dressed up as a late-90s Diablo game, with dark dungeons, a classic loot screen and a red health orb. You walk, your attacks fire automatically, and you pick upgrades as you level up. It costs $6.66, which tells you something about its sense of humour.
 
-**95.3% positive** of 31,228 reviews (#14 of 32) · Chasing Carrots, 2024 · Steam Machine: Verified · native Linux · $6.66 · [Steam page](https://store.steampowered.com/app/2218750/){: rel="nofollow"}
+**95.3% positive** of 31,228 reviews (#14 of 32) · Chasing Carrots, 2024 · Steam Machine: Verified · native Linux · $6.66, lowest ever [$3.74](https://isthereanydeal.com/game/halls-of-torment/info/){: rel="nofollow"} on Steam (Sep 2024) · [Steam page](https://store.steampowered.com/app/2218750/){: rel="nofollow"}
 
 ## 11. Aground: 17.4 h
 
@@ -124,7 +125,7 @@ A survivors-like dressed up as a late-90s Diablo game, with dark dungeons, a cla
 
 You crash on an island with a few other survivors and start mining, crafting and building a settlement. Unlike most games like it, Aground has a story and a clear goal, and by the end you've gone much further than the island. I played it for 17 hours.
 
-**94.0% positive** of 1,853 reviews (#24 of 32) · Fancy Fish Games / SnöBox Studio, 2020 · Steam Machine: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/876650/){: rel="nofollow"}
+**94.0% positive** of 1,853 reviews (#24 of 32) · Fancy Fish Games / SnöBox Studio, 2020 · Steam Machine: Verified · native Linux · $14.99, lowest ever [$3.74](https://isthereanydeal.com/game/aground/info/){: rel="nofollow"} on Steam (May 2024) · [Steam page](https://store.steampowered.com/app/876650/){: rel="nofollow"}
 
 ## 12. Skul: The Hero Slayer: 16.8 h
 
@@ -132,7 +133,7 @@ You crash on an island with a few other survivors and start mining, crafting and
 
 A roguelite platformer where for once the heroes are the bad guys. You're Skul, a small skeleton out to rescue the Demon King, and you change class by swapping your skull for another one you find. There are dozens of skulls, and each plays like a different character.
 
-**93.4% positive** of 51,085 reviews (#27 of 32) · SOUTHPAW GAMES, 2021 · Steam Machine: Verified · native Linux · $19.99 · [Steam page](https://store.steampowered.com/app/1147560/){: rel="nofollow"}
+**93.4% positive** of 51,085 reviews (#27 of 32) · SOUTHPAW GAMES, 2021 · Steam Machine: Verified · native Linux · $19.99, lowest ever [$8.99](https://isthereanydeal.com/game/skul-the-hero-slayer/info/){: rel="nofollow"} at Newegg (Oct 2026), on Steam $9.99 · [Steam page](https://store.steampowered.com/app/1147560/){: rel="nofollow"}
 
 ## 13. Super House of Dead Ninjas: 16.1 h
 
@@ -140,7 +141,7 @@ A roguelite platformer where for once the heroes are the bad guys. You're Skul, 
 
 You fall down a tower floor by floor with a 30-second timer that only refills when you kill something. It's fast, frantic, and full of traps. Adult Swim Games published it. It was also on my [list of small pixel-art games]({% post_url 2026-11-29-small-pixel-art-steam-games %}).
 
-**96.3% positive** of 1,473 reviews (#11 of 32) · Megadev, 2013 · Steam Machine: Playable · Windows only · $19.99 · [Steam page](https://store.steampowered.com/app/224820/){: rel="nofollow"}
+**96.3% positive** of 1,473 reviews (#11 of 32) · Megadev, 2013 · Steam Machine: Playable · Windows only · $19.99, lowest ever [$0.69](https://isthereanydeal.com/game/super-house-of-dead-ninjas/info/){: rel="nofollow"} on Steam (Aug 2017) · [Steam page](https://store.steampowered.com/app/224820/){: rel="nofollow"}
 
 ## 14. Broforce: 14.6 h
 
@@ -148,7 +149,7 @@ You fall down a tower floor by floor with a 30-second timer that only refills wh
 
 A run-and-gun game where you play pixel-art parodies of 80s and 90s action heroes. Almost everything is destructible, so whole levels disappear in explosions. Rescuing a prisoner swaps you into a random new bro. It's at its best with up to four players on one couch.
 
-**97.0% positive** of 49,712 reviews (#7 of 32) · Free Lives, 2015 · Steam Machine: Playable · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/274190/){: rel="nofollow"}
+**97.0% positive** of 49,712 reviews (#7 of 32) · Free Lives, 2015 · Steam Machine: Playable · native Linux · $14.99, lowest ever [$2.52](https://isthereanydeal.com/game/broforce/info/){: rel="nofollow"} at 2game (Nov 2025), on Steam $2.99 · [Steam page](https://store.steampowered.com/app/274190/){: rel="nofollow"}
 
 ## 15. Enter the Gungeon: 10.1 h
 
@@ -156,7 +157,7 @@ A run-and-gun game where you play pixel-art parodies of 80s and 90s action heroe
 
 A bullet hell dungeon crawler. You fight your way down the Gungeon to find a gun that can kill the past. Hundreds of strange guns, enemies that are bullets themselves, and a dodge roll that you'll use constantly. It's hard, but each run teaches you something.
 
-**95.1% positive** of 79,880 reviews (#16 of 32) · Dodge Roll, 2016 · Steam Machine: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/311690/){: rel="nofollow"}
+**95.1% positive** of 79,880 reviews (#16 of 32) · Dodge Roll, 2016 · Steam Machine: Verified · native Linux · $14.99, lowest ever [$1.49](https://isthereanydeal.com/game/enter-the-gungeon/info/){: rel="nofollow"} on Steam (Mar 2025) · [Steam page](https://store.steampowered.com/app/311690/){: rel="nofollow"}
 
 ## 16. Super Bit Blaster XL: 8.6 h
 
@@ -164,7 +165,7 @@ A bullet hell dungeon crawler. You fight your way down the Gungeon to find a gun
 
 A fast arcade shoot 'em up in the style of 80s arcade games: a tiny ship, a dark arena and waves of neon enemies. Simple, addictive, and at $2.99 the cheapest paid game here. It was also on my [small pixel-art list]({% post_url 2026-11-29-small-pixel-art-steam-games %}).
 
-**94.4% positive** of 782 reviews (#23 of 32) · Adamvision Studios, 2020 · Steam Machine: Verified · native Linux · $2.99 · [Steam page](https://store.steampowered.com/app/865040/){: rel="nofollow"}
+**94.4% positive** of 782 reviews (#23 of 32) · Adamvision Studios, 2020 · Steam Machine: Verified · native Linux · $2.99, lowest ever [$0.47](https://isthereanydeal.com/game/super-bit-blaster-xl/info/){: rel="nofollow"} on Steam (Feb 2023) · [Steam page](https://store.steampowered.com/app/865040/){: rel="nofollow"}
 
 ## 17. Carrion: 4.6 h
 
@@ -172,7 +173,7 @@ A fast arcade shoot 'em up in the style of 80s arcade games: a tiny ship, a dark
 
 A reverse horror game. You're the red, tentacled monster escaping a research facility, and the scientists are the ones who should be scared. You grow bigger as you eat people, and you get new powers. It's short, about four or five hours, which is about how long I played.
 
-**94.4% positive** of 34,230 reviews (#22 of 32) · Phobia Game Studio, 2020 · Steam Machine: Verified · native Linux · $19.99 · [Steam page](https://store.steampowered.com/app/953490/){: rel="nofollow"}
+**94.4% positive** of 34,230 reviews (#22 of 32) · Phobia Game Studio, 2020 · Steam Machine: Verified · native Linux · $19.99, lowest ever [$1.99](https://isthereanydeal.com/game/carrion/info/){: rel="nofollow"} on Steam (Jun 2026) · [Steam page](https://store.steampowered.com/app/953490/){: rel="nofollow"}
 
 ## 18. Nuclear Throne: 4.2 h
 
@@ -180,7 +181,7 @@ A reverse horror game. You're the red, tentacled monster escaping a research fac
 
 A top-down roguelike shooter about mutants fighting through a post-apocalyptic wasteland to reach the Nuclear Throne. Runs are short, fast and very hard. Each character has its own power, and you pick new mutations as you go. Vlambeer streamed its development live during Early Access.
 
-**96.4% positive** of 15,216 reviews (#10 of 32) · Vlambeer, 2015 · Steam Machine: Verified · native Linux · $11.99 · [Steam page](https://store.steampowered.com/app/242680/){: rel="nofollow"}
+**96.4% positive** of 15,216 reviews (#10 of 32) · Vlambeer, 2015 · Steam Machine: Verified · native Linux · $11.99, lowest ever [$1.19](https://isthereanydeal.com/game/nuclear-throne/info/){: rel="nofollow"} on Steam (Mar 2020) · [Steam page](https://store.steampowered.com/app/242680/){: rel="nofollow"}
 
 ## 19. Huntdown: 4.1 h
 
@@ -188,7 +189,7 @@ A top-down roguelike shooter about mutants fighting through a post-apocalyptic w
 
 An 80s-style run-and-gun. Three bounty hunters clean up a dystopian city overrun by gangs, one boss at a time. It's full of VHS-era action film references and big, colourful explosions, and two players can play together.
 
-**94.9% positive** of 4,135 reviews (#20 of 32) · Easy Trigger Games, 2021 · Steam Machine: Verified · native Linux · $19.99 · [Steam page](https://store.steampowered.com/app/598550/){: rel="nofollow"}
+**94.9% positive** of 4,135 reviews (#20 of 32) · Easy Trigger Games, 2021 · Steam Machine: Verified · native Linux · $19.99, lowest ever [$3.60](https://isthereanydeal.com/game/huntdown/info/){: rel="nofollow"} at GreenManGaming (Oct 2026), on Steam $3.99 · [Steam page](https://store.steampowered.com/app/598550/){: rel="nofollow"}
 
 ## 20. Noita: 3.8 h
 
@@ -196,7 +197,7 @@ An 80s-style run-and-gun. Three bounty hunters clean up a dystopian city overrun
 
 Every pixel in Noita is simulated. Fire spreads, wood burns, liquids flow and gases explode. You're a witch going deeper into a mine, and you build your own spells by combining parts in wands. It's a roguelite, and most of your deaths are your own fault, usually from something you set on fire.
 
-**95.1% positive** of 82,420 reviews (#15 of 32) · Nolla Games, 2020 · Steam Machine: Verified · Windows only · $19.99 · [Steam page](https://store.steampowered.com/app/881100/){: rel="nofollow"}
+**95.1% positive** of 82,420 reviews (#15 of 32) · Nolla Games, 2020 · Steam Machine: Verified · Windows only · $19.99, lowest ever [$7.99](https://isthereanydeal.com/game/noita/info/){: rel="nofollow"} on Steam (Apr 2024) · [Steam page](https://store.steampowered.com/app/881100/){: rel="nofollow"}
 
 ## 21. Door Kickers: Action Squad: 1.5 h
 
@@ -204,7 +205,7 @@ Every pixel in Noita is simulated. Fire spreads, wood burns, liquids flow and ga
 
 A side-scrolling SWAT action game, a spin-off of the top-down tactics game Door Kickers. You breach rooms, rescue hostages and defuse bombs, alone or in online or couch co-op. It was also on my [small pixel-art list]({% post_url 2026-11-29-small-pixel-art-steam-games %}).
 
-**95.0% positive** of 8,813 reviews (#19 of 32) · PixelShard / KillHouse Games, 2018 · Steam Machine: Verified · Windows only · $13.99 · [Steam page](https://store.steampowered.com/app/686200/){: rel="nofollow"}
+**95.0% positive** of 8,813 reviews (#19 of 32) · PixelShard / KillHouse Games, 2018 · Steam Machine: Verified · Windows only · $13.99, lowest ever [$2.09](https://isthereanydeal.com/game/door-kickers-action-squad/info/){: rel="nofollow"} at Fanatical (Nov 2026), on Steam $2.09 · [Steam page](https://store.steampowered.com/app/686200/){: rel="nofollow"}
 
 ## 22. Streets of Rogue: 1.4 h
 
@@ -212,7 +213,7 @@ A side-scrolling SWAT action game, a spin-off of the top-down tactics game Door 
 
 An immersive sim crossed with a roguelike. Each run is a randomly generated city with missions, and you can solve them however you like. Hack the security, bribe the bouncer, dig through the wall or poison the air vents. There are dozens of characters, from a gorilla to a doctor, and up to four players can play together.
 
-**96.2% positive** of 17,327 reviews (#12 of 32) · Matt Dabrowski, 2019 · Steam Machine: Playable · native Linux · $19.99 · [Steam page](https://store.steampowered.com/app/512900/){: rel="nofollow"}
+**96.2% positive** of 17,327 reviews (#12 of 32) · Matt Dabrowski, 2019 · Steam Machine: Playable · native Linux · $19.99, lowest ever [$1.99](https://isthereanydeal.com/game/streets-of-rogue/info/){: rel="nofollow"} at Fanatical (Jul 2026), on Steam $3.99 · [Steam page](https://store.steampowered.com/app/512900/){: rel="nofollow"}
 
 ## 23. Relic Hunters Zero: Remix: 1.1 h
 
@@ -232,7 +233,7 @@ Steam players like these nine just as much as the rest, and three of them (Katan
 
 A fast action roguelite for up to four players, online or on one couch. You play legendary knights fighting the mad sorcerer Praxis, combining weapons, skills and relics in each run. I've only tried it for about 45 minutes so far.
 
-**93.6% positive** of 6,142 reviews (#25 of 32) · Doom Turtle, 2023 · Steam Machine: Verified · Windows only · $19.99 · [Steam page](https://store.steampowered.com/app/1135230/){: rel="nofollow"}
+**93.6% positive** of 6,142 reviews (#25 of 32) · Doom Turtle, 2023 · Steam Machine: Verified · Windows only · $19.99, lowest ever [$2.39](https://isthereanydeal.com/game/ember-knights/info/){: rel="nofollow"} at Dreamgame (Oct 2024), on Steam $6.99 · [Steam page](https://store.steampowered.com/app/1135230/){: rel="nofollow"}
 
 ## 25. Gravity Circuit: 42 min
 
@@ -240,7 +241,7 @@ A fast action roguelite for up to four players, online or on one couch. You play
 
 An action platformer in the style of the Mega Man X games. You play Kai, a robot who fights with his fists and a grappling hook, and each boss you beat gives you new moves. It looks and sounds like a lost 16-bit game. I've only played the first levels.
 
-**95.1% positive** of 3,073 reviews (#18 of 32) · Domesticated Ant Games, 2023 · Steam Machine: Verified · native Linux · $16.99 · [Steam page](https://store.steampowered.com/app/858710/){: rel="nofollow"}
+**95.1% positive** of 3,073 reviews (#18 of 32) · Domesticated Ant Games, 2023 · Steam Machine: Verified · native Linux · $16.99, lowest ever [$4.18](https://isthereanydeal.com/game/gravity-circuit/info/){: rel="nofollow"} at GreenManGaming (Dec 2026), on Steam $5.94 · [Steam page](https://store.steampowered.com/app/858710/){: rel="nofollow"}
 
 ## 26. TowerFall Ascension: 38 min
 
@@ -248,7 +249,7 @@ An action platformer in the style of the Mega Man X games. You play Kai, a robot
 
 An arena game for up to four players with bows. You have a few arrows, you have to pick them up again after you shoot, and you can also stomp on heads. It's best played on a couch with friends, which is probably why I have so little time in it. It's from Maddy Thorson, who later made Celeste.
 
-**95.6% positive** of 2,965 reviews (#13 of 32) · Maddy Makes Games / Extremely OK Games, 2014 · Steam Machine: Playable · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/251470/){: rel="nofollow"}
+**95.6% positive** of 2,965 reviews (#13 of 32) · Maddy Makes Games / Extremely OK Games, 2014 · Steam Machine: Playable · native Linux · $14.99, lowest ever [$2.99](https://isthereanydeal.com/game/towerfall-ascension/info/){: rel="nofollow"} on Steam (Jan 2020) · [Steam page](https://store.steampowered.com/app/251470/){: rel="nofollow"}
 
 ## 27. Katana ZERO: 37 min
 
@@ -256,7 +257,7 @@ An arena game for up to four players with bows. You have a few arrows, you have 
 
 A neo-noir action platformer about a samurai assassin who can slow down time. One hit kills you and one hit kills them, so every level is a short, bloody puzzle you replay until it's perfect. The story is told through dialogue you can interrupt, and it gets strange fast. I've barely started it.
 
-**98.0% positive** of 66,848 reviews (#3 of 32) · Askiisoft, 2019 · Steam Machine: Verified · Windows and macOS · $14.99 · [Steam page](https://store.steampowered.com/app/460950/){: rel="nofollow"}
+**98.0% positive** of 66,848 reviews (#3 of 32) · Askiisoft, 2019 · Steam Machine: Verified · Windows and macOS · $14.99, lowest ever [$6.59](https://isthereanydeal.com/game/katana-zero/info/){: rel="nofollow"} at GameBillet (Jul 2022), on Steam $7.49 · [Steam page](https://store.steampowered.com/app/460950/){: rel="nofollow"}
 
 ## 28. Death Road to Canada: 25 min
 
@@ -264,7 +265,7 @@ A neo-noir action platformer about a samurai assassin who can slow down time. On
 
 A road-trip roguelike. You drive a car full of strangers from Florida to Canada through a zombie apocalypse, scavenge for food and gas, recruit odd people and rescue dogs. Random events decide who argues, who leaves and who gets eaten. Every run tells a different stupid story.
 
-**93.0% positive** of 9,185 reviews (#30 of 32) · Rocketcat Games / Madgarden, 2016 · Steam Machine: Verified · native Linux · $14.99 · [Steam page](https://store.steampowered.com/app/252610/){: rel="nofollow"}
+**93.0% positive** of 9,185 reviews (#30 of 32) · Rocketcat Games / Madgarden, 2016 · Steam Machine: Verified · native Linux · $14.99, lowest ever [$2.24](https://isthereanydeal.com/game/death-road-to-canada/info/){: rel="nofollow"} on Steam (Jun 2026) · [Steam page](https://store.steampowered.com/app/252610/){: rel="nofollow"}
 
 ## 29. Hotline Miami: 6 min
 
@@ -272,7 +273,7 @@ A road-trip roguelike. You drive a car full of strangers from Florida to Canada 
 
 A fast, brutal top-down action game set in Miami in 1989. You wear an animal mask, get strange phone calls and clear buildings full of mobsters. One hit kills you, so you die and restart constantly, to one of the best synthwave soundtracks in games. It's still on my list.
 
-**96.8% positive** of 111,882 reviews (#8 of 32) · Dennaton Games, 2012 · Steam Machine: Verified · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/219150/){: rel="nofollow"}
+**96.8% positive** of 111,882 reviews (#8 of 32) · Dennaton Games, 2012 · Steam Machine: Verified · native Linux · $9.99, lowest ever [$0.75](https://isthereanydeal.com/game/hotline-miami/info/){: rel="nofollow"} at Nuuvem (Dec 2014), on Steam $0.99 · [Steam page](https://store.steampowered.com/app/219150/){: rel="nofollow"}
 
 ## 30. Gunpoint: not played yet
 
@@ -280,7 +281,7 @@ A fast, brutal top-down action game set in Miami in 1989. You wear an animal mas
 
 A stealth puzzle game about a freelance spy. Your best tool is the Crosslink, a gadget that lets you rewire the building's lights, doors and cameras so they work against the guards. You can also just pounce on them. It's short, funny and clever, and I still haven't played it.
 
-**97.5% positive** of 10,292 reviews (#5 of 32) · Suspicious Developments, 2013 · Steam Machine: Playable · native Linux · $9.99 · [Steam page](https://store.steampowered.com/app/206190/){: rel="nofollow"}
+**97.5% positive** of 10,292 reviews (#5 of 32) · Suspicious Developments, 2013 · Steam Machine: Playable · native Linux · $9.99, lowest ever [$1.49](https://isthereanydeal.com/game/gunpoint/info/){: rel="nofollow"} on Steam (Aug 2024) · [Steam page](https://store.steampowered.com/app/206190/){: rel="nofollow"}
 
 ## 31. Kathy Rain: not played yet
 
@@ -288,7 +289,7 @@ A stealth puzzle game about a freelance spy. Your best tool is the Crosslink, a 
 
 A point-and-click mystery set in the 90s. Kathy, a journalism student, goes back to her small hometown after her grandfather dies and starts digging into what really happened to him. It's dark, well written and only a few hours long. Raw Fury published it, and I haven't played it yet.
 
-**93.5% positive** of 1,869 reviews (#26 of 32) · Clifftop Games, 2016 · Steam Machine: Playable · Windows and macOS · $9.99 · [Steam page](https://store.steampowered.com/app/370910/){: rel="nofollow"}
+**93.5% positive** of 1,869 reviews (#26 of 32) · Clifftop Games, 2016 · Steam Machine: Playable · Windows and macOS · $9.99, lowest ever [$0.99](https://isthereanydeal.com/game/kathy-rain/info/){: rel="nofollow"} on Steam (May 2025) · [Steam page](https://store.steampowered.com/app/370910/){: rel="nofollow"}
 
 ## 32. DISTRAINT: Deluxe Edition: not played yet
 
@@ -296,46 +297,57 @@ A point-and-click mystery set in the 90s. Kathy, a journalism student, goes back
 
 A short psychological horror game. Price wants to become a partner in his firm, and to get there he takes away an old woman's home. The game is about the guilt that follows. Jesse Makkonen made it alone, and it takes about two hours. Another one I haven't played.
 
-**93.4% positive** of 7,741 reviews (#28 of 32) · Jesse Makkonen, 2015 · Steam Machine: Verified · Windows only · $4.99 · [Steam page](https://store.steampowered.com/app/395170/){: rel="nofollow"}
+**93.4% positive** of 7,741 reviews (#28 of 32) · Jesse Makkonen, 2015 · Steam Machine: Verified · Windows only · $4.99, lowest ever [$0.49](https://isthereanydeal.com/game/distraint-deluxe-edition/info/){: rel="nofollow"} on Steam (Mar 2019) · [Steam page](https://store.steampowered.com/app/395170/){: rel="nofollow"}
 
 ## All 32 at a glance
 
-| # | Game | I played | Rating | Reviews | Steam Machine | Price |
-|---|---|---:|---:|---:|---|---:|
-| 1 | [Stardew Valley](https://store.steampowered.com/app/413150/){: rel="nofollow"} | 194.6 h | 98.5% | 910,583 | Verified | $14.99 |
-| 2 | [Terraria](https://store.steampowered.com/app/105600/){: rel="nofollow"} | 81.6 h | 97.5% | 1,255,119 | Verified | $9.99 |
-| 3 | [Dave the Diver](https://store.steampowered.com/app/1868140/){: rel="nofollow"} | 70.8 h | 96.6% | 146,590 | Verified | $19.99 |
-| 4 | [Dead Cells](https://store.steampowered.com/app/588650/){: rel="nofollow"} | 68.0 h | 97.0% | 158,137 | Verified | $24.99 |
-| 5 | [Necesse](https://store.steampowered.com/app/1169040/){: rel="nofollow"} | 56.7 h | 93.0% | 25,096 | Verified | $14.99 |
-| 6 | [Risk of Rain (2013)](https://store.steampowered.com/app/248820/){: rel="nofollow"} | 46.1 h | 93.0% | 20,793 | Playable | $9.99 |
-| 7 | [Teenage Mutant Ninja Turtles: Shredder's Revenge](https://store.steampowered.com/app/1361510/){: rel="nofollow"} | 33.0 h | 94.5% | 13,105 | Verified | $24.99 |
-| 8 | [Crawl](https://store.steampowered.com/app/293780/){: rel="nofollow"} | 20.2 h | 95.1% | 5,635 | Verified | $14.99 |
-| 9 | [Vampire Survivors](https://store.steampowered.com/app/1794680/){: rel="nofollow"} | 19.9 h | 98.4% | 254,695 | Verified | $4.99 |
-| 10 | [Halls of Torment](https://store.steampowered.com/app/2218750/){: rel="nofollow"} | 19.4 h | 95.3% | 31,228 | Verified | $6.66 |
-| 11 | [Aground](https://store.steampowered.com/app/876650/){: rel="nofollow"} | 17.4 h | 94.0% | 1,853 | Verified | $14.99 |
-| 12 | [Skul: The Hero Slayer](https://store.steampowered.com/app/1147560/){: rel="nofollow"} | 16.8 h | 93.4% | 51,085 | Verified | $19.99 |
-| 13 | [Super House of Dead Ninjas](https://store.steampowered.com/app/224820/){: rel="nofollow"} | 16.1 h | 96.3% | 1,473 | Playable | $19.99 |
-| 14 | [Broforce](https://store.steampowered.com/app/274190/){: rel="nofollow"} | 14.6 h | 97.0% | 49,712 | Playable | $14.99 |
-| 15 | [Enter the Gungeon](https://store.steampowered.com/app/311690/){: rel="nofollow"} | 10.1 h | 95.1% | 79,880 | Verified | $14.99 |
-| 16 | [Super Bit Blaster XL](https://store.steampowered.com/app/865040/){: rel="nofollow"} | 8.6 h | 94.4% | 782 | Verified | $2.99 |
-| 17 | [Carrion](https://store.steampowered.com/app/953490/){: rel="nofollow"} | 4.6 h | 94.4% | 34,230 | Verified | $19.99 |
-| 18 | [Nuclear Throne](https://store.steampowered.com/app/242680/){: rel="nofollow"} | 4.2 h | 96.4% | 15,216 | Verified | $11.99 |
-| 19 | [Huntdown](https://store.steampowered.com/app/598550/){: rel="nofollow"} | 4.1 h | 94.9% | 4,135 | Verified | $19.99 |
-| 20 | [Noita](https://store.steampowered.com/app/881100/){: rel="nofollow"} | 3.8 h | 95.1% | 82,420 | Verified | $19.99 |
-| 21 | [Door Kickers: Action Squad](https://store.steampowered.com/app/686200/){: rel="nofollow"} | 1.5 h | 95.0% | 8,813 | Verified | $13.99 |
-| 22 | [Streets of Rogue](https://store.steampowered.com/app/512900/){: rel="nofollow"} | 1.4 h | 96.2% | 17,327 | Playable | $19.99 |
-| 23 | [Relic Hunters Zero: Remix](https://store.steampowered.com/app/382490/){: rel="nofollow"} | 1.1 h | 93.1% | 6,749 | Verified | free |
-| 24 | [Ember Knights](https://store.steampowered.com/app/1135230/){: rel="nofollow"} | 0.7 h | 93.6% | 6,142 | Verified | $19.99 |
-| 25 | [Gravity Circuit](https://store.steampowered.com/app/858710/){: rel="nofollow"} | 0.7 h | 95.1% | 3,073 | Verified | $16.99 |
-| 26 | [TowerFall Ascension](https://store.steampowered.com/app/251470/){: rel="nofollow"} | 0.6 h | 95.6% | 2,965 | Playable | $14.99 |
-| 27 | [Katana ZERO](https://store.steampowered.com/app/460950/){: rel="nofollow"} | 0.6 h | 98.0% | 66,848 | Verified | $14.99 |
-| 28 | [Death Road to Canada](https://store.steampowered.com/app/252610/){: rel="nofollow"} | 0.4 h | 93.0% | 9,185 | Verified | $14.99 |
-| 29 | [Hotline Miami](https://store.steampowered.com/app/219150/){: rel="nofollow"} | 0.1 h | 96.8% | 111,882 | Verified | $9.99 |
-| 30 | [Gunpoint](https://store.steampowered.com/app/206190/){: rel="nofollow"} | – | 97.5% | 10,292 | Playable | $9.99 |
-| 31 | [Kathy Rain](https://store.steampowered.com/app/370910/){: rel="nofollow"} | – | 93.5% | 1,869 | Playable | $9.99 |
-| 32 | [DISTRAINT: Deluxe Edition](https://store.steampowered.com/app/395170/){: rel="nofollow"} | – | 93.4% | 7,741 | Verified | $4.99 |
+| # | Game | I played | Rating | Reviews | Steam Machine | Price | Lowest ever |
+|---|---|---:|---:|---:|---|---:|---:|
+| 1 | [Stardew Valley](https://store.steampowered.com/app/413150/){: rel="nofollow"} | 194.6 h | 98.5% | 910,583 | Verified | $14.99 | $7.49 |
+| 2 | [Terraria](https://store.steampowered.com/app/105600/){: rel="nofollow"} | 81.6 h | 97.5% | 1,255,119 | Verified | $9.99 | $1.99 |
+| 3 | [Dave the Diver](https://store.steampowered.com/app/1868140/){: rel="nofollow"} | 70.8 h | 96.6% | 146,590 | Verified | $19.99 | $7.10 |
+| 4 | [Dead Cells](https://store.steampowered.com/app/588650/){: rel="nofollow"} | 68.0 h | 97.0% | 158,137 | Verified | $24.99 | $9.13 |
+| 5 | [Necesse](https://store.steampowered.com/app/1169040/){: rel="nofollow"} | 56.7 h | 93.0% | 25,096 | Verified | $14.99 | $3.34 |
+| 6 | [Risk of Rain (2013)](https://store.steampowered.com/app/248820/){: rel="nofollow"} | 46.1 h | 93.0% | 20,793 | Playable | $9.99 | $1.64 |
+| 7 | [Teenage Mutant Ninja Turtles: Shredder's Revenge](https://store.steampowered.com/app/1361510/){: rel="nofollow"} | 33.0 h | 94.5% | 13,105 | Verified | $24.99 | $9.99 |
+| 8 | [Crawl](https://store.steampowered.com/app/293780/){: rel="nofollow"} | 20.2 h | 95.1% | 5,635 | Verified | $14.99 | $2.78 |
+| 9 | [Vampire Survivors](https://store.steampowered.com/app/1794680/){: rel="nofollow"} | 19.9 h | 98.4% | 254,695 | Verified | $4.99 | $2.69 |
+| 10 | [Halls of Torment](https://store.steampowered.com/app/2218750/){: rel="nofollow"} | 19.4 h | 95.3% | 31,228 | Verified | $6.66 | $3.74 |
+| 11 | [Aground](https://store.steampowered.com/app/876650/){: rel="nofollow"} | 17.4 h | 94.0% | 1,853 | Verified | $14.99 | $3.74 |
+| 12 | [Skul: The Hero Slayer](https://store.steampowered.com/app/1147560/){: rel="nofollow"} | 16.8 h | 93.4% | 51,085 | Verified | $19.99 | $8.99 |
+| 13 | [Super House of Dead Ninjas](https://store.steampowered.com/app/224820/){: rel="nofollow"} | 16.1 h | 96.3% | 1,473 | Playable | $19.99 | $0.69 |
+| 14 | [Broforce](https://store.steampowered.com/app/274190/){: rel="nofollow"} | 14.6 h | 97.0% | 49,712 | Playable | $14.99 | $2.52 |
+| 15 | [Enter the Gungeon](https://store.steampowered.com/app/311690/){: rel="nofollow"} | 10.1 h | 95.1% | 79,880 | Verified | $14.99 | $1.49 |
+| 16 | [Super Bit Blaster XL](https://store.steampowered.com/app/865040/){: rel="nofollow"} | 8.6 h | 94.4% | 782 | Verified | $2.99 | $0.47 |
+| 17 | [Carrion](https://store.steampowered.com/app/953490/){: rel="nofollow"} | 4.6 h | 94.4% | 34,230 | Verified | $19.99 | $1.99 |
+| 18 | [Nuclear Throne](https://store.steampowered.com/app/242680/){: rel="nofollow"} | 4.2 h | 96.4% | 15,216 | Verified | $11.99 | $1.19 |
+| 19 | [Huntdown](https://store.steampowered.com/app/598550/){: rel="nofollow"} | 4.1 h | 94.9% | 4,135 | Verified | $19.99 | $3.60 |
+| 20 | [Noita](https://store.steampowered.com/app/881100/){: rel="nofollow"} | 3.8 h | 95.1% | 82,420 | Verified | $19.99 | $7.99 |
+| 21 | [Door Kickers: Action Squad](https://store.steampowered.com/app/686200/){: rel="nofollow"} | 1.5 h | 95.0% | 8,813 | Verified | $13.99 | $2.09 |
+| 22 | [Streets of Rogue](https://store.steampowered.com/app/512900/){: rel="nofollow"} | 1.4 h | 96.2% | 17,327 | Playable | $19.99 | $1.99 |
+| 23 | [Relic Hunters Zero: Remix](https://store.steampowered.com/app/382490/){: rel="nofollow"} | 1.1 h | 93.1% | 6,749 | Verified | free | free |
+| 24 | [Ember Knights](https://store.steampowered.com/app/1135230/){: rel="nofollow"} | 0.7 h | 93.6% | 6,142 | Verified | $19.99 | $2.39 |
+| 25 | [Gravity Circuit](https://store.steampowered.com/app/858710/){: rel="nofollow"} | 0.7 h | 95.1% | 3,073 | Verified | $16.99 | $4.18 |
+| 26 | [TowerFall Ascension](https://store.steampowered.com/app/251470/){: rel="nofollow"} | 0.6 h | 95.6% | 2,965 | Playable | $14.99 | $2.99 |
+| 27 | [Katana ZERO](https://store.steampowered.com/app/460950/){: rel="nofollow"} | 0.6 h | 98.0% | 66,848 | Verified | $14.99 | $6.59 |
+| 28 | [Death Road to Canada](https://store.steampowered.com/app/252610/){: rel="nofollow"} | 0.4 h | 93.0% | 9,185 | Verified | $14.99 | $2.24 |
+| 29 | [Hotline Miami](https://store.steampowered.com/app/219150/){: rel="nofollow"} | 0.1 h | 96.8% | 111,882 | Verified | $9.99 | $0.75 |
+| 30 | [Gunpoint](https://store.steampowered.com/app/206190/){: rel="nofollow"} | – | 97.5% | 10,292 | Playable | $9.99 | $1.49 |
+| 31 | [Kathy Rain](https://store.steampowered.com/app/370910/){: rel="nofollow"} | – | 93.5% | 1,869 | Playable | $9.99 | $0.99 |
+| 32 | [DISTRAINT: Deluxe Edition](https://store.steampowered.com/app/395170/){: rel="nofollow"} | – | 93.4% | 7,741 | Verified | $4.99 | $0.49 |
 
 "Playable" on the Steam Machine means Valve tested it and found something to watch out for, such as small text or a controller setup that needs a tweak. It doesn't mean the game runs badly.
+
+## What they cost at their cheapest
+
+At full price the 31 paid games come to **$457**. Add up their lowest prices ever on IsThereAnyDeal and you get **$109**. Most of these games go on deep sales regularly, and 19 of them have sold for $3 or less at some point.
+
+- **Biggest drops:** Super House of Dead Ninjas sold for $0.69 on Steam in 2017, 90% off what it cost then. Its price today is $19.99. DISTRAINT ($0.49), Super Bit Blaster XL ($0.47), Hotline Miami ($0.75) and Kathy Rain ($0.99) have all been under a dollar.
+- **Rarely discounted:** Stardew Valley has never been cheaper than half price ($7.49). Noita ($7.99), Skul ($8.99) and TMNT: Shredder's Revenge ($9.99) haven't gone very low either.
+- **Cheap right now:** Dave the Diver ($7.10 at Green Man Gaming) and Gravity Circuit (about $4.20) are at or near their lowest prices ever this week.
+- **A footnote:** Vampire Survivors' $2.69 low is from its Early Access days in 2021, when it cost $2.99. Today it's $4.99.
+
+The Steam lows mostly come from the big seasonal sales, so the [Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}) from December 17 is a good time to check. Prices at the other stores move all the time, so look at the IsThereAnyDeal link for each game before you buy.
 
 ## What the ranking doesn't show
 

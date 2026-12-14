@@ -369,7 +369,7 @@ The Steam lows mostly come from the big seasonal sales, so the [Winter Sale]({% 
 
 ## What the ranking doesn't show
 
-My playtime and Steam's ratings don't line up much. Only Stardew Valley is near the top of both lists. My second and third most-played games are Core Keeper, which isn't even in Steam's top 35, and Terraria, which is 4th by rating.
+My playtime and Steam's ratings don't line up much. Stardew Valley, Terraria and Dead Cells are near the top of both lists, but after that they drift apart. My second most-played game, Core Keeper, isn't even in Steam's top 35.
 
 - **Two exceptions:** Core Keeper (102 hours) and Risk of Rain Returns (43 hours) didn't make the 93% cut. I added them anyway because together they're nearly 150 hours of my time.
 - **Lowest rated, played a lot:** Necesse and the original Risk of Rain are the lowest-rated of the 32 games that did make the cut, and they're my 6th and 7th most-played.

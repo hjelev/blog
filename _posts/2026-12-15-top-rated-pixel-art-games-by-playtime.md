@@ -14,7 +14,7 @@ hero:
   shots: [tpx-planet-centauri, tpx-stardew-valley, tpx-core-keeper, tpx-terraria, tpx-graveyard-keeper, tpx-undermine, tpx-dave-the-diver, tpx-dead-cells, tpx-necesse, tpx-children-of-morta, tpx-unepic, tpx-risk-of-rain-2013]
 ---
 
-My last two pixel-art lists were about [small games]({% post_url 2026-11-29-steam-games-under-300mb %}) and [tiny pixel-art games I've played]({% post_url 2026-11-29-small-pixel-art-steam-games %}), so both had a size limit. This one doesn't. It's simply **the 50 pixel-art games I've played most on Steam**, sorted by my playtime, with Steam's user rating next to each one so you can see where my taste and everyone else's agree.
+Two of my earlier lists had a size limit: [games under 300 MB]({% post_url 2026-11-29-steam-games-under-300mb %}), which turned out to be mostly pixel art, and [tiny pixel-art games I've played]({% post_url 2026-11-29-small-pixel-art-steam-games %}). This one has no size limit. It's simply **the 50 pixel-art games I've played most on Steam**, sorted by my playtime, with Steam's user rating next to each one so you can see where my taste and everyone else's agree.
 
 My library has 767 games, and 181 of them have Steam's "Pixel Graphics" tag. The 50 here add up to about **1,786 hours**. Everything on the list has at least 5.8 hours.
 

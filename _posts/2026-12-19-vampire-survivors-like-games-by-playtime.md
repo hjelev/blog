@@ -14,7 +14,7 @@ hero:
   shots: [vs-vampire-survivors-a, vs-halls-of-torment-a, vs-karate-survivor-a, vs-deep-rock-galactic-survivor-a, vs-20-minutes-till-dawn-a, vs-vampire-survivors-b, vs-halls-of-torment-b, vs-karate-survivor-b, vs-deep-rock-galactic-survivor-b, vs-holocure-a, vs-brotato-a, vs-bioprototype-a]
 ---
 
-Vampire Survivors started a whole genre. You walk around, your weapons fire on their own, hundreds of enemies close in, and every level-up offers you a choice of new weapons or upgrades. After 20 or 30 minutes you're either dead or a walking screen-filling storm of damage. People call these games survivors-likes, and Steam now has a tag for them: "Bullet Heaven".
+Vampire Survivors started a whole genre. You walk around, your weapons fire on their own, hundreds of enemies close in, and every level-up offers you a choice of new weapons or upgrades. After 20 or 30 minutes you're either dead or a walking screen-filling storm of damage. People call these games survivors-likes, and Steam's closest tag for them is "Bullet Heaven", though it misses quite a few of them.
 
 I went through my Steam library to find every one I own. It turns out there are **eight**, and I've played all of them. Together they add up to about **108 hours**. Here they are, sorted by my playtime, with the Steam rating, Steam Machine status and lowest-ever price for each.
 
@@ -30,11 +30,11 @@ I went through my Steam library to find every one I own. It turns out there are 
 
 ![Four stat cards: about 108 hours played, 7 of 8 Verified on the Steam Machine, $44.60 at full price or $21.41 at their lowest for the seven paid games, and a best Steam rating of 99.0% for HoloCure](/static/img/survivors-like-numbers.svg){: width="1000" height="320"}
 
-## How I picked them
+## Why I made this list
 
-Steam's tags didn't do the job alone. Nine games in my library have "Bullet Heaven" among their top tags (not counting a demo), but only five of them are real survivors-likes. The other four are two arcade shooters, a twin-stick shooter and a first-person shooter. **Vampire Survivors itself doesn't have the tag** in its top 20: players tag it "Action Roguelike" and "Bullet Hell" instead. So I went through every game tagged Bullet Heaven, Bullet Hell or Action Roguelike and kept the ones that play like Vampire Survivors: weapons that attack on their own, waves of enemies, and level-up choices during a run.
+First, these games run really well on the Steam Deck and the Steam Machine. They need almost no GPU power, you play them with one stick, and a run fits into a short session on the couch. They're some of the games I play most on both machines.
 
-One more didn't show up in the Steam data at all: HoloCure. It's free, and Steam only lists free games in your library once you've played them through Steam, so it has no playtime for it. Its 6.1 hours are my own count; everything else on the list comes from Steam.
+Second, Steam doesn't make them easy to find. There's no tag that reliably covers the genre. "Bullet Heaven" is the closest, but **Vampire Survivors itself doesn't have it** in its top 20 tags, and in my library it also covers arcade shooters, a twin-stick shooter and even a first-person shooter. So I went through my library by hand and kept the games that play like Vampire Survivors: weapons that attack on their own, waves of enemies, and level-up choices during a run.
 
 Brotato and 20 Minutes Till Dawn make you aim (or at least move to aim), and Bioprototype has you build your attacks from organs, but they're all clearly part of the same family.
 
@@ -82,7 +82,7 @@ Survive 20 minutes until the sun comes up. Unlike Vampire Survivors you aim and 
 
 ![HoloCure: a winged VTuber character fighting crowds of cartoon fans in a pixel-art theatre with checkered floors](/static/img/survivors-like/holocure.webp){: width="1000" height="563" loading="lazy"}
 
-A free, unofficial fan game starring the VTubers of Hololive. It follows Vampire Survivors closely, with weapons that fire on their own, level-up choices and weapons that combine into stronger ones. On top of that it adds things to do between runs, such as a gacha for characters, fishing and other mini-games. You don't need to know who any of the characters are to enjoy it. It started on itch.io and came to Steam in August 2023, and it's the best-rated game on this list. Steam has no record of my 6.1 hours, so I've counted them myself (more on that below).
+A free, unofficial fan game starring the VTubers of Hololive. It follows Vampire Survivors closely, with weapons that fire on their own, level-up choices and weapons that combine into stronger ones. On top of that it adds things to do between runs, such as a gacha for characters, fishing and other mini-games. You don't need to know who any of the characters are to enjoy it. It started on itch.io and came to Steam in August 2023, and it's the best-rated game on this list. Steam has no record of my 6.1 hours, because it only lists free games in your library once you've played them through Steam, so I've counted them myself.
 
 **99.0% positive** of 41,062 reviews (#1 of 8) · KayAnimate, 2023 · Steam Machine: Playable · Windows only · free · [Steam page](https://store.steampowered.com/app/2420510/){: rel="nofollow"}
 

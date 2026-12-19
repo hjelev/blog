@@ -1,35 +1,35 @@
 ---
-title: "31 Survivors-Likes for the Steam Deck and Steam Machine, Most Under $10"
+title: "32 Survivors-Likes for the Steam Deck and Steam Machine, Most Under $10"
 date: 2026-12-19
 categories: [gaming, linux]
-description: "31 Vampire Survivors-style games ranked by Steam rating, from HoloCure and Picayune Dreams to Megabonk, with Steam Deck and Steam Machine status, today's sale price and the lowest price ever for each."
-seo_title: "31 Survivors-Likes for Steam Deck and Steam Machine, Most Under $10"
+description: "32 Vampire Survivors-style games ranked by Steam rating, from HoloCure and Picayune Dreams to Megabonk, with Steam Deck and Steam Machine status, today's sale price and the lowest price ever for each."
+seo_title: "32 Survivors-Likes for Steam Deck and Steam Machine, Most Under $10"
 image: /static/img/og/survivors-under-10-header.png
 thumbnail: /static/img/survivors-under-10-header.svg
 hero:
   kicker: "Gaming · Survivors-likes"
-  title: ["31 survivors-likes", "for the couch"]
+  title: ["32 survivors-likes", "for the couch"]
   sub: "Steam Deck and Steam Machine status, ratings and prices, most under $10"
-  chip: "all 31 under $10 in the Winter Sale"
+  chip: "all 32 under $10 in the Winter Sale"
   shots: [s10-megabonk, vs-vampire-survivors-a, s10-boneraiser-minions, s10-hell-maiden, vs-brotato-a, s10-the-spell-brigade, s10-army-of-ruin, s10-funguys-swarm, vs-halls-of-torment-a, s10-picayune-dreams, s10-death-must-die, s10-soulstone-survivors]
 ---
 
-Earlier today I listed [every Vampire Survivors-style game I own]({% post_url 2026-12-19-vampire-survivors-like-games-by-playtime %}), eight of them. That made me wonder what else is out there, so I went through Steam and found **23 more** that I don't own yet. Together that's 31 survivors-likes: games where your weapons fire on their own, hundreds of enemies close in, and every level-up gives you a choice of new weapons or upgrades.
+Earlier today I listed [every Vampire Survivors-style game I own]({% post_url 2026-12-19-vampire-survivors-like-games-by-playtime %}), eight of them. That made me wonder what else is out there, so I went through Steam and found **24 more** that I don't own yet. Together that's 32 survivors-likes: games where your weapons fire on their own, hundreds of enemies close in, and every level-up gives you a choice of new weapons or upgrades.
 
-They're all here, sorted by Steam rating, with each game's Steam Deck and Steam Machine status, today's price and its lowest price ever. **23 of them cost under $10 even at full price, and in the Winter Sale all 31 do.**
+They're all here, sorted by Steam rating, with each game's Steam Deck and Steam Machine status, today's price and its lowest price ever. **24 of them cost under $10 even at full price, and in the Winter Sale all 32 do.**
 
-![Steam header art for all 31 games in a grid, from HoloCure, Picayune Dreams and Vampire Survivors to Achilles: Survivor and Warhammer Survivors, with a final tile that says 31 games, all under $10 today](/static/img/survivors-under-10/covers.webp){: width="1600" height="376"}
-*The 31 games in rating order. Art: each game's Steam header image.*
+![Steam header art for all 32 games in a grid, from HoloCure, Picayune Dreams and Vampire Survivors to TerraTech Legion, Achilles: Survivor and Warhammer Survivors](/static/img/survivors-under-10/covers.webp){: width="1600" height="376"}
+*The 32 games in rating order. Art: each game's Steam header image.*
 
 > **TL;DR**
-> - **The list:** 31 survivors-likes. I've played 8 of them; the other 23 are new to me.
+> - **The list:** 32 survivors-likes. I've played 8 of them; the other 24 are new to me.
 > - **Best rated:** HoloCure (98.9%, free), Picayune Dreams (98.7%) and Vampire Survivors (98.1%).
 > - **Biggest new pick:** Megabonk, with over 100,000 reviews at 94.0%, at its lowest price ever ($5.49).
-> - **Steam Machine:** 27 are Verified and 4 are Playable. On the Steam Deck, 22 are Verified and 9 are Playable. None are unsupported.
-> - **Price:** the 30 paid games cost $266.37 at full price and **$153.80** in today's sale. 17 are under $5 today.
+> - **Steam Machine:** 28 are Verified and 4 are Playable. On the Steam Deck, 23 are Verified and 9 are Playable. None are unsupported.
+> - **Price:** the 31 paid games cost $276.36 at full price and **$160.79** in today's sale. 17 are under $5 today.
 > - **Local co-op:** Vampire Survivors, Brotato and Bounty of One (up to 4 players each) and Jotunnslayer: Hordes of Hel (2 players). The Spell Brigade is online co-op only.
 
-![Four stat cards: 31 survivors-likes, 8 I own and 23 I don't yet; 27 of 31 Verified on the Steam Machine and 22 on the Steam Deck; $153.80 for all 30 paid games today against $266.37 at full price; and 17 games under $5 in the sale](/static/img/survivors-under-10-numbers.svg){: width="1000" height="320"}
+![Four stat cards: 32 survivors-likes, 8 I own and 24 I don't yet; 28 of 32 Verified on the Steam Machine and 23 on the Steam Deck; $160.79 for all 31 paid games today against $276.36 at full price; and 17 games under $5 in the sale](/static/img/survivors-under-10-numbers.svg){: width="1000" height="320"}
 
 ## Why I made this list
 
@@ -37,7 +37,7 @@ These games are made for the Steam Deck and the Steam Machine. They need almost 
 
 So I went through the roughly 300 games Steam tags "Bullet Heaven", sorted them by number of reviews, and read each store page. I kept the ones that clearly play like Vampire Survivors and have at least about 1,000 reviews. I left out games that only borrow part of the idea, such as BALL x PIT (a brick-breaker) or arena shooters like Vital Shell.
 
-For the 8 I own, the text is based on my own playtime. For the other 23, it's based on their store pages and screenshots, since I haven't played them yet.
+For the 8 I own, the text is based on my own playtime. For the other 24, it's based on their store pages and screenshots, since I haven't played them yet.
 
 ## 1. HoloCure - Save the Fans! (I've played it: 6.1 h)
 
@@ -99,7 +99,7 @@ A survivors-like that looks like a late-90s action RPG, with pre-rendered sprite
 
 ![Megabonk: a small character running across an orange desert arena while a boss called Juge Anubis fires a long blue laser](/static/img/survivors-under-10/megabonk.webp){: width="1000" height="563" loading="lazy"}
 
-The genre's big hit of 2025, with more than 100,000 reviews. It's in 3D: you run, jump and slide through randomly generated maps while your weapons fire on their own, grab loot, and build up for the boss fights. It's Verified on both machines, has a native Linux version, and is $5.49 today, its lowest price ever. Of the 23 games I don't own, it's the obvious first pick.
+The genre's big hit of 2025, with more than 100,000 reviews. It's in 3D: you run, jump and slide through randomly generated maps while your weapons fire on their own, grab loot, and build up for the boss fights. It's Verified on both machines, has a native Linux version, and is $5.49 today, its lowest price ever. Of the 24 games I don't own, it's the obvious first pick.
 
 **94.0% positive** of 106,185 reviews · vedinad and Dani, 2025 · Steam Machine: Verified · Steam Deck: Verified · native Linux · $9.99, today $5.49, lowest ever [$5.49](https://isthereanydeal.com/game/megabonk/info/){: rel="nofollow"} (Dec 2026) · [Steam page](https://store.steampowered.com/app/3405340/){: rel="nofollow"}
 
@@ -263,7 +263,15 @@ The online co-op pick: one to four wizards play together online (there's no loca
 
 **81.3% positive** of 17,360 reviews · Bolt Blaster Games, 2026 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $12.99, today $8.44, lowest ever [$5.84](https://isthereanydeal.com/game/the-spell-brigade/info/){: rel="nofollow"} (Nov 2026) · [Steam page](https://store.steampowered.com/app/2904000/){: rel="nofollow"}
 
-## 29. Scarlet Tower
+## 29. TerraTech Legion
+
+![TerraTech Legion: a block-built battle vehicle firing lasers into a swarm of red robots and a huge boss called the Triarch Warden on a lava planet](/static/img/survivors-under-10/terratech-legion.webp){: width="1000" height="563" loading="lazy"}
+
+A survivors-like from Payload Studios, the team behind TerraTech, built around the series' block-by-block vehicle building. Instead of picking weapons from a list, every level-up gives you new blocks (guns, wheels, boosters, buzzsaws, orbital lasers) that you attach to your vehicle, and where you put them matters: weight and balance change how it drives. Load it with guns and it's a rolling gun platform, or armour the front and ram straight through the robot swarms. There are four planets with a boss at the end of each, plus an endless mode. It came out in April 2026 and is Verified on both machines.
+
+**80.9% positive** of 2,411 reviews · Payload Studios, 2026 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $9.99, today $6.99, lowest ever [$4.99](https://isthereanydeal.com/game/terratech-legion/info/){: rel="nofollow"} (Dec 2026) · [Steam page](https://store.steampowered.com/app/3596700/){: rel="nofollow"}
+
+## 30. Scarlet Tower
 
 ![Scarlet Tower: a hero in a dark purple field with a pink energy pillar and swirling purple crescents](/static/img/survivors-under-10/scarlet-tower.webp){: width="1000" height="563" loading="lazy"}
 
@@ -271,7 +279,7 @@ A gothic survivors-like with a day and night cycle: you hunt during the day and 
 
 **80.5% positive** of 1,948 reviews · Pyxeralia LLC, 2024 · Steam Machine: Verified · Steam Deck: Playable · runs through Proton · $4.99, today $2.49, lowest ever [$1.99](https://isthereanydeal.com/game/scarlet-tower/info/){: rel="nofollow"} at WinGameStore (Mar 2026), on Steam $2.49 · [Steam page](https://store.steampowered.com/app/2181720/){: rel="nofollow"}
 
-## 30. Achilles: Survivor
+## 31. Achilles: Survivor
 
 ![Achilles: Survivor: a hero on a rocky island in a dark sea, fighting through bright explosions and fire](/static/img/survivors-under-10/achilles-survivor.webp){: width="1000" height="563" loading="lazy"}
 
@@ -279,7 +287,7 @@ Greek myth: you play as Achilles or other heroes freed from Tartarus. Besides yo
 
 **79.6% positive** of 1,561 reviews · Dark Point Games, 2025 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $8.99, today $4.49, lowest ever [$3.49](https://isthereanydeal.com/game/achilles-survivor/info/){: rel="nofollow"} at PlayerLand (Oct 2026), on Steam $3.99 · [Steam page](https://store.steampowered.com/app/2922410/){: rel="nofollow"}
 
-## 31. Warhammer Survivors
+## 32. Warhammer Survivors
 
 ![Warhammer Survivors: an armoured Warhammer champion on a stone floor fighting a big crowd of red armoured enemies in pixel art](/static/img/survivors-under-10/warhammer-survivors.webp){: width="1000" height="563" loading="lazy"}
 
@@ -287,7 +295,7 @@ The official Warhammer survivors-like, made by Auroch Digital (Warhammer 40,000:
 
 **77.7% positive** of 7,334 reviews · Auroch Digital, 2026 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $7.99, today $6.39, lowest ever [$5.40](https://isthereanydeal.com/game/warhammer-survivors/info/){: rel="nofollow"} at AllYouPlay (Nov 2026), on Steam $6.39 · [Steam page](https://store.steampowered.com/app/3669620/){: rel="nofollow"}
 
-## All 31 at a glance
+## All 32 at a glance
 
 | # | Game | Positive | Reviews | Steam Machine | Steam Deck | Full price | Today | Lowest ever | My playtime | Local co-op |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -319,15 +327,16 @@ The official Warhammer survivors-like, made by Auroch Digital (Warhammer 40,000:
 | 26 | [God of Weapons](https://store.steampowered.com/app/2342950/){: rel="nofollow"} | 83.7% | 5,044 | Verified | Playable | $5.99 | $2.39 | $2.39 | - | - |
 | 27 | [Jotunnslayer: Hordes of Hel](https://store.steampowered.com/app/2820820/){: rel="nofollow"} | 81.5% | 7,729 | Verified | Verified | $14.99 | $7.49 | $5.99 | - | 2 players |
 | 28 | [The Spell Brigade](https://store.steampowered.com/app/2904000/){: rel="nofollow"} | 81.3% | 17,360 | Verified | Verified | $12.99 | $8.44 | $5.84 | - | - |
-| 29 | [Scarlet Tower](https://store.steampowered.com/app/2181720/){: rel="nofollow"} | 80.5% | 1,948 | Verified | Playable | $4.99 | $2.49 | $1.99 | - | - |
-| 30 | [Achilles: Survivor](https://store.steampowered.com/app/2922410/){: rel="nofollow"} | 79.6% | 1,561 | Verified | Verified | $8.99 | $4.49 | $3.49 | - | - |
-| 31 | [Warhammer Survivors](https://store.steampowered.com/app/3669620/){: rel="nofollow"} | 77.7% | 7,334 | Verified | Verified | $7.99 | $6.39 | $5.40 | - | - |
+| 29 | [TerraTech Legion](https://store.steampowered.com/app/3596700/){: rel="nofollow"} | 80.9% | 2,411 | Verified | Verified | $9.99 | $6.99 | $4.99 | - | - |
+| 30 | [Scarlet Tower](https://store.steampowered.com/app/2181720/){: rel="nofollow"} | 80.5% | 1,948 | Verified | Playable | $4.99 | $2.49 | $1.99 | - | - |
+| 31 | [Achilles: Survivor](https://store.steampowered.com/app/2922410/){: rel="nofollow"} | 79.6% | 1,561 | Verified | Verified | $8.99 | $4.49 | $3.49 | - | - |
+| 32 | [Warhammer Survivors](https://store.steampowered.com/app/3669620/){: rel="nofollow"} | 77.7% | 7,334 | Verified | Verified | $7.99 | $6.39 | $5.40 | - | - |
 
 "Playable" means Valve found something to watch out for, usually small things like button prompts that show keyboard keys or text that's a bit small. These games still run fine. Where the Deck and the Steam Machine differ, it's because the Steam Machine is tested on a TV at 1080p: Picayune Dreams, Death Must Die, God of Weapons, Scarlet Tower and Hell Maiden are Verified on the Steam Machine but only Playable on the Deck.
 
 ## What they cost
 
-These games were cheap to begin with. HoloCure is free, 22 of the 30 paid games cost under $10 at full price, and the most expensive ones are $14.99. Together the 30 paid games come to **$266.37** at full price. In the [Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}), which runs until January 4, they come to **$153.80**, and every single one is under $10. Add up their lowest prices ever on [IsThereAnyDeal](https://isthereanydeal.com/){: rel="nofollow"} and you get $124.29.
+These games were cheap to begin with. HoloCure is free, 23 of the 31 paid games cost under $10 at full price, and the most expensive ones are $14.99. Together the 31 paid games come to **$276.36** at full price. In the [Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}), which runs until January 4, they come to **$160.79**, and every single one is under $10. Add up their lowest prices ever on [IsThereAnyDeal](https://isthereanydeal.com/){: rel="nofollow"} and you get $129.28.
 
 Eight of them are at their lowest price ever on Steam right now: Picayune Dreams, Antivirus Survivors 2003 Professional, Megabonk, Conquest Dark, Vampire Hunters, Bioprototype, Deep Rock Galactic: Survivor and God of Weapons. Hell Maiden is the only one that isn't discounted at all.
 

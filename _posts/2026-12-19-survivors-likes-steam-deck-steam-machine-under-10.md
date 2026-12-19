@@ -27,7 +27,7 @@ They're all here, sorted by Steam rating, with each game's Steam Deck and Steam 
 > - **Biggest new pick:** Megabonk, with over 100,000 reviews at 94.0%, at its lowest price ever ($5.49).
 > - **Steam Machine:** 27 are Verified and 4 are Playable. On the Steam Deck, 22 are Verified and 9 are Playable. None are unsupported.
 > - **Price:** the 30 paid games cost $266.37 at full price and **$153.80** in today's sale. 17 are under $5 today.
-> - **Co-op:** The Spell Brigade (online, 1–4 players) and Bounty of One (same screen or online, up to 4).
+> - **Local co-op:** Vampire Survivors, Brotato and Bounty of One (up to 4 players each) and Jotunnslayer: Hordes of Hel (2 players). The Spell Brigade is online co-op only.
 
 ![Four stat cards: 31 survivors-likes, 8 I own and 23 I don't yet; 27 of 31 Verified on the Steam Machine and 22 on the Steam Deck; $153.80 for all 30 paid games today against $266.37 at full price; and 17 games under $5 in the sale](/static/img/survivors-under-10-numbers.svg){: width="1000" height="320"}
 
@@ -59,9 +59,9 @@ A psychedelic mix of a survivors-like and a bullet hell. You drift through space
 
 ![Vampire Survivors: a huge blue whirlwind of holy water and lightning cutting through a crowd of monsters in a dark forest](/static/img/survivors-like/vampire-survivors.webp){: width="1000" height="625" loading="lazy"}
 
-The one that started it all. Your weapons attack on their own while thousands of bats, skeletons and ghosts pour in, and combining the right weapon with the right item "evolves" it into something much stronger. poncle has kept adding free updates and cheap DLC since 2021, including an official Castlevania crossover. It's still the one I come back to most.
+The one that started it all. Your weapons attack on their own while thousands of bats, skeletons and ghosts pour in, and combining the right weapon with the right item "evolves" it into something much stronger. poncle has kept adding free updates and cheap DLC since 2021, including an official Castlevania crossover. It's still the one I come back to most, and it has local co-op for up to four players (plus online co-op).
 
-**98.1% positive** of 268,707 reviews · poncle, 2022 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $4.99, today $3.74, lowest ever [$2.69](https://isthereanydeal.com/game/vampire-survivors/info/){: rel="nofollow"} (Dec 2021) · [Steam page](https://store.steampowered.com/app/1794680/){: rel="nofollow"}
+**98.1% positive** of 268,707 reviews · poncle, 2022 · Steam Machine: Verified · Steam Deck: Verified · **local co-op: up to 4** · runs through Proton · $4.99, today $3.74, lowest ever [$2.69](https://isthereanydeal.com/game/vampire-survivors/info/){: rel="nofollow"} (Dec 2021) · [Steam page](https://store.steampowered.com/app/1794680/){: rel="nofollow"}
 
 ## 4. Antivirus Survivors 2003 Professional
 
@@ -83,9 +83,9 @@ You're a necromancer, so instead of collecting weapons you raise an army. The bo
 
 ![Brotato: a potato with several weapons fighting waves of purple aliens on a brown arena floor](/static/img/survivors-like/brotato.webp){: width="1000" height="563" loading="lazy"}
 
-You're a potato holding up to six weapons at once, fighting 20 short waves of aliens in a single arena. Between waves you visit a shop, so it plays more like a build-crafting game than most here. There are dozens of characters, each with its own odd rules. I've only played six hours of it, so it's the one I'm most likely to play more this winter.
+You're a potato holding up to six weapons at once, fighting 20 short waves of aliens in a single arena. Between waves you visit a shop, so it plays more like a build-crafting game than most here. There are dozens of characters, each with its own odd rules, and up to four players can play together on one screen. I've only played six hours of it, so it's the one I'm most likely to play more this winter.
 
-**95.3% positive** of 122,999 reviews · Blobfish, 2023 · Steam Machine: Verified · Steam Deck: Verified · native Linux · $4.99, today $2.99, lowest ever [$2.35](https://isthereanydeal.com/game/brotato/info/){: rel="nofollow"} at GameBillet (Nov 2026), on Steam $2.49 · [Steam page](https://store.steampowered.com/app/1942280/){: rel="nofollow"}
+**95.3% positive** of 122,999 reviews · Blobfish, 2023 · Steam Machine: Verified · Steam Deck: Verified · **local co-op: up to 4** · native Linux · $4.99, today $2.99, lowest ever [$2.35](https://isthereanydeal.com/game/brotato/info/){: rel="nofollow"} at GameBillet (Nov 2026), on Steam $2.49 · [Steam page](https://store.steampowered.com/app/1942280/){: rel="nofollow"}
 
 ## 7. Halls of Torment (I've played it: 19.4 h)
 
@@ -181,7 +181,7 @@ A survivors-like in first person. You stack up to 14 guns that all fire at once 
 
 A Wild West survivors-like where you're a wanted outlaw fighting off bounty hunters. You'll dash and dodge a lot, because moving well matters more here than in most of these games. Up to four players can play on the same screen or online, which makes it one of the best couch picks on this list. It has a native Linux version too.
 
-**87.7% positive** of 2,888 reviews · OptizOnion, 2023 · Steam Machine: Verified · Steam Deck: Verified · native Linux · $6.99, today $3.49, lowest ever [$2.79](https://isthereanydeal.com/game/bounty-of-one/info/){: rel="nofollow"} (Jun 2026) · [Steam page](https://store.steampowered.com/app/1968730/){: rel="nofollow"}
+**87.7% positive** of 2,888 reviews · OptizOnion, 2023 · Steam Machine: Verified · Steam Deck: Verified · **local co-op: up to 4** · native Linux · $6.99, today $3.49, lowest ever [$2.79](https://isthereanydeal.com/game/bounty-of-one/info/){: rel="nofollow"} (Jun 2026) · [Steam page](https://store.steampowered.com/app/1968730/){: rel="nofollow"}
 
 ## 19. Nordic Ashes: Survivors of Ragnarok
 
@@ -251,15 +251,15 @@ Like Brotato, it has a shop between waves, but here your weapons and accessories
 
 ![Jotunnslayer: Hordes of Hel: a hero in the middle of a glowing purple rune circle, fighting a crowd of creatures on a dark battlefield](/static/img/survivors-under-10/jotunnslayer.webp){: width="1000" height="563" loading="lazy"}
 
-One of the best-looking 3D games on the list, set in dark Norse worlds. The Viking gods give you blessings as you fight waves of enemies, and each map has objectives to complete and a final boss to beat.
+One of the best-looking 3D games on the list, set in dark Norse worlds. The Viking gods give you blessings as you fight waves of enemies, and each map has objectives to complete and a final boss to beat. A free update in April 2026 added local co-op for two players.
 
-**81.5% positive** of 7,729 reviews · Games Farm and ARTillery, 2025 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $14.99, today $7.49, lowest ever [$5.99](https://isthereanydeal.com/game/jotunnslayer-hordes-of-hel/info/){: rel="nofollow"} at Fanatical (Nov 2026), on Steam $7.49 · [Steam page](https://store.steampowered.com/app/2820820/){: rel="nofollow"}
+**81.5% positive** of 7,729 reviews · Games Farm and ARTillery, 2025 · Steam Machine: Verified · Steam Deck: Verified · **local co-op: 2 players** · runs through Proton · $14.99, today $7.49, lowest ever [$5.99](https://isthereanydeal.com/game/jotunnslayer-hordes-of-hel/info/){: rel="nofollow"} at Fanatical (Nov 2026), on Steam $7.49 · [Steam page](https://store.steampowered.com/app/2820820/){: rel="nofollow"}
 
 ## 28. The Spell Brigade
 
 ![The Spell Brigade: a party of wizards fighting a giant boss called Krog'wa the Bloated One, with streams of blue and purple spells](/static/img/survivors-under-10/the-spell-brigade.webp){: width="1000" height="563" loading="lazy"}
 
-The co-op pick: one to four wizards play together online, complete team objectives and combine their spells. Friendly fire is on, which is a big part of the fun (and the chaos). If you mostly play alone, the rest of the list is a safer bet.
+The online co-op pick: one to four wizards play together online (there's no local co-op), complete team objectives and combine their spells. Friendly fire is on, which is a big part of the fun (and the chaos). If you mostly play alone, the rest of the list is a safer bet.
 
 **81.3% positive** of 17,360 reviews · Bolt Blaster Games, 2026 · Steam Machine: Verified · Steam Deck: Verified · runs through Proton · $12.99, today $8.44, lowest ever [$5.84](https://isthereanydeal.com/game/the-spell-brigade/info/){: rel="nofollow"} (Nov 2026) · [Steam page](https://store.steampowered.com/app/2904000/){: rel="nofollow"}
 
@@ -289,39 +289,39 @@ The official Warhammer survivors-like, made by Auroch Digital (Warhammer 40,000:
 
 ## All 31 at a glance
 
-| # | Game | Positive | Reviews | Steam Machine | Steam Deck | Full price | Today | Lowest ever | My playtime |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | [HoloCure - Save the Fans!](https://store.steampowered.com/app/2420510/){: rel="nofollow"} | 98.9% | 43,232 | Playable | Playable | free | free | free | 6.1 h |
-| 2 | [Picayune Dreams](https://store.steampowered.com/app/2088840/){: rel="nofollow"} | 98.7% | 4,551 | Verified | Playable | $4.99 | $2.49 | $2.49 | - |
-| 3 | [Vampire Survivors](https://store.steampowered.com/app/1794680/){: rel="nofollow"} | 98.1% | 268,707 | Verified | Verified | $4.99 | $3.74 | $2.69 | 22.9 h |
-| 4 | [Antivirus Survivors 2003 Professional](https://store.steampowered.com/app/3832490/){: rel="nofollow"} | 97.9% | 2,186 | Verified | Verified | $5.99 | $4.79 | $4.79 | - |
-| 5 | [Boneraiser Minions](https://store.steampowered.com/app/1944570/){: rel="nofollow"} | 95.9% | 5,227 | Verified | Verified | $4.99 | $3.24 | $1.59 | - |
-| 6 | [Brotato](https://store.steampowered.com/app/1942280/){: rel="nofollow"} | 95.3% | 122,999 | Verified | Verified | $4.99 | $2.99 | $2.35 | 6.0 h |
-| 7 | [Halls of Torment](https://store.steampowered.com/app/2218750/){: rel="nofollow"} | 94.6% | 32,584 | Verified | Verified | $6.66 | $4.99 | $3.74 | 19.4 h |
-| 8 | [Megabonk](https://store.steampowered.com/app/3405340/){: rel="nofollow"} | 94.0% | 106,185 | Verified | Verified | $9.99 | $5.49 | $5.49 | - |
-| 9 | [Hell Maiden](https://store.steampowered.com/app/3372060/){: rel="nofollow"} | 91.7% | 2,489 | Verified | Playable | $9.99 | $9.99 | $9.99 | - |
-| 10 | [Yet Another Zombie Survivors](https://store.steampowered.com/app/2163330/){: rel="nofollow"} | 90.6% | 16,354 | Verified | Verified | $14.99 | $7.49 | $5.99 | - |
-| 11 | [Soulstone Survivors](https://store.steampowered.com/app/2066020/){: rel="nofollow"} | 89.8% | 27,088 | Playable | Playable | $14.99 | $7.34 | $5.99 | - |
-| 12 | [Death Must Die](https://store.steampowered.com/app/2334730/){: rel="nofollow"} | 89.7% | 21,950 | Verified | Playable | $6.99 | $6.29 | $5.59 | - |
-| 13 | [20 Minutes Till Dawn](https://store.steampowered.com/app/1966900/){: rel="nofollow"} | 89.6% | 29,954 | Verified | Verified | $4.99 | $2.99 | $2.49 | 16.0 h |
-| 14 | [Funguys Swarm](https://store.steampowered.com/app/3371770/){: rel="nofollow"} | 89.3% | 1,176 | Verified | Verified | $9.99 | $7.99 | $4.99 | - |
-| 15 | [Conquest Dark](https://store.steampowered.com/app/3238670/){: rel="nofollow"} | 89.1% | 2,672 | Playable | Playable | $9.99 | $5.99 | $5.99 | - |
-| 16 | [Rogue: Genesia](https://store.steampowered.com/app/2067920/){: rel="nofollow"} | 89.1% | 8,595 | Playable | Playable | $14.99 | $7.49 | $2.69 | - |
-| 17 | [Vampire Hunters](https://store.steampowered.com/app/2206270/){: rel="nofollow"} | 88.4% | 2,108 | Verified | Verified | $14.99 | $4.49 | $4.49 | - |
-| 18 | [Bounty of One](https://store.steampowered.com/app/1968730/){: rel="nofollow"} | 87.7% | 2,888 | Verified | Verified | $6.99 | $3.49 | $2.79 | - |
-| 19 | [Nordic Ashes: Survivors of Ragnarok](https://store.steampowered.com/app/2068280/){: rel="nofollow"} | 87.0% | 6,408 | Verified | Verified | $9.99 | $5.49 | $3.99 | - |
-| 20 | [Nomad Survival](https://store.steampowered.com/app/1929870/){: rel="nofollow"} | 86.9% | 1,605 | Verified | Verified | $4.99 | $3.49 | $2.09 | - |
-| 21 | [Bioprototype](https://store.steampowered.com/app/3689520/){: rel="nofollow"} | 86.8% | 53 | Verified | Verified | $4.99 | $2.49 | $2.49 | 4.1 h |
-| 22 | [Army of Ruin](https://store.steampowered.com/app/1918040/){: rel="nofollow"} | 86.7% | 2,528 | Verified | Verified | $7.99 | $3.19 | $2.34 | - |
-| 23 | [Deep Rock Galactic: Survivor](https://store.steampowered.com/app/2321470/){: rel="nofollow"} | 85.1% | 48,610 | Verified | Verified | $12.99 | $6.49 | $6.49 | 16.3 h |
-| 24 | [Karate Survivor](https://store.steampowered.com/app/3027930/){: rel="nofollow"} | 84.9% | 3,191 | Verified | Verified | $4.99 | $1.24 | $1.16 | 17.6 h |
-| 25 | [NIMRODS](https://store.steampowered.com/app/2086430/){: rel="nofollow"} | 83.9% | 1,981 | Verified | Verified | $12.99 | $8.44 | $6.49 | - |
-| 26 | [God of Weapons](https://store.steampowered.com/app/2342950/){: rel="nofollow"} | 83.7% | 5,044 | Verified | Playable | $5.99 | $2.39 | $2.39 | - |
-| 27 | [Jotunnslayer: Hordes of Hel](https://store.steampowered.com/app/2820820/){: rel="nofollow"} | 81.5% | 7,729 | Verified | Verified | $14.99 | $7.49 | $5.99 | - |
-| 28 | [The Spell Brigade](https://store.steampowered.com/app/2904000/){: rel="nofollow"} | 81.3% | 17,360 | Verified | Verified | $12.99 | $8.44 | $5.84 | - |
-| 29 | [Scarlet Tower](https://store.steampowered.com/app/2181720/){: rel="nofollow"} | 80.5% | 1,948 | Verified | Playable | $4.99 | $2.49 | $1.99 | - |
-| 30 | [Achilles: Survivor](https://store.steampowered.com/app/2922410/){: rel="nofollow"} | 79.6% | 1,561 | Verified | Verified | $8.99 | $4.49 | $3.49 | - |
-| 31 | [Warhammer Survivors](https://store.steampowered.com/app/3669620/){: rel="nofollow"} | 77.7% | 7,334 | Verified | Verified | $7.99 | $6.39 | $5.40 | - |
+| # | Game | Positive | Reviews | Steam Machine | Steam Deck | Full price | Today | Lowest ever | My playtime | Local co-op |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [HoloCure - Save the Fans!](https://store.steampowered.com/app/2420510/){: rel="nofollow"} | 98.9% | 43,232 | Playable | Playable | free | free | free | 6.1 h | - |
+| 2 | [Picayune Dreams](https://store.steampowered.com/app/2088840/){: rel="nofollow"} | 98.7% | 4,551 | Verified | Playable | $4.99 | $2.49 | $2.49 | - | - |
+| 3 | [Vampire Survivors](https://store.steampowered.com/app/1794680/){: rel="nofollow"} | 98.1% | 268,707 | Verified | Verified | $4.99 | $3.74 | $2.69 | 22.9 h | up to 4 |
+| 4 | [Antivirus Survivors 2003 Professional](https://store.steampowered.com/app/3832490/){: rel="nofollow"} | 97.9% | 2,186 | Verified | Verified | $5.99 | $4.79 | $4.79 | - | - |
+| 5 | [Boneraiser Minions](https://store.steampowered.com/app/1944570/){: rel="nofollow"} | 95.9% | 5,227 | Verified | Verified | $4.99 | $3.24 | $1.59 | - | - |
+| 6 | [Brotato](https://store.steampowered.com/app/1942280/){: rel="nofollow"} | 95.3% | 122,999 | Verified | Verified | $4.99 | $2.99 | $2.35 | 6.0 h | up to 4 |
+| 7 | [Halls of Torment](https://store.steampowered.com/app/2218750/){: rel="nofollow"} | 94.6% | 32,584 | Verified | Verified | $6.66 | $4.99 | $3.74 | 19.4 h | - |
+| 8 | [Megabonk](https://store.steampowered.com/app/3405340/){: rel="nofollow"} | 94.0% | 106,185 | Verified | Verified | $9.99 | $5.49 | $5.49 | - | - |
+| 9 | [Hell Maiden](https://store.steampowered.com/app/3372060/){: rel="nofollow"} | 91.7% | 2,489 | Verified | Playable | $9.99 | $9.99 | $9.99 | - | - |
+| 10 | [Yet Another Zombie Survivors](https://store.steampowered.com/app/2163330/){: rel="nofollow"} | 90.6% | 16,354 | Verified | Verified | $14.99 | $7.49 | $5.99 | - | - |
+| 11 | [Soulstone Survivors](https://store.steampowered.com/app/2066020/){: rel="nofollow"} | 89.8% | 27,088 | Playable | Playable | $14.99 | $7.34 | $5.99 | - | - |
+| 12 | [Death Must Die](https://store.steampowered.com/app/2334730/){: rel="nofollow"} | 89.7% | 21,950 | Verified | Playable | $6.99 | $6.29 | $5.59 | - | - |
+| 13 | [20 Minutes Till Dawn](https://store.steampowered.com/app/1966900/){: rel="nofollow"} | 89.6% | 29,954 | Verified | Verified | $4.99 | $2.99 | $2.49 | 16.0 h | - |
+| 14 | [Funguys Swarm](https://store.steampowered.com/app/3371770/){: rel="nofollow"} | 89.3% | 1,176 | Verified | Verified | $9.99 | $7.99 | $4.99 | - | - |
+| 15 | [Conquest Dark](https://store.steampowered.com/app/3238670/){: rel="nofollow"} | 89.1% | 2,672 | Playable | Playable | $9.99 | $5.99 | $5.99 | - | - |
+| 16 | [Rogue: Genesia](https://store.steampowered.com/app/2067920/){: rel="nofollow"} | 89.1% | 8,595 | Playable | Playable | $14.99 | $7.49 | $2.69 | - | - |
+| 17 | [Vampire Hunters](https://store.steampowered.com/app/2206270/){: rel="nofollow"} | 88.4% | 2,108 | Verified | Verified | $14.99 | $4.49 | $4.49 | - | - |
+| 18 | [Bounty of One](https://store.steampowered.com/app/1968730/){: rel="nofollow"} | 87.7% | 2,888 | Verified | Verified | $6.99 | $3.49 | $2.79 | - | up to 4 |
+| 19 | [Nordic Ashes: Survivors of Ragnarok](https://store.steampowered.com/app/2068280/){: rel="nofollow"} | 87.0% | 6,408 | Verified | Verified | $9.99 | $5.49 | $3.99 | - | - |
+| 20 | [Nomad Survival](https://store.steampowered.com/app/1929870/){: rel="nofollow"} | 86.9% | 1,605 | Verified | Verified | $4.99 | $3.49 | $2.09 | - | - |
+| 21 | [Bioprototype](https://store.steampowered.com/app/3689520/){: rel="nofollow"} | 86.8% | 53 | Verified | Verified | $4.99 | $2.49 | $2.49 | 4.1 h | - |
+| 22 | [Army of Ruin](https://store.steampowered.com/app/1918040/){: rel="nofollow"} | 86.7% | 2,528 | Verified | Verified | $7.99 | $3.19 | $2.34 | - | - |
+| 23 | [Deep Rock Galactic: Survivor](https://store.steampowered.com/app/2321470/){: rel="nofollow"} | 85.1% | 48,610 | Verified | Verified | $12.99 | $6.49 | $6.49 | 16.3 h | - |
+| 24 | [Karate Survivor](https://store.steampowered.com/app/3027930/){: rel="nofollow"} | 84.9% | 3,191 | Verified | Verified | $4.99 | $1.24 | $1.16 | 17.6 h | - |
+| 25 | [NIMRODS](https://store.steampowered.com/app/2086430/){: rel="nofollow"} | 83.9% | 1,981 | Verified | Verified | $12.99 | $8.44 | $6.49 | - | - |
+| 26 | [God of Weapons](https://store.steampowered.com/app/2342950/){: rel="nofollow"} | 83.7% | 5,044 | Verified | Playable | $5.99 | $2.39 | $2.39 | - | - |
+| 27 | [Jotunnslayer: Hordes of Hel](https://store.steampowered.com/app/2820820/){: rel="nofollow"} | 81.5% | 7,729 | Verified | Verified | $14.99 | $7.49 | $5.99 | - | 2 players |
+| 28 | [The Spell Brigade](https://store.steampowered.com/app/2904000/){: rel="nofollow"} | 81.3% | 17,360 | Verified | Verified | $12.99 | $8.44 | $5.84 | - | - |
+| 29 | [Scarlet Tower](https://store.steampowered.com/app/2181720/){: rel="nofollow"} | 80.5% | 1,948 | Verified | Playable | $4.99 | $2.49 | $1.99 | - | - |
+| 30 | [Achilles: Survivor](https://store.steampowered.com/app/2922410/){: rel="nofollow"} | 79.6% | 1,561 | Verified | Verified | $8.99 | $4.49 | $3.49 | - | - |
+| 31 | [Warhammer Survivors](https://store.steampowered.com/app/3669620/){: rel="nofollow"} | 77.7% | 7,334 | Verified | Verified | $7.99 | $6.39 | $5.40 | - | - |
 
 "Playable" means Valve found something to watch out for, usually small things like button prompts that show keyboard keys or text that's a bit small. These games still run fine. Where the Deck and the Steam Machine differ, it's because the Steam Machine is tested on a TV at 1080p: Picayune Dreams, Death Must Die, God of Weapons, Scarlet Tower and Hell Maiden are Verified on the Steam Machine but only Playable on the Deck.
 
@@ -331,8 +331,19 @@ These games were cheap to begin with. HoloCure is free, 22 of the 30 paid games 
 
 Eight of them are at their lowest price ever on Steam right now: Picayune Dreams, Antivirus Survivors 2003 Professional, Megabonk, Conquest Dark, Vampire Hunters, Bioprototype, Deep Rock Galactic: Survivor and God of Weapons. Hell Maiden is the only one that isn't discounted at all.
 
+## Local co-op on the couch
+
+Four games on the list let you play together on one screen, which is a big plus on a Steam Machine connected to a TV:
+
+- **Vampire Survivors:** up to 4 players, and online co-op too.
+- **Brotato:** up to 4 players.
+- **Bounty of One:** up to 4 players, the one built most around co-op.
+- **Jotunnslayer: Hordes of Hel:** 2 players, added in a free update in April 2026. Achievements and rewards only count for the host.
+
+All four also support Steam Remote Play Together, so friends without the game can join online. The Spell Brigade is co-op too, but online only. Steam doesn't list co-op for any of the others.
+
 ## Where I'd start
 
-If you don't own any of these, start with **Vampire Survivors** ($3.74) and **Megabonk** ($5.49): the original and the biggest new hit, both Verified. Add **HoloCure**, because it's free. If you want co-op on the couch, it's **Bounty of One**. And if you want something that doesn't look like the rest, try **Boneraiser Minions** (an army instead of weapons) or **Picayune Dreams** (a real bullet hell on top).
+If you don't own any of these, start with **Vampire Survivors** ($3.74) and **Megabonk** ($5.49): the original and the biggest new hit, both Verified. Add **HoloCure**, because it's free. If you want co-op on the couch, it's **Bounty of One** or **Brotato**. And if you want something that doesn't look like the rest, try **Boneraiser Minions** (an army instead of weapons) or **Picayune Dreams** (a real bullet hell on top).
 
 *Screenshots and header art are from each game's Steam store page. Ratings are positive reviews as a share of all reviews in all languages, from Steam's review histogram on December 19, 2026. Steam Deck and Steam Machine status are from Valve's compatibility reports. Full, sale and lowest-ever prices are US prices from Steam and IsThereAnyDeal. My playtime is from my Steam library, except HoloCure's, which is my own count.*

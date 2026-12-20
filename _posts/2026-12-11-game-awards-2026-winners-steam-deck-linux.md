@@ -51,7 +51,7 @@ The Steam Machine column is Valve's own rating, where Verified means 1080p at 30
 
 ### Mina the Hollower
 
-![Mina the Hollower: a pixel-art boss fight against a giant frog-like creature in a bright pink room](/static/img/game-awards-2026/mina.webp){: width="1600" height="900" loading="lazy"}
+![Mina the Hollower: a pixel-art boss fight against a giant frog-like creature in a bright pink room](/static/img/game-awards-2026/mina.webp){: width="1600" height="900" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976"}
 *Image: Yacht Club Games.*
 
 If you only pick one, pick this. It's a top-down action-adventure in a Game Boy Color style from the makers of Shovel Knight: you whip enemies, burrow underground and explore a cursed island. It's also the only winner with a **native Linux build**.
@@ -60,7 +60,7 @@ Regular price: $19.99.
 
 ### The Blood of Dawnwalker
 
-![The Blood of Dawnwalker: a swordsman seen from behind fights town guards at night by the light of a fire](/static/img/game-awards-2026/dawnwalker.webp){: width="1600" height="900" loading="lazy"}
+![The Blood of Dawnwalker: a swordsman seen from behind fights town guards at night by the light of a fire](/static/img/game-awards-2026/dawnwalker.webp){: width="1600" height="900" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3751260/1069460221/95d7b6e1be389399543f5f63108e1456674fd76b/1797354673/hls_264_master.m3u8?t=1797355648"}
 *Image: Rebel Wolves / Bandai Namco.*
 
 The Best RPG winner, and the one that shows what the Steam Machine is for. Valve rates it Unsupported on the Steam Deck because the graphics are too heavy, but it's Verified here. There's more on that gap in [Steam Machine vs Steam Deck]({% post_url 2026-11-29-steam-machine-vs-steam-deck %}).
@@ -69,7 +69,7 @@ On sale for $63.99 (20% off).
 
 ### Big Walk
 
-![Big Walk: four colourful bird-like characters holding objects on a rocky coast by the sea](/static/img/game-awards-2026/bigwalk.webp){: width="1600" height="900" loading="lazy"}
+![Big Walk: four colourful bird-like characters holding objects on a rocky coast by the sea](/static/img/game-awards-2026/bigwalk.webp){: width="1600" height="900" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289"}
 *Image: House House / Panic.*
 
 A co-op game about wandering and getting lost with friends, from the studio behind Untitled Goose Game. It won two awards, and it's an online multiplayer winner that works fine on Linux. You do need friends to play with.
@@ -78,7 +78,7 @@ On sale for $14.99 (25% off) as I write this.
 
 ### Star Wars: Galactic Racer
 
-![Star Wars: Galactic Racer: low-flying racers speed across ice past a glowing orange tunnel](/static/img/game-awards-2026/racer.webp){: width="1600" height="900" loading="lazy"}
+![Star Wars: Galactic Racer: low-flying racers speed across ice past a glowing orange tunnel](/static/img/game-awards-2026/racer.webp){: width="1600" height="900" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/4078430/1903690945/58082ce7c0915396bb1a70bd5acae0f8e2fdeac8/1796938542/hls_264_master.m3u8?t=1796939211"}
 *Image: Fuse Games.*
 
 High-speed racing in the Outer Rim, built around runs. It's the only one of the six below Platinum on ProtonDB, so skim the recent reports first. It also uses Denuvo with a limit of five machine activations, which is worth knowing if you like switching Proton versions.

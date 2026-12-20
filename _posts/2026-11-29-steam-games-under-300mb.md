@@ -34,7 +34,7 @@ So the sizes are close to what Steam shows, but not always exact. Expansions tha
 
 ## 1. Banished — 93.9 hours
 
-![Banished: an aerial view of a village of wooden houses, fields and trees](/static/img/small-steam-games/banished.webp){: width="1000" height="563" loading="lazy"}
+![Banished: an aerial view of a village of wooden houses, fields and trees](/static/img/small-steam-games/banished.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/242920/14512/993dd3fb2bfd8dd66b7db6e5fec084663cb4d72c/1750486591/hls_264_master.m3u8?t=1447359221"}
 
 A city builder where the enemy is winter, not an army. You start with a few families and a cart of supplies, and you have to keep them fed, warm and clothed. Your villagers are your only resource: they age, have children and die, and if you grow too fast you run out of food or firewood. One person, Luke Hodorowicz, made the whole game, and it only needs 182 MB. It's also the one I've played the most by a wide margin.
 
@@ -42,7 +42,7 @@ A city builder where the enemy is winter, not an army. You start with a few fami
 
 ## 2. Unepic — 48.6 hours
 
-![Unepic: a dark castle level with platforms, torches and the inventory bar at the bottom](/static/img/small-steam-games/unepic.webp){: width="1000" height="563" loading="lazy"}
+![Unepic: a dark castle level with platforms, torches and the inventory bar at the bottom](/static/img/small-steam-games/unepic.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/233980/18261/cf9b32e43fbba2b14d4f14d0dd367ee06bf815a3/1750491127/hls_264_master.m3u8?t=1447360828"}
 
 Daniel is a regular guy in the middle of a tabletop RPG session who gets teleported into a castle. He's sure it's a dream, so he makes jokes about it the whole time. Underneath the jokes there's a real RPG: a large castle to explore in the style of a Metroidvania, a proper skill tree, lots of spells and loot, and online co-op. It's long for its size.
 
@@ -50,7 +50,7 @@ Daniel is a regular guy in the middle of a tabletop RPG session who gets telepor
 
 ## 3. Risk of Rain (2013) — 46.1 hours
 
-![Risk of Rain: a pixel-art survivor fighting a boss on a dark alien planet](/static/img/small-steam-games/risk-of-rain-2013.webp){: width="1000" height="563" loading="lazy"}
+![Risk of Rain: a pixel-art survivor fighting a boss on a dark alien planet](/static/img/small-steam-games/risk-of-rain-2013.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/248820/14440/f5e933307db87bd962ff313be46c72a6f40647fc/1750487603/hls_264_master.m3u8?t=1447359202"}
 
 The original 2D Risk of Rain, the one that led to the 3D Risk of Rain 2. The clock is the main enemy: the longer you take, the harder the game gets. So you have to choose between exploring for more items and pushing on to the teleporter. Items stack, and by the end of a good run your screen is a mess of missiles and lightning. The whole game is 96 MB. Hopoo later remade it as Risk of Rain Returns, which is why this version now has "(2013)" in its name.
 
@@ -58,7 +58,7 @@ The original 2D Risk of Rain, the one that led to the 3D Risk of Rain 2. The clo
 
 ## 4. Platformines — 36.1 hours
 
-![Platformines: a 16-bit underground level with the player shooting skeletons and a large rock monster](/static/img/small-steam-games/platformines.webp){: width="1000" height="563" loading="lazy"}
+![Platformines: a 16-bit underground level with the player shooting skeletons and a large rock monster](/static/img/small-steam-games/platformines.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/264540/18086/2212d20e8b8405c1e6bb2054bc88afb54c4a3d0d/1751266321/hls_264_master.m3u8?t=1447360732"}
 
 A 16-bit platformer set in a big underground world, mixed with shooting and RPG elements. You explore, collect loot, upgrade weapons and dig deeper. It's the cheapest game on this list at $0.99, and I got 36 hours out of it.
 
@@ -66,7 +66,7 @@ A 16-bit platformer set in a big underground world, mixed with shooting and RPG 
 
 ## 5. Rampage Knights — 34.6 hours
 
-![Rampage Knights: two knights fighting a giant tree monster in a forest](/static/img/small-steam-games/rampage-knights.webp){: width="1000" height="563" loading="lazy"}
+![Rampage Knights: two knights fighting a giant tree monster in a forest](/static/img/small-steam-games/rampage-knights.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/314410/42296/2faea487973b40f4f8f48cc1106dd2b6b4960b4e/1751263457/hls_264_master.m3u8?t=1447377857"}
 
 A beat 'em up crossed with a roguelike dungeon crawler. Every run is a new set of randomly generated rooms with enemies, traps, bosses and loot. You can play it alone, but it's best in co-op with a friend, locally or online. It's from Rake in Grass, the Czech studio that also made Jets'n'Guns (number 13 below).
 
@@ -74,7 +74,7 @@ A beat 'em up crossed with a roguelike dungeon crawler. Every run is a new set o
 
 ## 6. Caveblazers — 31.5 hours
 
-![Caveblazers: a pixel-art cave with ledges, lava and the player exploring](/static/img/small-steam-games/caveblazers.webp){: width="1000" height="563" loading="lazy"}
+![Caveblazers: a pixel-art cave with ledges, lava and the player exploring](/static/img/small-steam-games/caveblazers.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/452060/104340/ec7080a98cc20187fb64326e737d70007df124de/1750532482/hls_264_master.m3u8?t=1527867339"}
 
 A roguelike platformer that's hard and punishing. You go down into a cave, fighting orcs and goblins with whatever weapons and magic items you find, and you meet bosses along the way. Every run is different, deaths are permanent, and it supports local co-op.
 
@@ -82,7 +82,7 @@ A roguelike platformer that's hard and punishing. You go down into a cave, fight
 
 ## 7. Dungeon Souls — 29.9 hours
 
-![Dungeon Souls: a fire-wizard character surrounded by explosions in a top-down pixel dungeon](/static/img/small-steam-games/dungeon-souls.webp){: width="1000" height="563" loading="lazy"}
+![Dungeon Souls: a fire-wizard character surrounded by explosions in a top-down pixel dungeon](/static/img/small-steam-games/dungeon-souls.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/383230/38493/1257cf2721b4424da69a7b39849a383694663c30/1751273846/hls_264_master.m3u8?t=1462764501"}
 
 A top-down roguelike dungeon crawler that openly lists its influences: Nuclear Throne, Risk of Rain and Overture. Each floor is randomly generated and you have to find and activate the beacons on it while monsters keep spawning, then get to the exit. Every class plays differently, and the screen fills with effects fast.
 
@@ -90,7 +90,7 @@ A top-down roguelike dungeon crawler that openly lists its influences: Nuclear T
 
 ## 8. Iron Fisticle — 20.0 hours
 
-![Iron Fisticle: a two-player arena shooter with enemies swarming a dungeon room](/static/img/small-steam-games/iron-fisticle.webp){: width="1000" height="586" loading="lazy"}
+![Iron Fisticle: a two-player arena shooter with enemies swarming a dungeon room](/static/img/small-steam-games/iron-fisticle.webp){: width="1000" height="586" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/306700/30392/f10223b7943d794195ec74c52b110b331e445fb6/1751262248/hls_264_master.m3u8?t=1447368038"}
 
 An arcade arena shooter in the style of Gauntlet and Robotron. You clear rooms full of enemies, pick up power-ups and keep your combo going. It's quick to start and good for short sessions, alone or with a second player.
 
@@ -98,7 +98,7 @@ An arcade arena shooter in the style of Gauntlet and Robotron. You clear rooms f
 
 ## 9. Super House of Dead Ninjas — 16.1 hours
 
-![Super House of Dead Ninjas: a ninja falling through a tower full of enemies and traps](/static/img/small-steam-games/super-house-of-dead-ninjas.webp){: width="1000" height="563" loading="lazy"}
+![Super House of Dead Ninjas: a ninja falling through a tower full of enemies and traps](/static/img/small-steam-games/super-house-of-dead-ninjas.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/224820/10663/dff64f02b22cf60ff2cd2697b512120ddbedb471/1751258980/hls_264_master.m3u8?t=1447357456"}
 
 You go down a tower, floor after floor, with a 30-second timer that only refills when you kill enemies. That keeps you moving fast, and it's easy to fall into a trap. You unlock new weapons, magic and bombs as you go. Adult Swim Games published it.
 
@@ -106,7 +106,7 @@ You go down a tower, floor after floor, with a 30-second timer that only refills
 
 ## 10. 20 Minutes Till Dawn — 16.0 hours
 
-![20 Minutes Till Dawn: a lone character in the centre of a huge swarm of monsters](/static/img/small-steam-games/20-minutes-till-dawn.webp){: width="1000" height="565" loading="lazy"}
+![20 Minutes Till Dawn: a lone character in the centre of a huge swarm of monsters](/static/img/small-steam-games/20-minutes-till-dawn.webp){: width="1000" height="565" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1966900/575943/359904ca0dbcbd808ac63b8bf25c37cbe63ac63b/1750743028/hls_264_master.m3u8?t=1686225627"}
 
 A survivors-like roguelite: endless waves of Lovecraftian monsters come at you, and you have to survive for 20 minutes. Unlike Vampire Survivors you aim and shoot yourself, and you build your run by choosing upgrades that work together. One run is 20 minutes, which makes it a good Steam Deck game.
 
@@ -114,7 +114,7 @@ A survivors-like roguelite: endless waves of Lovecraftian monsters come at you, 
 
 ## 11. Hammerwatch — 15.7 hours
 
-![Hammerwatch: four heroes fighting through a sandy area of the castle](/static/img/small-steam-games/hammerwatch.webp){: width="1000" height="563" loading="lazy"}
+![Hammerwatch: four heroes fighting through a sandy area of the castle](/static/img/small-steam-games/hammerwatch.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/239070/12497/597ffd11233f7e6f111eacc0cf2c831a92509169/1750483406/hls_264_master.m3u8?t=1447358379"}
 
 A pixel-art hack-and-slash that plays like Gauntlet. You fight your way up through Castle Hammerwatch, floor by floor, against huge crowds of enemies. It's at its best in co-op with up to four players, and it supports mods. There's now a Hammerwatch II, but the original still holds up.
 
@@ -122,7 +122,7 @@ A pixel-art hack-and-slash that plays like Gauntlet. You fight your way up throu
 
 ## 12. Super Arcade Racing — 13.8 hours
 
-![Super Arcade Racing: top-down retro cars racing on a rainy track](/static/img/small-steam-games/super-arcade-racing.webp){: width="1000" height="563" loading="lazy"}
+![Super Arcade Racing: top-down retro cars racing on a rainy track](/static/img/small-steam-games/super-arcade-racing.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1103770/265604/047d7103aa1319106255ddb4c65a2430be1466b1/1751189068/hls_264_master.m3u8?t=1611137619"}
 
 A top-down retro racer in the style of the 80s. It has a story mode, more than 60 tracks, car upgrades, leaderboards, and local and online multiplayer. At 58 MB it's the smallest game here except for Realm Grinder.
 
@@ -130,7 +130,7 @@ A top-down retro racer in the style of the 80s. It has a story mode, more than 6
 
 ## 13. Jets'n'Guns Gold — 12.9 hours
 
-![Jets'n'Guns Gold: a ship firing through a screen full of explosions in space](/static/img/small-steam-games/jetsnguns-gold.webp){: width="1000" height="563" loading="lazy"}
+![Jets'n'Guns Gold: a ship firing through a screen full of explosions in space](/static/img/small-steam-games/jetsnguns-gold.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/262260/16949/9a609837652c85752f24c9eb673ea8b4029bee35/1751249489/hls_264_master.m3u8?t=1447360238"}
 
 A side-scrolling shoot 'em up with absurd humour, a huge shop of weapons, and a metal soundtrack by Machinae Supremacy. Expect the screen to be covered in explosions most of the time. The Gold edition is the original game with extra content.
 
@@ -138,7 +138,7 @@ A side-scrolling shoot 'em up with absurd humour, a huge shop of weapons, and a 
 
 ## 14. SteamWorld Dig 2 — 12.5 hours
 
-![SteamWorld Dig 2: Dorothy in an underground temple full of glowing blue energy](/static/img/small-steam-games/steamworld-dig-2.webp){: width="1000" height="563" loading="lazy"}
+![SteamWorld Dig 2: Dorothy in an underground temple full of glowing blue energy](/static/img/small-steam-games/steamworld-dig-2.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/571310/124214/424301fcc4289dd91699435358a73ea4d0c663da/1751303354/hls_264_master.m3u8?t=1505990607"}
 
 You dig down, collect ore, sell it in town and buy better tools, then dig deeper. This time you play Dorothy, who is looking for Rusty from the first game. It's a bigger and more polished version of the first game, and it has the highest Metacritic score on this list after Spelunky (85).
 
@@ -146,7 +146,7 @@ You dig down, collect ore, sell it in town and buy better tools, then dig deeper
 
 ## 15. SteamWorld Dig — 12.3 hours
 
-![SteamWorld Dig: Rusty digging through glowing mineral tunnels underground](/static/img/small-steam-games/steamworld-dig.webp){: width="1000" height="563" loading="lazy"}
+![SteamWorld Dig: Rusty digging through glowing mineral tunnels underground](/static/img/small-steam-games/steamworld-dig.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/252410/15614/644ef072bc8a8d435ac4da9ef697b88e83d2292d/1750487764/hls_264_master.m3u8?t=1447359653"}
 
 The first game in the series. Rusty, a steam-powered robot, arrives in the mining town of Tumbleton and starts digging. It's shorter and simpler than the sequel. I played the two for almost exactly the same amount of time, and you can finish both in a weekend.
 
@@ -154,7 +154,7 @@ The first game in the series. Rusty, a steam-powered robot, arrives in the minin
 
 ## 16. Realm Grinder — 8.9 hours
 
-![Realm Grinder: an isometric fantasy kingdom with buildings and fields](/static/img/small-steam-games/realm-grinder.webp){: width="1000" height="655" loading="lazy"}
+![Realm Grinder: an isometric fantasy kingdom with buildings and fields](/static/img/small-steam-games/realm-grinder.webp){: width="1000" height="655" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/610080/104053/66c624836147dc6410d20dede4123eda34f3ff8a/1750561988/hls_264_master.m3u8?t=1495573766"}
 
 An idle game, so most of those 8.9 hours were really the game running in the background. You build up a kingdom, ally with fairies, elves, demons or other factions, and reset for permanent bonuses. It's much deeper than it looks. It's free and the smallest game on this list at 49 MB.
 
@@ -162,7 +162,7 @@ An idle game, so most of those 8.9 hours were really the game running in the bac
 
 ## 17. Super Bit Blaster XL — 8.6 hours
 
-![Super Bit Blaster XL: a small ship shooting at neon enemies on a black background](/static/img/small-steam-games/super-bit-blaster-xl.webp){: width="1000" height="563" loading="lazy"}
+![Super Bit Blaster XL: a small ship shooting at neon enemies on a black background](/static/img/small-steam-games/super-bit-blaster-xl.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/865040/418806/add3030cdb15ded66fbbc515ee1af9dc0c33aa23/1751155190/hls_264_master.m3u8?t=1683074943"}
 
 A fast arcade shoot 'em up in the style of 80s arcade games. You fly a tiny ship in a black arena and shoot down waves of neon enemies. It's simple and addictive, and at $2.99 it's one of the cheapest games here.
 
@@ -170,7 +170,7 @@ A fast arcade shoot 'em up in the style of 80s arcade games. You fly a tiny ship
 
 ## 18. Vagante — 8.2 hours
 
-![Vagante: a small character fighting in a dark stone dungeon under a cloudy sky](/static/img/small-steam-games/vagante.webp){: width="1000" height="563" loading="lazy"}
+![Vagante: a small character fighting in a dark stone dungeon under a cloudy sky](/static/img/small-steam-games/vagante.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/323220/150273/b7ce8725ed010758e929bff0cbab77fa9f74acda/1750508488/hls_264_master.m3u8?t=1520291246"}
 
 A roguelike platformer with randomly generated levels and permanent death. It's dark and very hard, with a lot of RPG detail: classes, blessings, curses and unidentified items. It supports up to four players, locally or online.
 
@@ -178,7 +178,7 @@ A roguelike platformer with randomly generated levels and permanent death. It's 
 
 ## 19. Spelunky — 8.0 hours
 
-![Spelunky: an explorer in a cave of brown rock with a bomb exploding nearby](/static/img/small-steam-games/spelunky.webp){: width="1000" height="563" loading="lazy"}
+![Spelunky: an explorer in a cave of brown rock with a bomb exploding nearby](/static/img/small-steam-games/spelunky.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/239350/12802/bc8453998d90a4fac32b0c98f9c197bc5d64ea44/1750486210/hls_264_master.m3u8?t=1447358492"}
 
 The game behind a lot of the roguelike platformers on this list. Every level is randomly generated, every death is permanent, and the game expects you to learn how all its parts interact: shopkeepers, traps, bombs and ropes. It started as a free game in 2008, and this HD version came to PC in 2013. Its Metacritic score of 90 is the highest here. Spelunky 2 is bigger, but this one is still worth playing.
 
@@ -186,7 +186,7 @@ The game behind a lot of the roguelike platformers on this list. Every level is 
 
 ## 20. Megapolis — 7.9 hours
 
-![Megapolis: an isometric green city map with apartment blocks and building menus](/static/img/small-steam-games/megapolis.webp){: width="1000" height="625" loading="lazy"}
+![Megapolis: an isometric green city map with apartment blocks and building menus](/static/img/small-steam-games/megapolis.webp){: width="1000" height="625" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/485080/60724/3c5849d7393793d5265628df71914282cdfc81b6/1751291615/hls_264_master.m3u8?t=1464521584"}
 
 A casual city builder (not the mobile game with the same name). You zone districts, build blocks and keep enough power, materials and workers, through a campaign or a sandbox. It's the relaxed counterpart to Banished at the top of the list: nobody freezes to death here.
 

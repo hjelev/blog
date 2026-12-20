@@ -40,7 +40,7 @@ Steam Deck ratings and prices come from the Steam store. Prices are regular US p
 
 ## 1. Valheim — 532 hours
 
-![Valheim: a Viking longship sailing across bright blue water past a rocky island](/static/img/top-games/valheim.webp){: width="1000" height="563" loading="lazy"}
+![Valheim: a Viking longship sailing across bright blue water past a rocky island](/static/img/top-games/valheim.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/892970/1773403435/2417a8f159c3b08912ee0c08e6a78d70452a083f/1788934690/hls_264_master.m3u8?t=1788958575"}
 
 A survival game set in a Viking afterlife, for 1 to 10 players. You start with nothing in a peaceful meadow, then gather wood and stone, build a base, and work your way through more dangerous biomes: dark forests, swamps, mountains and plains, each with its own boss. Beating a boss unlocks the materials for the next tier of gear. The building system is the best part. Sturdy longhouses need proper supports, and fires need a roof with a gap for the smoke. Iron Gate, a small Swedish studio, released it in early access in February 2021, and it reached 1.0 in September 2026. It's my most-played game by a wide margin.
 
@@ -48,7 +48,7 @@ A survival game set in a Viking afterlife, for 1 to 10 players. You start with n
 
 ## 2. Grim Dawn — 352 hours
 
-![Grim Dawn: a hero fighting a huge horned beast in a snowy field, with skill icons along the bottom](/static/img/top-games/grim-dawn.webp){: width="1000" height="563" loading="lazy"}
+![Grim Dawn: a hero fighting a huge horned beast in a snowy field, with skill icons along the bottom](/static/img/top-games/grim-dawn.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/219990/14650/f5b9475fdaa994ffbb3930c466052a761ccd3be2/1750481500/hls_264_master.m3u8?t=1457088973"}
 
 An action RPG in the style of Diablo, from Crate Entertainment, a studio founded by people from the team behind Titan Quest. The world of Cairn has been nearly wiped out by two rival otherworldly forces, and humanity is down to a few walled towns. Its best idea is the class system: you pick two of the available masteries and combine them, so a soldier can also be an occultist. On top of that there's a star map of devotion constellations that adds even more build options. It's the one game on this list I haven't opened since 2022.
 
@@ -56,7 +56,7 @@ An action RPG in the style of Diablo, from Crate Entertainment, a studio founded
 
 ## 3. The Witcher 3: Wild Hunt — 288 hours
 
-![The Witcher 3: Geralt with a sword on his back watching a griffin fly over a green valley](/static/img/top-games/witcher-3.webp){: width="1000" height="563" loading="lazy"}
+![The Witcher 3: Geralt with a sword on his back watching a griffin fly over a green valley](/static/img/top-games/witcher-3.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/292030/1018852715/bf5e4c4a6409b1714754e691e778ae9f66ab9907/1790683068/hls_264_master.m3u8?t=1790693333"}
 
 You play Geralt of Rivia, a monster hunter for hire, looking for his adopted daughter Ciri while the Wild Hunt chases her. It's a huge open world, but what people remember are the quests: even small side jobs often turn into proper stories with hard choices. The two expansions, Hearts of Stone and Blood and Wine, are almost games of their own, and Gwent, the card game inside the game, has its own fans. After a free next-gen update in 2022, Steam now lists it as "The Witcher 3: Wild Hunt — Remastered".
 
@@ -64,7 +64,7 @@ You play Geralt of Rivia, a monster hunter for hire, looking for his adopted dau
 
 ## 4. Assassin's Creed IV Black Flag — 219 hours
 
-![Assassin's Creed IV Black Flag: sailing ships fighting in a storm at sea](/static/img/top-games/ac-black-flag.webp){: width="1000" height="563" loading="lazy"}
+![Assassin's Creed IV Black Flag: sailing ships fighting in a storm at sea](/static/img/top-games/ac-black-flag.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/242050/15164/99a445fd247611bad86ebd6d177f1bb50dba5708/1750486278/hls_264_master.m3u8?t=1447359487"}
 
 The pirate one. You play Edward Kenway, a privateer turned pirate in the Caribbean in the early 1700s, who gets pulled into the war between the Assassins and the Templars. The assassin parts are standard for the series. The ship is what makes it special: you sail your own ship, the Jackdaw, between islands, attack and board other ships, dive for wrecks and upgrade your fleet. Your crew sings sea shanties while you sail. It's the game I played most recently, today.
 
@@ -72,7 +72,7 @@ The pirate one. You play Edward Kenway, a privateer turned pirate in the Caribbe
 
 ## 5. Diablo IV — 210 hours
 
-![Diablo IV: a hero fighting monsters in a dark, snowy field](/static/img/top-games/diablo-4.webp){: width="1000" height="563" loading="lazy"}
+![Diablo IV: a hero fighting monsters in a dark, snowy field](/static/img/top-games/diablo-4.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2344520/65795957/a4d73ca37c8962151645aec0dcdb5041eaf9fdb3/1775519629/hls_264_master.m3u8?t=1775778390"}
 
 Blizzard's return to darker Diablo, with Lilith, daughter of Hatred, as the villain. The world of Sanctuary is now one big open map that you share with other players, with dungeons, world bosses and strongholds to clear. After the campaign, the game runs on seasons: every few months there's a new theme, new mechanics and a fresh character to level. It came to Steam in October 2023, a few months after the Battle.net launch, and it still needs a Battle.net account.
 
@@ -80,7 +80,7 @@ Blizzard's return to darker Diablo, with Lilith, daughter of Hatred, as the vill
 
 ## 6. Planet Centauri — 199 hours
 
-![Planet Centauri: a small pixel-art character exploring a desert with a moon in the sky](/static/img/top-games/planet-centauri.webp){: width="1000" height="563" loading="lazy"}
+![Planet Centauri: a small pixel-art character exploring a desert with a moon in the sky](/static/img/top-games/planet-centauri.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/385380/792491/6bc45b785f0c57b596acb29cfa7607a8341af6ed/1750522344/hls_264_master.m3u8?t=1732809113"}
 
 A 2D pixel-art sandbox in the spirit of Terraria, from Permadeath, a small French studio. You land on an alien planet, dig, build and fight, but you can also capture and tame the monsters you meet, build a village and use them to defend it. There's also magic, crafting and plenty of dungeons to explore, alone or in co-op. It spent years in early access before its 1.0 release in December 2024. It's the least-known game on this list.
 
@@ -88,7 +88,7 @@ A 2D pixel-art sandbox in the spirit of Terraria, from Permadeath, a small Frenc
 
 ## 7. Assassin's Creed Odyssey — 196 hours
 
-![Assassin's Creed Odyssey: a warrior with a spear on a hilltop overlooking a sunlit Greek landscape](/static/img/top-games/ac-odyssey.webp){: width="1000" height="563" loading="lazy"}
+![Assassin's Creed Odyssey: a warrior with a spear on a hilltop overlooking a sunlit Greek landscape](/static/img/top-games/ac-odyssey.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/812140/188292/a8c55a69aa88fdeafbbeeff69b4c525d6d2bd091/1750586000/hls_264_master.m3u8?t=1538496199"}
 
 Ancient Greece during the Peloponnesian War, with you as Kassandra or Alexios, a mercenary from Sparta. It's Assassin's Creed turned into a full RPG, with levels, gear, dialogue choices and multiple endings. The map is enormous: the Greek mainland and dozens of islands, with naval combat taken from Black Flag. This is the only game on the list I've played almost entirely on the Steam Deck: 185 of my 196 hours. It's a good fit, because you can play it in short sessions.
 
@@ -96,7 +96,7 @@ Ancient Greece during the Peloponnesian War, with you as Kassandra or Alexios, a
 
 ## 8. Stardew Valley — 195 hours
 
-![Stardew Valley: a pixel-art farm with a red-roofed house, crops and trees](/static/img/top-games/stardew-valley.webp){: width="1000" height="563" loading="lazy"}
+![Stardew Valley: a pixel-art farm with a red-roofed house, crops and trees](/static/img/top-games/stardew-valley.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/413150/336433/0058de516bf7c46986ba1e81172ffd3c2ca6cad7/1750527541/hls_264_master.m3u8?t=1754692862"}
 
 You inherit your grandfather's overgrown farm and move to Pelican Town to start over. You plant crops, raise animals, fish, mine, and get to know the people in town, one of whom you can marry. There's no real way to lose, and that's the point. One person, Eric Barone (ConcernedApe), made the whole game, and he's kept adding free content for years, including co-op. Along with Banished in my small-games post, it's proof that one person can make a game people play for hundreds of hours.
 
@@ -104,7 +104,7 @@ You inherit your grandfather's overgrown farm and move to Pelican Town to start 
 
 ## 9. No Man's Sky — 170 hours
 
-![No Man's Sky: an explorer standing next to a landed ship on a grassy alien planet](/static/img/top-games/no-mans-sky.webp){: width="1000" height="563" loading="lazy"}
+![No Man's Sky: an explorer standing next to a landed ship on a grassy alien planet](/static/img/top-games/no-mans-sky.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/275850/1065580902/ecef9b2be8d1a8b272abbafa6dbf4cc1067ccdd0/1793179247/hls_264_master.m3u8?t=1793196384"}
 
 An exploration and survival game set in a procedurally generated universe with more planets than anyone could ever visit. You fly between star systems, land on planets, scan creatures, mine resources and build bases. It had one of the worst launches in gaming in 2016, because many promised features were missing. Hello Games then spent the next decade adding them in free updates: multiplayer, base building, freighters, settlements and much more. It's one of the best comeback stories in gaming.
 
@@ -112,7 +112,7 @@ An exploration and survival game set in a procedurally generated universe with m
 
 ## 10. Far Cry 5 — 129 hours
 
-![Far Cry 5: shooting from a boat at enemy boats near a bridge](/static/img/top-games/far-cry-5.webp){: width="1000" height="563" loading="lazy"}
+![Far Cry 5: shooting from a boat at enemy boats near a bridge](/static/img/top-games/far-cry-5.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/552520/1470190032/cadcba83da028861b79cd904fa195c970f3003eb/1792529945/hls_264_master.m3u8?t=1792530773"}
 
 An open-world shooter set in Hope County, a fictional part of rural Montana taken over by a doomsday cult called Eden's Gate and its leader, Joseph Seed. You free the county one area at a time, with help from local resistance fighters and animal companions like Boomer the dog. The whole campaign can be played in two-player co-op. I haven't played it since 2023.
 

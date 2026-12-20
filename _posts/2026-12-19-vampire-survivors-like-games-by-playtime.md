@@ -40,7 +40,7 @@ Brotato and 20 Minutes Till Dawn make you aim (or at least move to aim), and Bio
 
 ## 1. Vampire Survivors: 22.9 h
 
-![Vampire Survivors: a huge blue whirlwind of holy water and lightning cutting through a crowd of monsters in a dark forest](/static/img/survivors-like/vampire-survivors.webp){: width="1000" height="625" loading="lazy"}
+![Vampire Survivors: a huge blue whirlwind of holy water and lightning cutting through a crowd of monsters in a dark forest](/static/img/survivors-like/vampire-survivors.webp){: width="1000" height="625" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1794680/598026/b3a9771de005c30237b53d84932fd2e792f298c0/1750736849/hls_264_master.m3u8?t=1692280956"}
 
 The one that started it. You pick a character, walk through a gothic, Castlevania-style map, and your weapons attack on their own while thousands of bats, skeletons and ghosts pour in. Combining the right weapon with the right item "evolves" it into something much stronger, and finding those combinations is half the fun. It came out in Early Access in December 2021 for $2.99, and poncle has kept adding free updates and cheap DLC ever since, including an official Castlevania crossover. It's still the one I come back to: I last played it today.
 
@@ -48,7 +48,7 @@ The one that started it. You pick a character, walk through a gothic, Castlevani
 
 ## 2. Halls of Torment: 19.4 h
 
-![Halls of Torment: an archer surrounded by a swarm of demons and purple magic in a dark dungeon](/static/img/survivors-like/halls-of-torment.webp){: width="1000" height="563" loading="lazy"}
+![Halls of Torment: an archer surrounded by a swarm of demons and purple magic in a dark dungeon](/static/img/survivors-like/halls-of-torment.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2218750/2110869672/43b265985609d940f38e24cdcf3d5c30d677a4e2/1756713335/hls_264_master.m3u8?t=1756714776"}
 
 A survivors-like that looks like a late-90s action RPG, with pre-rendered sprites and dark dungeons straight out of the original Diablo. You collect gear, rings and amulets as well as abilities, and a long list of quests unlocks new characters and permanent upgrades. It has the most "loot game" feel of the eight, which is probably why it kept me so long. It's also the darkest-looking game here, and it looks great on a TV.
 
@@ -56,7 +56,7 @@ A survivors-like that looks like a late-90s action RPG, with pre-rendered sprite
 
 ## 3. Karate Survivor: 17.6 h
 
-![Karate Survivor: a martial artist fighting a crowd of thugs in a bar, with motorbikes and broken furniture around](/static/img/survivors-like/karate-survivor.webp){: width="1000" height="563" loading="lazy"}
+![Karate Survivor: a martial artist fighting a crowd of thugs in a bar, with motorbikes and broken furniture around](/static/img/survivors-like/karate-survivor.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3027930/778883/2ea517da8eb8e1f31e7525a037467d7d83654b00/1750823058/hls_264_master.m3u8?t=1736500546"}
 
 Vampire Survivors meets an '80s Hong Kong action movie. Instead of guns and magic you use kicks, punches, throws and whatever furniture is lying around, and each level is a short movie set: a construction site, a rooftop, a bar. It's the lowest-rated game on this list, but it's my third most-played. The fighting animations are a lot of fun.
 
@@ -64,7 +64,7 @@ Vampire Survivors meets an '80s Hong Kong action movie. Instead of guns and magi
 
 ## 4. Deep Rock Galactic: Survivor: 16.3 h
 
-![Deep Rock Galactic: Survivor: a dwarf in the middle of a cave blasting a swarm of green bugs with orange gunfire](/static/img/survivors-like/deep-rock-galactic-survivor.webp){: width="1000" height="563" loading="lazy"}
+![Deep Rock Galactic: Survivor: a dwarf in the middle of a cave blasting a swarm of green bugs with orange gunfire](/static/img/survivors-like/deep-rock-galactic-survivor.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2321470/1362435163/08f575bd5584259123600c82d91ea6f3b3bbe4f2/1758103181/hls_264_master.m3u8?t=1758177979"}
 
 A spin-off of Deep Rock Galactic, the co-op dwarf mining shooter. You drop into a cave as one of the dwarf classes, your guns fire on their own, and you dig through the rock while waves of alien bugs come at you. Mining the walls changes how the fight goes, because you can open escape routes or create chokepoints. It's the only 3D game on the list. It left Early Access in September 2025, and Steam counts all of my 16 hours as Linux playtime, which these days means the Steam Machine.
 
@@ -72,7 +72,7 @@ A spin-off of Deep Rock Galactic, the co-op dwarf mining shooter. You drop into 
 
 ## 5. 20 Minutes Till Dawn: 16.0 h
 
-![20 Minutes Till Dawn: a gunner in a dark field surrounded by a ring of red explosions and shadowy monsters](/static/img/survivors-like/20-minutes-till-dawn.webp){: width="1000" height="563" loading="lazy"}
+![20 Minutes Till Dawn: a gunner in a dark field surrounded by a ring of red explosions and shadowy monsters](/static/img/survivors-like/20-minutes-till-dawn.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1966900/575943/359904ca0dbcbd808ac63b8bf25c37cbe63ac63b/1750743028/hls_264_master.m3u8?t=1686225627"}
 
 Survive 20 minutes until the sun comes up. Unlike Vampire Survivors you aim and shoot yourself, and the upgrades build on each other in trees, so a run can turn into a storm of lightning, fire or summoned ghosts. The art is just a few colours, dark blue, cream and red, which makes it easy to read even when the screen is full. Runs are short, which makes it a good "one more" game.
 
@@ -80,7 +80,7 @@ Survive 20 minutes until the sun comes up. Unlike Vampire Survivors you aim and 
 
 ## 6. HoloCure - Save the Fans!: 6.1 h
 
-![HoloCure: a winged VTuber character fighting crowds of cartoon fans in a pixel-art theatre with checkered floors](/static/img/survivors-like/holocure.webp){: width="1000" height="563" loading="lazy"}
+![HoloCure: a winged VTuber character fighting crowds of cartoon fans in a pixel-art theatre with checkered floors](/static/img/survivors-like/holocure.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2420510/587885/b78b6bc5d5c7e4619d2b513050394e4f6a0ba624/1750917107/hls_264_master.m3u8?t=1689447106"}
 
 A free, unofficial fan game starring the VTubers of Hololive. It follows Vampire Survivors closely, with weapons that fire on their own, level-up choices and weapons that combine into stronger ones. On top of that it adds things to do between runs, such as a gacha for characters, fishing and other mini-games. You don't need to know who any of the characters are to enjoy it. It started on itch.io and came to Steam in August 2023, and it's the best-rated game on this list. Steam has no record of my 6.1 hours, because it only lists free games in your library once you've played them through Steam, so I've counted them myself.
 
@@ -88,7 +88,7 @@ A free, unofficial fan game starring the VTubers of Hololive. It follows Vampire
 
 ## 7. Brotato: 6.0 h
 
-![Brotato: a potato with several weapons fighting waves of purple aliens on a brown arena floor](/static/img/survivors-like/brotato.webp){: width="1000" height="563" loading="lazy"}
+![Brotato: a potato with several weapons fighting waves of purple aliens on a brown arena floor](/static/img/survivors-like/brotato.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1942280/776977/3c3b725174c83d8d873735bd5e80af3220010ed7/1750742089/hls_264_master.m3u8?t=1729849696"}
 
 You're a potato holding up to six weapons at once, fighting 20 short waves of aliens in a single arena. Between waves you visit a shop for weapons and items, so it plays more like a build-crafting game than the others here. There are dozens of characters, each with its own odd rules (one of them can hold only a single weapon, for example). It's one of the best-rated games on the list and I've only played six hours of it, so it's the one I'm most likely to move up this winter. All of that playtime is on Linux.
 
@@ -96,7 +96,7 @@ You're a potato holding up to six weapons at once, fighting 20 short waves of al
 
 ## 8. Bioprototype: 4.1 h
 
-![Bioprototype: an organ tree editor where the player links glands, hearts and other organs to build a creature's attacks](/static/img/survivors-like/bioprototype.webp){: width="1000" height="563" loading="lazy"}
+![Bioprototype: an organ tree editor where the player links glands, hearts and other organs to build a creature's attacks](/static/img/survivors-like/bioprototype.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3689520/879095/a56fd71bfc96bf03ce26368552f30c9c26772379/1750403726/hls_264_master.m3u8?t=1746474471"}
 
 The odd one out. Your attacks fire on their own, like in the rest of the list, but you build them yourself: you connect organs from the enemies you kill into a tree, and each organ triggers the next one. It's a bit like visual programming with body parts. It's the smallest game here by far, with only 52 reviews, but it's a clever twist on the genre.
 

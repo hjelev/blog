@@ -31,7 +31,7 @@ Sizes are Windows install sizes from each game's depot manifests (base game, Eng
 
 ## 1. Risk of Rain (2013) — 46.1 hours
 
-![Risk of Rain: a pixel-art survivor fighting a boss on a dark alien planet](/static/img/small-steam-games/risk-of-rain-2013.webp){: width="1000" height="563" loading="lazy"}
+![Risk of Rain: a pixel-art survivor fighting a boss on a dark alien planet](/static/img/small-steam-games/risk-of-rain-2013.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/248820/14440/f5e933307db87bd962ff313be46c72a6f40647fc/1750487603/hls_264_master.m3u8?t=1447359202"}
 
 The game I've played most on this list. A roguelike platformer where the difficulty rises with the clock, so every minute you spend looking for items makes the next fight harder. Items stack, and a good run ends in a screen full of missiles and lightning. The 3D sequel, Risk of Rain 2, is what most people know now, but the original is 96 MB and still great.
 
@@ -39,7 +39,7 @@ The game I've played most on this list. A roguelike platformer where the difficu
 
 ## 2. Platformines — 36.1 hours
 
-![Platformines: a 16-bit underground level with the player near a glowing pickup and stacked crates](/static/img/small-pixel-games/platformines.webp){: width="1000" height="563" loading="lazy"}
+![Platformines: a 16-bit underground level with the player near a glowing pickup and stacked crates](/static/img/small-pixel-games/platformines.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/264540/18086/2212d20e8b8405c1e6bb2054bc88afb54c4a3d0d/1751266321/hls_264_master.m3u8?t=1447360732"}
 
 A 16-bit platformer set in a large underground world, with shooting, loot and RPG upgrades. It's $0.99, the cheapest paid game here, and I've played it for 36 hours.
 
@@ -47,7 +47,7 @@ A 16-bit platformer set in a large underground world, with shooting, loot and RP
 
 ## 3. Caveblazers — 31.5 hours
 
-![Caveblazers: a dark cave level with brown rock ledges and the player exploring](/static/img/small-pixel-games/caveblazers.webp){: width="1000" height="563" loading="lazy"}
+![Caveblazers: a dark cave level with brown rock ledges and the player exploring](/static/img/small-pixel-games/caveblazers.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/452060/104340/ec7080a98cc20187fb64326e737d70007df124de/1750532482/hls_264_master.m3u8?t=1527867339"}
 
 A hard roguelike platformer: you go down a randomly generated cave, fight orcs, goblins and bosses with whatever you find, and start over when you die. It has local co-op.
 
@@ -55,7 +55,7 @@ A hard roguelike platformer: you go down a randomly generated cave, fight orcs, 
 
 ## 4. Dungeon Souls — 29.9 hours
 
-![Dungeon Souls: a character in a top-down dungeon surrounded by orange fire effects](/static/img/small-pixel-games/dungeon-souls.webp){: width="1000" height="563" loading="lazy"}
+![Dungeon Souls: a character in a top-down dungeon surrounded by orange fire effects](/static/img/small-pixel-games/dungeon-souls.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/383230/38493/1257cf2721b4424da69a7b39849a383694663c30/1751273846/hls_264_master.m3u8?t=1462764501"}
 
 A top-down roguelike dungeon crawler inspired by Nuclear Throne and Risk of Rain. Each floor is randomly generated and full of monsters, and every class plays differently.
 
@@ -63,7 +63,7 @@ A top-down roguelike dungeon crawler inspired by Nuclear Throne and Risk of Rain
 
 ## 5. Iron Fisticle — 20.0 hours
 
-![Iron Fisticle: two players fighting enemies in a green dungeon room, with score panels on the right](/static/img/small-pixel-games/iron-fisticle.webp){: width="1000" height="586" loading="lazy"}
+![Iron Fisticle: two players fighting enemies in a green dungeon room, with score panels on the right](/static/img/small-pixel-games/iron-fisticle.webp){: width="1000" height="586" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/306700/30392/f10223b7943d794195ec74c52b110b331e445fb6/1751262248/hls_264_master.m3u8?t=1447368038"}
 
 An arcade arena shooter in the style of Gauntlet and Robotron: clear the room, grab power-ups, keep your combo going. Quick to pick up and good with a second player.
 
@@ -71,7 +71,7 @@ An arcade arena shooter in the style of Gauntlet and Robotron: clear the room, g
 
 ## 6. Super House of Dead Ninjas — 16.1 hours
 
-![Super House of Dead Ninjas: a ninja falling through a tower full of enemies and traps](/static/img/small-steam-games/super-house-of-dead-ninjas.webp){: width="1000" height="563" loading="lazy"}
+![Super House of Dead Ninjas: a ninja falling through a tower full of enemies and traps](/static/img/small-steam-games/super-house-of-dead-ninjas.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/224820/10663/dff64f02b22cf60ff2cd2697b512120ddbedb471/1751258980/hls_264_master.m3u8?t=1447357456"}
 
 You fall down a tower floor by floor with a 30-second timer that only refills when you kill something. It's fast, frantic, and full of traps. Adult Swim Games published it.
 
@@ -79,7 +79,7 @@ You fall down a tower floor by floor with a 30-second timer that only refills wh
 
 ## 7. 20 Minutes Till Dawn — 16.0 hours
 
-![20 Minutes Till Dawn: a character firing into a huge white burst of enemies in the dark](/static/img/small-pixel-games/20-minutes-till-dawn.webp){: width="1000" height="563" loading="lazy"}
+![20 Minutes Till Dawn: a character firing into a huge white burst of enemies in the dark](/static/img/small-pixel-games/20-minutes-till-dawn.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1966900/575943/359904ca0dbcbd808ac63b8bf25c37cbe63ac63b/1750743028/hls_264_master.m3u8?t=1686225627"}
 
 Survive 20 minutes against endless waves of Lovecraftian monsters. Unlike most survivors-likes you aim and shoot yourself, and you build each run from upgrades that combine. One run fits in a coffee break.
 
@@ -87,7 +87,7 @@ Survive 20 minutes against endless waves of Lovecraftian monsters. Unlike most s
 
 ## 8. Super Arcade Racing — 13.8 hours
 
-![Super Arcade Racing: top-down retro cars racing on a dusty track](/static/img/small-pixel-games/super-arcade-racing.webp){: width="1000" height="563" loading="lazy"}
+![Super Arcade Racing: top-down retro cars racing on a dusty track](/static/img/small-pixel-games/super-arcade-racing.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1103770/265604/047d7103aa1319106255ddb4c65a2430be1466b1/1751189068/hls_264_master.m3u8?t=1611137619"}
 
 A top-down racer in the style of the 80s, with a story mode, over 60 tracks, car upgrades and local and online multiplayer, all in 58 MB.
 
@@ -95,7 +95,7 @@ A top-down racer in the style of the 80s, with a story mode, over 60 tracks, car
 
 ## 9. Realm Grinder — 8.9 hours
 
-![Realm Grinder: an isometric fantasy kingdom with buildings, trees and roads](/static/img/small-pixel-games/realm-grinder.webp){: width="1000" height="655" loading="lazy"}
+![Realm Grinder: an isometric fantasy kingdom with buildings, trees and roads](/static/img/small-pixel-games/realm-grinder.webp){: width="1000" height="655" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/610080/104053/66c624836147dc6410d20dede4123eda34f3ff8a/1750561988/hls_264_master.m3u8?t=1495573766"}
 
 A free idle game where you grow a kingdom, ally with a faction and reset for permanent bonuses. Most of those 8.9 hours it was running in the background. Steam players tag it as pixel art, though it looks more hand-drawn to me.
 
@@ -103,7 +103,7 @@ A free idle game where you grow a kingdom, ally with a faction and reset for per
 
 ## 10. Super Bit Blaster XL — 8.6 hours
 
-![Super Bit Blaster XL: a small ship firing at neon enemies on a black background](/static/img/small-pixel-games/super-bit-blaster-xl.webp){: width="1000" height="563" loading="lazy"}
+![Super Bit Blaster XL: a small ship firing at neon enemies on a black background](/static/img/small-pixel-games/super-bit-blaster-xl.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/865040/418806/add3030cdb15ded66fbbc515ee1af9dc0c33aa23/1751155190/hls_264_master.m3u8?t=1683074943"}
 
 A fast arcade shoot 'em up in the style of 80s arcade games: a tiny ship, a black arena and waves of neon enemies. Simple, addictive, and $2.99.
 
@@ -111,7 +111,7 @@ A fast arcade shoot 'em up in the style of 80s arcade games: a tiny ship, a blac
 
 ## 11. You Have to Win the Game — 5.2 hours
 
-![You Have to Win the Game: a magenta and cyan cave level shown on a curved CRT monitor](/static/img/small-pixel-games/you-have-to-win-the-game.webp){: width="1000" height="563" loading="lazy"}
+![You Have to Win the Game: a magenta and cyan cave level shown on a curved CRT monitor](/static/img/small-pixel-games/you-have-to-win-the-game.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/286100/19263/1cfb15ef655fdaae69e42141406402dc1bbe09c5/1751259364/hls_264_master.m3u8?t=1447361268"}
 
 A free exploration platformer made to look like an early 1980s PC game, with a four-colour CGA palette and a curved CRT screen around it. You explore one big interconnected map, collect coins and find upgrades that open new areas. At 10 MB it's the smallest game on this list, and it's free.
 
@@ -119,7 +119,7 @@ A free exploration platformer made to look like an early 1980s PC game, with a f
 
 ## 12. Reprisal Universe — 4.0 hours
 
-![Reprisal Universe: an isometric island with a large stone head, fire and smoke](/static/img/small-pixel-games/reprisal-universe.webp){: width="1000" height="563" loading="lazy"}
+![Reprisal Universe: an isometric island with a large stone head, fire and smoke](/static/img/small-pixel-games/reprisal-universe.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/319560/24323/a0789cb19cbfc3b0b412599c4bb130762a0e3f3f/1751263782/hls_264_master.m3u8?t=1447363309"}
 
 A god game in the style of the old Populous. You don't control your tribe directly. Instead you raise and lower the land so they can spread, and use fire, water and other powers against the enemy tribes.
 
@@ -127,7 +127,7 @@ A god game in the style of the old Populous. You don't control your tribe direct
 
 ## 13. Full Bore — 4.0 hours
 
-![Full Bore: a small boar in a colourful underground mine of stacked blocks](/static/img/small-pixel-games/full-bore.webp){: width="1000" height="563" loading="lazy"}
+![Full Bore: a small boar in a colourful underground mine of stacked blocks](/static/img/small-pixel-games/full-bore.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/264060/15962/ef018ffa5331062a31e0c1c7222cd0de9c9c7b98/1751266475/hls_264_master.m3u8?t=1447359802"}
 
 You play a small boar digging through an open underground world. It's a block-pushing puzzle game more than a platformer: every room is a puzzle about which blocks to dig, push or drop, and the world is full of secrets.
 
@@ -135,7 +135,7 @@ You play a small boar digging through an open underground world. It's a block-pu
 
 ## 14. Aqua Kitty – Milk Mine Defender — 4.0 hours
 
-![Aqua Kitty: a cat submarine firing at mechanical sea creatures with a large explosion](/static/img/small-pixel-games/aqua-kitty-milk-mine-defender.webp){: width="1000" height="563" loading="lazy"}
+![Aqua Kitty: a cat submarine firing at mechanical sea creatures with a large explosion](/static/img/small-pixel-games/aqua-kitty-milk-mine-defender.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/263880/16912/37f46bfb13b2a149ed7a6f35eaebb8f7b64cbaf7/1751266445/hls_264_master.m3u8?t=1447360229"}
 
 A side-scrolling submarine shooter in the style of the arcade classic Defender. You pilot a kitty submarine and protect the kittens mining milk on the sea floor from mechanical sea monsters. It has local co-op for two players. Valve rates it **Unsupported** on Steam Deck, so it's one for a Windows PC.
 
@@ -143,7 +143,7 @@ A side-scrolling submarine shooter in the style of the arcade classic Defender. 
 
 ## 15. 1001 Spikes — 2.9 hours
 
-![1001 Spikes: a tiny explorer in a jungle temple full of spikes and traps](/static/img/small-pixel-games/1001-spikes.webp){: width="1000" height="563" loading="lazy"}
+![1001 Spikes: a tiny explorer in a jungle temple full of spikes and traps](/static/img/small-pixel-games/1001-spikes.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/260790/21368/564767be410d15bdae0aca9fdc11b76c194c0d26/1751250932/hls_264_master.m3u8?t=1447362105"}
 
 A very hard platformer: you start with 1,001 lives and you'll need a lot of them. As explorer Aban Hawkins you go through temples where spikes shoot out of the floor and walls without warning, and you have to learn every trap. Valve rates it **Unsupported** on Steam Deck.
 
@@ -151,7 +151,7 @@ A very hard platformer: you start with 1,001 lives and you'll need a lot of them
 
 ## 16. Bleed — 2.4 hours
 
-![Bleed: Wryn fighting through a dark level with bullets flying](/static/img/small-pixel-games/bleed.webp){: width="1000" height="563" loading="lazy"}
+![Bleed: Wryn fighting through a dark level with bullets flying](/static/img/small-pixel-games/bleed.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/239800/12198/9ea7239452be13ba1e077c72f03113da37da0419/1751258693/hls_264_master.m3u8?t=1447358240"}
 
 A fast run-and-gun game. Wryn wants to be the greatest video-game hero ever, so she sets out to defeat all the current ones. She can triple-jump, dash in the air and slow down time, and the boss fights are the best part. It's short, which explains my 2.4 hours.
 
@@ -159,7 +159,7 @@ A fast run-and-gun game. Wryn wants to be the greatest video-game hero ever, so 
 
 ## 17. Death's Hangover — 1.6 hours
 
-![Death's Hangover: a skull bouncing in a stone arena between two paddles](/static/img/small-pixel-games/deaths-hangover.webp){: width="1000" height="563" loading="lazy"}
+![Death's Hangover: a skull bouncing in a stone arena between two paddles](/static/img/small-pixel-games/deaths-hangover.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/521920/83926/3c28060a8ad7f9a7babf06eec00a3f7c6122f312/1751296982/hls_264_master.m3u8?t=1481815543"}
 
 A Breakout-style ball-and-bat game with horror themes and adult comedy between the levels. A different take on a very old idea.
 
@@ -167,7 +167,7 @@ A Breakout-style ball-and-bat game with horror themes and adult comedy between t
 
 ## 18. Retro City Rampage DX — 1.5 hours
 
-![Retro City Rampage DX: an 8-bit city street with cars, explosions and a tank](/static/img/small-pixel-games/retro-city-rampage-dx.webp){: width="1000" height="563" loading="lazy"}
+![Retro City Rampage DX: an 8-bit city street with cars, explosions and a tank](/static/img/small-pixel-games/retro-city-rampage-dx.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/204630/7224/1a6fc4767e1b3a2e47303b6b32b43c816f5e7ef9/1751246455/hls_264_master.m3u8?t=1447355626"}
 
 An 8-bit open-world parody of early Grand Theft Auto, packed with 80s and 90s game and film references. You steal cars, run missions and cause chaos in a whole city that fits in 20 MB. It's mostly the work of one developer, Brian Provinciano.
 
@@ -175,7 +175,7 @@ An 8-bit open-world parody of early Grand Theft Auto, packed with 80s and 90s ga
 
 ## 19. Door Kickers: Action Squad — 1.2 hours
 
-![Door Kickers: Action Squad: a SWAT officer clearing a building floor by floor](/static/img/small-pixel-games/door-kickers-action-squad.webp){: width="1000" height="563" loading="lazy"}
+![Door Kickers: Action Squad: a SWAT officer clearing a building floor by floor](/static/img/small-pixel-games/door-kickers-action-squad.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/686200/132497/1533489dcadb109c3020335fef50698ab0fc89e6/1751131094/hls_264_master.m3u8?t=1572093359"}
 
 A side-scrolling SWAT action game, a spin-off of the top-down tactics game Door Kickers. You breach rooms, rescue hostages and defuse bombs, alone or in online or couch co-op.
 
@@ -183,7 +183,7 @@ A side-scrolling SWAT action game, a spin-off of the top-down tactics game Door 
 
 ## 20. Relic Hunters Zero: Remix — 1.1 hours
 
-![Relic Hunters Zero: Remix: colourful characters shooting at space ducks in a top-down arena](/static/img/small-pixel-games/relic-hunters-zero-remix.webp){: width="1000" height="563" loading="lazy"}
+![Relic Hunters Zero: Remix: colourful characters shooting at space ducks in a top-down arena](/static/img/small-pixel-games/relic-hunters-zero-remix.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/382490/417988/b2b5676c8e6f51fa9732d7c082c3d5be9ad1f4d2/1751273743/hls_264_master.m3u8?t=1637218256"}
 
 A free top-down shooter about blasting evil space ducks and turtles with tiny guns. It's a remaster of the original free Relic Hunters Zero, with more weapons, characters and relics to unlock.
 

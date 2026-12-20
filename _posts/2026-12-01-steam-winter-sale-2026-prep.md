@@ -96,7 +96,7 @@ These are games I've spent a lot of time in, all paid, all Steam Deck Verified o
 
 ### Core Keeper — 102 hours
 
-![Core Keeper: a top-down underground base lit by torches, with farms, chests and crafting stations carved out of the rock](/static/img/steam-winter-sale/core-keeper.webp){: width="1000" height="563" loading="lazy"}
+![Core Keeper: a top-down underground base lit by torches, with farms, chests and crafting stations carved out of the rock](/static/img/steam-winter-sale/core-keeper.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1621690/419992208/922464bc06b3e0d01eb490d2d6a592cda18a7a31/1789749445/hls_264_master.m3u8?t=1789981169"}
 
 You wake up deep underground next to a strange glowing core and dig outwards from there. It's a mining and crafting sandbox like Terraria, but top-down: you dig tunnels, set up farms, cook, fish, fight big bosses and slowly build a base. It's best in co-op with up to eight players. I've played it more than any other game on this list.
 
@@ -104,7 +104,7 @@ Pugstorm, 2024 · Steam Deck: Verified · native Linux · regular $19.99 · **$1
 
 ### Red Dead Redemption 2 — 100 hours
 
-![Red Dead Redemption 2: two outlaws in heavy coats walking through deep snow in the mountains](/static/img/steam-winter-sale/red-dead-redemption-2.webp){: width="1000" height="563" loading="lazy"}
+![Red Dead Redemption 2: two outlaws in heavy coats walking through deep snow in the mountains](/static/img/steam-winter-sale/red-dead-redemption-2.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1174180/254598/21d07c59fad9b1e8c55bbdc4f27ee62be2ebd7f6/1750634152/hls_264_master.m3u8?t=1574881520"}
 
 Arthur Morgan rides with the Van der Linde gang in 1899, as the Wild West is coming to an end. The story is long and excellent, and the open world is full of detail: hunting, fishing, camp life, and strangers who remember how you treated them. It's a slow game, in a good way. On the Deck it's rated Playable, so expect lower settings.
 
@@ -112,7 +112,7 @@ Rockstar Games, 2019 · Steam Deck: Playable · Windows only · regular $59.99 �
 
 ### Terraria — 82 hours
 
-![Terraria: a side view of a wooden village of houses built into a hill, with characters standing on platforms](/static/img/steam-winter-sale/terraria.webp){: width="1000" height="563" loading="lazy"}
+![Terraria: a side view of a wooden village of houses built into a hill, with characters standing on platforms](/static/img/steam-winter-sale/terraria.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/105600/1114648825/03d62ed8c2a353ea17f36caf492d053746655032/1769541214/hls_264_master.m3u8?t=1769844434"}
 
 The 2D sandbox everyone already owns, and if you don't, this is the time. You dig, build, craft and fight your way down to the underworld, and each boss opens up new gear. It came out in 2011 and has had free updates for over a decade. It's at full price as I write this.
 
@@ -120,7 +120,7 @@ Re-Logic, 2011 · Steam Deck: Verified · native Linux · regular $9.99 · lowes
 
 ### Graveyard Keeper — 79 hours
 
-![Graveyard Keeper: a top-down pixel-art village with wooden buildings, fields, trees and a church](/static/img/steam-winter-sale/graveyard-keeper.webp){: width="1000" height="563" loading="lazy"}
+![Graveyard Keeper: a top-down pixel-art village with wooden buildings, fields, trees and a church](/static/img/steam-winter-sale/graveyard-keeper.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/599140/179067/fd6cc5eac29fe1f014f013f3ad6b67b33e3097a1/1750559880/hls_264_master.m3u8?t=1534353298"}
 
 Stardew Valley's darker cousin. You run a medieval graveyard, and that means burying bodies, cutting corners on how you prepare them, brewing, crafting and trading with the villagers. There's a lot of dark humour and a big crafting tree. It's grindy, but I kept coming back.
 
@@ -128,7 +128,7 @@ Lazy Bear Games, 2018 · Steam Deck: Playable · native Linux · regular $19.99 
 
 ### UnderMine — 78 hours
 
-![UnderMine: a peasant miner facing a giant segmented sand worm boss in a brown cave](/static/img/steam-winter-sale/undermine.webp){: width="1000" height="563" loading="lazy"}
+![UnderMine: a peasant miner facing a giant segmented sand worm boss in a brown cave](/static/img/steam-winter-sale/undermine.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/656350/300380/c44e50555e5928a7900ae3ab8e4203ad09560472/1750567535/hls_264_master.m3u8?t=1596086417"}
 
 A roguelike dungeon crawler where you play a long line of disposable peasants sent down into a mine. Each one dies, but the gold they bring back buys permanent upgrades. It feels a bit like Zelda crossed with The Binding of Isaac, and it has a lot of items and secrets.
 
@@ -136,7 +136,7 @@ Thorium, 2020 · Steam Deck: Verified · native Linux · regular $19.99 · lowes
 
 ### Dave the Diver — 71 hours
 
-![Dave the Diver: a diver swimming past coral-covered rocks in clear blue water](/static/img/steam-winter-sale/dave-the-diver.webp){: width="1000" height="563" loading="lazy"}
+![Dave the Diver: a diver swimming past coral-covered rocks in clear blue water](/static/img/steam-winter-sale/dave-the-diver.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1868140/581787/bef9ffd11e17bcfa42e6609682e42cc296264c3f/1750739131/hls_264_master.m3u8?t=1734352317"}
 
 By day you dive in a strange blue hole to catch fish, and by night you serve them in a sushi restaurant. Then it keeps adding things: farming, fish breeding, rhythm minigames and a mystery about the sea people. It's funny and always has something new to show you. One of my favourite games of 2023.
 
@@ -144,7 +144,7 @@ MINTROCKET, 2023 · Steam Deck: Verified · Windows only · regular $19.99 · lo
 
 ### Dead Cells — 68 hours
 
-![Dead Cells: the hero fighting on a bridge in front of a huge full moon, with red attack effects](/static/img/steam-winter-sale/dead-cells.webp){: width="1000" height="564" loading="lazy"}
+![Dead Cells: the hero fighting on a bridge in front of a huge full moon, with red attack effects](/static/img/steam-winter-sale/dead-cells.webp){: width="1000" height="564" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/588650/231061/8fe407db503493211097e9898f58ae600559a2a3/1750557235/hls_264_master.m3u8?t=1581426951"}
 
 A fast 2D action roguelite. You play a blob of cells that takes over a body, fights through a changing castle, dies and starts again with what you've unlocked. The combat feels great, and there are lots of weapons and builds. It plays very well on the Deck.
 
@@ -152,7 +152,7 @@ Motion Twin, 2018 · Steam Deck: Verified · native Linux · regular $24.99 · l
 
 ### Necesse — 57 hours
 
-![Necesse: a top-down settlement with snowy and grassy areas, small buildings and settlers working](/static/img/steam-winter-sale/necesse.webp){: width="1000" height="563" loading="lazy"}
+![Necesse: a top-down settlement with snowy and grassy areas, small buildings and settlers working](/static/img/steam-winter-sale/necesse.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1169040/24951425/fbf2b91c59863718e7ec4d61e68f4ff7923781ec/1796116305/hls_264_master.m3u8?t=1796121882"}
 
 A top-down survival sandbox where you build a settlement and recruit settlers who farm, cook and craft for you while you explore and fight bosses. It's like Terraria and RimWorld in one. It left early access with version 1.0 in October 2025, so it's a good time to try it.
 
@@ -160,7 +160,7 @@ Fair Games ApS, 2025 · Steam Deck: Verified · native Linux · regular $14.99 �
 
 ### Children of Morta — 51 hours
 
-![Children of Morta: a glowing hero fighting enemies in a dark cave full of crystals](/static/img/steam-winter-sale/children-of-morta.webp){: width="1000" height="563" loading="lazy"}
+![Children of Morta: a glowing hero fighting enemies in a dark cave full of crystals](/static/img/steam-winter-sale/children-of-morta.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/330020/448965/9873bfeb7f76606162f6db109331baefc2eaf762/1750509707/hls_264_master.m3u8?t=1685027960"}
 
 An action RPG about the Bergson family, who defend their mountain against a creeping darkness. You switch between family members, each with their own fighting style, and the story is told between runs by a narrator. The pixel art is beautiful. Local co-op works well too.
 
@@ -168,7 +168,7 @@ Dead Mage, 2019 · Steam Deck: Verified · native Linux · regular $21.99 · low
 
 ### Cyberpunk 2077 — 46 hours
 
-![Cyberpunk 2077: a man in a long coat aiming a pistol in a dark street lit with neon signs](/static/img/steam-winter-sale/cyberpunk-2077.webp){: width="1000" height="563" loading="lazy"}
+![Cyberpunk 2077: a man in a long coat aiming a pistol in a dark street lit with neon signs](/static/img/steam-winter-sale/cyberpunk-2077.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1091500/512843956/7ddc0c953816d19d719b299eb76b1ce188e17225/1792676918/hls_264_master.m3u8?t=1792682496"}
 
 After a rough launch in 2020, CD Projekt fixed Cyberpunk 2077, and the 2.0 update changed a lot of the systems. Night City is the main attraction: a huge, dense, vertical city to explore. It's one of the games that was already at its lowest tracked price on 1 December, so this one I'd buy now rather than wait.
 
@@ -176,7 +176,7 @@ CD PROJEKT RED, 2020 · Steam Deck: Verified · Windows only · regular $59.99 �
 
 ### Moonlighter — 25 hours
 
-![Moonlighter: a top-down pixel-art village with a shop, autumn trees and a green banner](/static/img/steam-winter-sale/moonlighter.webp){: width="1000" height="563" loading="lazy"}
+![Moonlighter: a top-down pixel-art village with a shop, autumn trees and a green banner](/static/img/steam-winter-sale/moonlighter.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/606150/472903/9821eec3e477dd0fbd109446c8bd668629b0f8ef/1750561250/hls_264_master.m3u8?t=1685029268"}
 
 Will runs a shop in a village built next to a set of mysterious dungeons. At night he goes into the dungeons for loot, and by day he sells it in the shop. Setting the right prices is half the game. Short, relaxed, and good on a handheld.
 
@@ -184,7 +184,7 @@ Digital Sun, 2018 · Steam Deck: Verified · native Linux · regular $19.99 · l
 
 ### Blasphemous — 17 hours
 
-![Blasphemous: the Penitent One, a warrior with a pointed helmet, fighting in front of a ruined church at sunset](/static/img/steam-winter-sale/blasphemous.webp){: width="1000" height="542" loading="lazy"}
+![Blasphemous: the Penitent One, a warrior with a pointed helmet, fighting in front of a ruined church at sunset](/static/img/steam-winter-sale/blasphemous.webp){: width="1000" height="542" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/774361/242748/21bde5fcd291918c3914272179bab4cc4715a91c/1750582360/hls_264_master.m3u8?t=1568304912"}
 
 A hard, gory 2D Metroidvania set in Cvstodia, a dark world drawn from Spanish Catholic imagery. You play the Penitent One, a silent knight with a sword made of thorns. The pixel art and the boss fights are the reasons to play. If you like it, Blasphemous 2 is out as well.
 

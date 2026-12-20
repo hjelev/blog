@@ -41,7 +41,7 @@ For the 8 I own, the text is based on my own playtime. For the other 28, it's ba
 
 ## 1. HoloCure - Save the Fans! (I've played it: 6.1 h)
 
-![HoloCure: a winged VTuber character fighting crowds of cartoon fans in a pixel-art theatre with checkered floors](/static/img/survivors-like/holocure.webp){: width="1000" height="563" loading="lazy"}
+![HoloCure: a winged VTuber character fighting crowds of cartoon fans in a pixel-art theatre with checkered floors](/static/img/survivors-like/holocure.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2420510/587885/b78b6bc5d5c7e4619d2b513050394e4f6a0ba624/1750917107/hls_264_master.m3u8?t=1689447106"}
 
 A free, unofficial fan game starring the VTubers of Hololive, and the best-rated game on this list. It follows Vampire Survivors closely: weapons fire on their own, level-ups offer new weapons and items, and the right pairs combine into stronger ones. Between runs there's a character gacha, fishing and other mini-games. It's Playable rather than Verified because the button prompts don't match the controller and the on-screen keyboard doesn't open by itself. The game itself runs fine.
 
@@ -49,7 +49,7 @@ A free, unofficial fan game starring the VTubers of Hololive, and the best-rated
 
 ## 2. Picayune Dreams
 
-![Picayune Dreams: a tiny winged character in deep space, surrounded by rings of glowing white bullets over a green planet](/static/img/survivors-under-10/picayune-dreams.webp){: width="1000" height="563" loading="lazy"}
+![Picayune Dreams: a tiny winged character in deep space, surrounded by rings of glowing white bullets over a green planet](/static/img/survivors-under-10/picayune-dreams.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2088840/832543/129e22b99960f458347640f2a949435a8115733c/1750746326/hls_264_master.m3u8?t=1740076407"}
 
 A psychedelic mix of a survivors-like and a bullet hell. You drift through space fighting thousands of strange creatures, but unlike most games here, the enemies also fire dense bullet patterns that you have to dodge. There's a surreal story that comes through in glitchy transmissions. At 98.7% it's the best-rated paid game on the list, and it's $2.49 today, the lowest it's ever been.
 
@@ -57,7 +57,7 @@ A psychedelic mix of a survivors-like and a bullet hell. You drift through space
 
 ## 3. Vampire Survivors (I've played it: 22.9 h)
 
-![Vampire Survivors: a huge blue whirlwind of holy water and lightning cutting through a crowd of monsters in a dark forest](/static/img/survivors-like/vampire-survivors.webp){: width="1000" height="625" loading="lazy"}
+![Vampire Survivors: a huge blue whirlwind of holy water and lightning cutting through a crowd of monsters in a dark forest](/static/img/survivors-like/vampire-survivors.webp){: width="1000" height="625" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1794680/598026/b3a9771de005c30237b53d84932fd2e792f298c0/1750736849/hls_264_master.m3u8?t=1692280956"}
 
 The one that started it all. Your weapons attack on their own while thousands of bats, skeletons and ghosts pour in, and combining the right weapon with the right item "evolves" it into something much stronger. poncle has kept adding free updates and cheap DLC since 2021, including an official Castlevania crossover. It's still the one I come back to most, and it has local co-op for up to four players (plus online co-op).
 
@@ -65,7 +65,7 @@ The one that started it all. Your weapons attack on their own while thousands of
 
 ## 4. Antivirus Survivors 2003 Professional
 
-![Antivirus Survivors 2003 Professional: a cursor fighting a swarm of viruses and warning icons on an early-2000s Windows-style desktop](/static/img/survivors-under-10/antivirus-survivors-2003.webp){: width="1000" height="563" loading="lazy"}
+![Antivirus Survivors 2003 Professional: a cursor fighting a swarm of viruses and warning icons on an early-2000s Windows-style desktop](/static/img/survivors-under-10/antivirus-survivors-2003.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3832490/122718276/4abf8a6a517ef7c590c7241014d59c56eb495c92/1790604347/hls_264_master.m3u8?t=1790605522"}
 
 A survivors-like that takes place on an early-2000s PC desktop. You fight viruses, adware and spam pop-ups, double-click into folders to find XP and keys, and your weapons are all jokes about Y2K-era computers. Runs take 30 to 40 minutes. It only came out in September 2026 and is already at 97.9%. It has a native Linux version too.
 
@@ -73,7 +73,7 @@ A survivors-like that takes place on an early-2000s PC desktop. You fight viruse
 
 ## 5. Boneraiser Minions
 
-![Boneraiser Minions: a necromancer's skeleton army in neon pixel art, with three huge laser beams crossing the screen](/static/img/survivors-under-10/boneraiser-minions.webp){: width="1000" height="563" loading="lazy"}
+![Boneraiser Minions: a necromancer's skeleton army in neon pixel art, with three huge laser beams crossing the screen](/static/img/survivors-under-10/boneraiser-minions.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1944570/459666/389b3104e1e7b76b09f93d93aacdef1ace8a9936/1751051540/hls_264_master.m3u8?t=1693917932"}
 
 You're a necromancer, so instead of collecting weapons you raise an army. The bones of the heroes you kill become skeletons and demons that fight for you while you keep moving. The neon gothic pixel art looks great, and there are relics, spells and permanent upgrades between runs. It's one of the best-rated cheap games here, at $3.24 today.
 
@@ -81,7 +81,7 @@ You're a necromancer, so instead of collecting weapons you raise an army. The bo
 
 ## 6. Brotato (I've played it: 6.0 h)
 
-![Brotato: a potato with several weapons fighting waves of purple aliens on a brown arena floor](/static/img/survivors-like/brotato.webp){: width="1000" height="563" loading="lazy"}
+![Brotato: a potato with several weapons fighting waves of purple aliens on a brown arena floor](/static/img/survivors-like/brotato.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1942280/776977/3c3b725174c83d8d873735bd5e80af3220010ed7/1750742089/hls_264_master.m3u8?t=1729849696"}
 
 You're a potato holding up to six weapons at once, fighting 20 short waves of aliens in a single arena. Between waves you visit a shop, so it plays more like a build-crafting game than most here. There are dozens of characters, each with its own odd rules, and up to four players can play together on one screen. I've only played six hours of it, so it's the one I'm most likely to play more this winter.
 
@@ -89,7 +89,7 @@ You're a potato holding up to six weapons at once, fighting 20 short waves of al
 
 ## 7. Halls of Torment (I've played it: 19.4 h)
 
-![Halls of Torment: an archer surrounded by a swarm of demons and purple magic in a dark dungeon](/static/img/survivors-like/halls-of-torment.webp){: width="1000" height="563" loading="lazy"}
+![Halls of Torment: an archer surrounded by a swarm of demons and purple magic in a dark dungeon](/static/img/survivors-like/halls-of-torment.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2218750/2110869672/43b265985609d940f38e24cdcf3d5c30d677a4e2/1756713335/hls_264_master.m3u8?t=1756714776"}
 
 A survivors-like that looks like a late-90s action RPG, with pre-rendered sprites and dark dungeons straight out of the original Diablo. You collect gear, rings and amulets as well as abilities, and quests unlock new characters and permanent upgrades. It has the most "loot game" feel of anything I've played in the genre.
 
@@ -97,7 +97,7 @@ A survivors-like that looks like a late-90s action RPG, with pre-rendered sprite
 
 ## 8. Megabonk
 
-![Megabonk: a small character running across an orange desert arena while a boss called Juge Anubis fires a long blue laser](/static/img/survivors-under-10/megabonk.webp){: width="1000" height="563" loading="lazy"}
+![Megabonk: a small character running across an orange desert arena while a boss called Juge Anubis fires a long blue laser](/static/img/survivors-under-10/megabonk.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3405340/812784606/5b46f6fdaa53e5fbc456785234d21932a94fdd14/1758154057/hls_264_master.m3u8?t=1758158530"}
 
 The genre's big hit of 2025, with more than 100,000 reviews. It's in 3D: you run, jump and slide through randomly generated maps while your weapons fire on their own, grab loot, and build up for the boss fights. It's Verified on both machines, has a native Linux version, and is $5.49 today, its lowest price ever. Of the 28 games I don't own, it's the obvious first pick.
 
@@ -105,7 +105,7 @@ The genre's big hit of 2025, with more than 100,000 reviews. It's in 3D: you run
 
 ## 9. Wielders of the Essence
 
-![Wielders of the Essence: a hero in a dark forest casting a lightning spell that tears through a glowing blue horde of ghostly enemies](/static/img/survivors-under-10/wielders-of-the-essence.webp){: width="1000" height="563" loading="lazy"}
+![Wielders of the Essence: a hero in a dark forest casting a lightning spell that tears through a glowing blue horde of ghostly enemies](/static/img/survivors-under-10/wielders-of-the-essence.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3546610/2054441244/85b6daf72c07e098be73c0ac0eb13175b4da78bf/1793697507/hls_264_master.m3u8?t=1793892795"}
 
 A horde-survival game from Lavapotion, the studio behind Songs of Conquest, published by Coffee Stain. Besides casting spells you command your own troops, and between runs you go back to your town and spend the loot on new buildings, each of which unlocks a troop, a stronger spell or a new skill. Runs last about eight minutes, and the campaign takes about eight hours, with six Wielders to free and play. It came out in November 2026, is Verified on both machines, and at $5.99 it's one of the cheapest new games here.
 
@@ -113,7 +113,7 @@ A horde-survival game from Lavapotion, the studio behind Songs of Conquest, publ
 
 ## 10. Hell Maiden
 
-![Hell Maiden: a magic circle of red and gold flames surrounding the hero on a dark red floor in Hell](/static/img/survivors-under-10/hell-maiden.webp){: width="1000" height="563" loading="lazy"}
+![Hell Maiden: a magic circle of red and gold flames surrounding the hero on a dark red floor in Hell](/static/img/survivors-under-10/hell-maiden.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3372060/1312630063/8a567208076b20034c14772bccecd40cbe0a2d3c/1784720026/hls_264_master.m3u8?t=1784721826"}
 
 A survivors-like with deck-building, inspired by Dante's Divine Comedy. You follow Dante through Hell, and your weapons and abilities come as cards that you collect and arrange into a deck. It has anime-style art and very bright effects. It's been in Early Access since July 2026 and hasn't been discounted yet, so at $9.99 it's the most expensive game on the list today.
 
@@ -121,7 +121,7 @@ A survivors-like with deck-building, inspired by Dante's Divine Comedy. You foll
 
 ## 11. Yet Another Zombie Survivors
 
-![Yet Another Zombie Survivors: a squad of survivors in the middle of a blue-lit lab floor, throwing knives at a ring of zombies](/static/img/survivors-under-10/yet-another-zombie-survivors.webp){: width="1000" height="563" loading="lazy"}
+![Yet Another Zombie Survivors: a squad of survivors in the middle of a blue-lit lab floor, throwing knives at a ring of zombies](/static/img/survivors-under-10/yet-another-zombie-survivors.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2163330/878656946/5810b69743ed98f1e5536b102afbf77d7eb3824e/1787147795/hls_264_master.m3u8?t=1787222296"}
 
 Instead of one hero you lead a squad, and every member aims and shoots on their own while you move. You face thousands of zombies, pick upgrades and build synergies between squad members. Version 1.0 came out in August 2026. It's Verified on both machines and half price today.
 
@@ -129,7 +129,7 @@ Instead of one hero you lead a squad, and every member aims and shoots on their 
 
 ## 12. Soulstone Survivors
 
-![Soulstone Survivors: a hero on a sandy map full of giant bones, firing purple and blue beams into a crowd of monsters](/static/img/survivors-under-10/soulstone-survivors.webp){: width="1000" height="563" loading="lazy"}
+![Soulstone Survivors: a hero on a sandy map full of giant bones, firing purple and blue beams into a crowd of monsters](/static/img/survivors-under-10/soulstone-survivors.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2066020/1251042005/75aabaf128455da953155cbf7f4321d04afa858a/1750111517/hls_264_master.m3u8?t=1750179199"}
 
 One of the earlier big survivors-likes, with 3D-looking arenas, huge bosses and over 350 skills to combine. You unlock characters and work through a big skill tree between runs. It left Early Access in June 2025. It has a native Linux version, but it's Playable rather than Verified on both machines.
 
@@ -137,7 +137,7 @@ One of the earlier big survivors-likes, with 3D-looking arenas, huge bosses and 
 
 ## 13. Death Must Die
 
-![Death Must Die: a hero in a dark forest clearing, surrounded by a ring of fire and skeleton enemies](/static/img/survivors-under-10/death-must-die.webp){: width="1000" height="563" loading="lazy"}
+![Death Must Die: a hero in a dark forest clearing, surrounded by a ring of fire and skeleton enemies](/static/img/survivors-under-10/death-must-die.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2334730/545241/d38673966116cba081951e39fa8077119021fd9d/1750812009/hls_264_master.m3u8?t=1744305567"}
 
 A hack-and-slash take on the genre with a dark, Diablo-like look. You're trying to kill Death himself, and as you level up, different gods offer you their blessings. You also collect gear and items. It's still in Early Access, but it already has almost 22,000 reviews at 89.7%. It's Verified on the Steam Machine and Playable on the Deck.
 
@@ -145,7 +145,7 @@ A hack-and-slash take on the genre with a dark, Diablo-like look. You're trying 
 
 ## 14. 20 Minutes Till Dawn (I've played it: 16.0 h)
 
-![20 Minutes Till Dawn: a gunner in a dark field surrounded by a ring of red explosions and shadowy monsters](/static/img/survivors-like/20-minutes-till-dawn.webp){: width="1000" height="563" loading="lazy"}
+![20 Minutes Till Dawn: a gunner in a dark field surrounded by a ring of red explosions and shadowy monsters](/static/img/survivors-like/20-minutes-till-dawn.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1966900/575943/359904ca0dbcbd808ac63b8bf25c37cbe63ac63b/1750743028/hls_264_master.m3u8?t=1686225627"}
 
 Survive 20 minutes until the sun comes up. You aim and shoot yourself, and the upgrades build on each other in trees, so a run can turn into a storm of lightning, fire or summoned ghosts. The few-colour art stays easy to read even when the screen is full. Runs are short, which makes it a great "one more" game.
 
@@ -153,7 +153,7 @@ Survive 20 minutes until the sun comes up. You aim and shoot yourself, and the u
 
 ## 15. Funguys Swarm
 
-![Funguys Swarm: two huge yellow lightning strikes hitting a crowd of cartoon enemies on a frozen lake](/static/img/survivors-under-10/funguys-swarm.webp){: width="1000" height="563" loading="lazy"}
+![Funguys Swarm: two huge yellow lightning strikes hitting a crowd of cartoon enemies on a frozen lake](/static/img/survivors-under-10/funguys-swarm.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3371770/1719537116/32eae887d9e01982e0e0e7ff7d88ce9c5609c42e/1787547947/hls_264_master.m3u8?t=1787673618"}
 
 Bright and cartoony: you play as a mushroom creature from a forest that the Fire King's army has set on fire. Besides weapons and skills there are pets and even mechas to unlock. You also rescue forest creatures to grow a sanctuary that gives you permanent upgrades. It's a good pick if you want something that isn't dark.
 
@@ -161,7 +161,7 @@ Bright and cartoony: you play as a mushroom creature from a forest that the Fire
 
 ## 16. Conquest Dark
 
-![Conquest Dark: a warrior on a dark battlefield, with gold lightning chains jumping between dozens of skeleton enemies](/static/img/survivors-under-10/conquest-dark.webp){: width="1000" height="563" loading="lazy"}
+![Conquest Dark: a warrior on a dark battlefield, with gold lightning chains jumping between dozens of skeleton enemies](/static/img/survivors-under-10/conquest-dark.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3238670/500966362/9981a1e656832ae18a9b2b407f4d9349a208b76e/1789581172/hls_264_master.m3u8?t=1789653662"}
 
 A dark-fantasy action RPG squeezed into survivors-like runs. You pick a class, such as the barbarian-style Lion or the holy Oathkeepers, and power up fast within each run, with lots of loot. It's in Early Access and Playable rather than Verified on both machines. It's $5.99 today, its lowest price ever.
 
@@ -169,7 +169,7 @@ A dark-fantasy action RPG squeezed into survivors-like runs. You pick a class, s
 
 ## 17. Rogue: Genesia
 
-![Rogue: Genesia: a tiny hero in front of a giant Lava Titan boss on a molten red floor](/static/img/survivors-under-10/rogue-genesia.webp){: width="1000" height="563" loading="lazy"}
+![Rogue: Genesia: a tiny hero in front of a giant Lava Titan boss on a molten red floor](/static/img/survivors-under-10/rogue-genesia.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2067920/649931/6b7d66b7eae30af0cbf20b505b976887a5f4fcbe/1750745837/hls_264_master.m3u8?t=1723016634"}
 
 A build-heavy survivors-like with hundreds or even thousands of monsters on screen at once. You travel from world to world through stages, choosing upgrades and talents until your build "breaks the balance". It has a native Linux version, and it's Playable on both machines. Its $2.69 low is from its Early Access days in 2022.
 
@@ -177,7 +177,7 @@ A build-heavy survivors-like with hundreds or even thousands of monsters on scre
 
 ## 18. Vampire Hunters
 
-![Vampire Hunters: a first-person view of two guns firing red beams into a crowd of vampires in a wooden town](/static/img/survivors-under-10/vampire-hunters.webp){: width="1000" height="563" loading="lazy"}
+![Vampire Hunters: a first-person view of two guns firing red beams into a crowd of vampires in a wooden town](/static/img/survivors-under-10/vampire-hunters.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2206270/778974/f5239b2a7af36a0cf5a48d74f1ba6063e97ac5e6/1750809552/hls_264_master.m3u8?t=1730298159"}
 
 A survivors-like in first person. You stack up to 14 guns that all fire at once into hordes of vampires and demons, while you move and dodge. It has a retro shooter look. It's 70% off today, at $4.49, its lowest price ever.
 
@@ -185,7 +185,7 @@ A survivors-like in first person. You stack up to 14 guns that all fire at once 
 
 ## 19. Twilight Survivors
 
-![Twilight Survivors: a small hero in a ring of fire in the middle of a big crowd of pink skeletons and dark-hooded monsters on desert ground, with flaming meteors streaking in from the sides](/static/img/survivors-under-10/twilight-survivors.webp){: width="1000" height="563" loading="lazy"}
+![Twilight Survivors: a small hero in a ring of fire in the middle of a big crowd of pink skeletons and dark-hooded monsters on desert ground, with flaming meteors streaking in from the sides](/static/img/survivors-under-10/twilight-survivors.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2788310/664887/0d40ed40d7252538b2f9b0aad5a8831c67e2143d/1750900091/hls_264_master.m3u8?t=1708655798"}
 
 A cheerful 3D survivors-like with cute anime-style heroes. There are eleven characters, each with their own weapons and talent tree, and you combine 20+ weapons and 20+ skills into more than 20 super weapons across plains, snowy mountains and deserts. At $2.99 it has the lowest full price of any paid game here, and it's $1.19 today, its lowest price ever. It's Verified on the Steam Machine but only Playable on the Deck, where some text is small.
 
@@ -193,7 +193,7 @@ A cheerful 3D survivors-like with cute anime-style heroes. There are eleven char
 
 ## 20. Bounty of One
 
-![Bounty of One: a cowboy on an orange desert floor surrounded by hundreds of bandits and gold coins](/static/img/survivors-under-10/bounty-of-one.webp){: width="1000" height="563" loading="lazy"}
+![Bounty of One: a cowboy on an orange desert floor surrounded by hundreds of bandits and gold coins](/static/img/survivors-under-10/bounty-of-one.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1968730/601911/0c77e079ce75eee28209e6b4b7561d4cddf97d12/1750743092/hls_264_master.m3u8?t=1769180198"}
 
 A Wild West survivors-like where you're a wanted outlaw fighting off bounty hunters. You'll dash and dodge a lot, because moving well matters more here than in most of these games. Up to four players can play on the same screen or online, which makes it one of the best couch picks on this list. It has a native Linux version too.
 
@@ -201,7 +201,7 @@ A Wild West survivors-like where you're a wanted outlaw fighting off bounty hunt
 
 ## 21. Deadly Days: Roadtrip
 
-![Deadly Days: Roadtrip: a yellow school bus parked on a suburban street while the player fights a huge crowd of voxel zombies in a cloud of blood and explosions](/static/img/survivors-under-10/deadly-days-roadtrip.webp){: width="1000" height="563" loading="lazy"}
+![Deadly Days: Roadtrip: a yellow school bus parked on a suburban street while the player fights a huge crowd of voxel zombies in a cloud of blood and explosions](/static/img/survivors-under-10/deadly-days-roadtrip.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3026450/138695293/8de2faf8b14f8abc129fca528de77acdffe5c60f/1793270479/hls_264_master.m3u8?t=1793282204"}
 
 A zombie survivors-like where your backpack is your build. Your weapons fire on their own, but the upgrades come from loot: every weapon and item takes up room in a small backpack, and placing them next to each other stacks their effects, so a lot of the fun is the inventory puzzle. Between fights you drive a bus across a voxel zombie apocalypse, collect fuel, rescue survivors and decide when to extract. It has a final boss, an endless mode and weekly missions, and two players can play together on one screen. It's Verified on both machines and $9.74 in the sale.
 
@@ -209,7 +209,7 @@ A zombie survivors-like where your backpack is your build. Your weapons fire on 
 
 ## 22. Nordic Ashes: Survivors of Ragnarok
 
-![Nordic Ashes: a Viking hero in a snowy forest fighting a large crowd of monsters, with cyan lightning chains between them](/static/img/survivors-under-10/nordic-ashes.webp){: width="1000" height="563" loading="lazy"}
+![Nordic Ashes: a Viking hero in a snowy forest fighting a large crowd of monsters, with cyan lightning chains between them](/static/img/survivors-under-10/nordic-ashes.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2068280/710298/0d44348645111001b8b2cefbbdd9fa5028ee2abd/1750745875/hls_264_master.m3u8?t=1717774628"}
 
 A Norse mythology survivors-like with constellation-style skill trees, relics and difficulty modes. The pixel art is busy and detailed, and it has a native Linux version. It's $5.49 today.
 
@@ -217,7 +217,7 @@ A Norse mythology survivors-like with constellation-style skill trees, relics an
 
 ## 23. Nomad Survival
 
-![Nomad Survival: a pixel-art hero slashing a blue arc through skeletons on a green field](/static/img/survivors-under-10/nomad-survival.webp){: width="1000" height="563" loading="lazy"}
+![Nomad Survival: a pixel-art hero slashing a blue arc through skeletons on a green field](/static/img/survivors-under-10/nomad-survival.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1929870/503192/76795c92f5e8e845ab91d22cd498764d3c7c416c/1751049468/hls_264_master.m3u8?t=1665275483"}
 
 An older (2022), no-frills survivors-like with simple pixel art. Every minute of a run changes which enemies appear and how they behave. You can carry as many abilities as you want, and each one gets extra effects at levels 5 and 10. It's $3.49 today.
 
@@ -225,7 +225,7 @@ An older (2022), no-frills survivors-like with simple pixel art. Every minute of
 
 ## 24. Bioprototype (I've played it: 4.1 h)
 
-![Bioprototype: an organ tree editor where the player links glands, hearts and other organs to build a creature's attacks](/static/img/survivors-like/bioprototype.webp){: width="1000" height="563" loading="lazy"}
+![Bioprototype: an organ tree editor where the player links glands, hearts and other organs to build a creature's attacks](/static/img/survivors-like/bioprototype.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3689520/879095/a56fd71bfc96bf03ce26368552f30c9c26772379/1750403726/hls_264_master.m3u8?t=1746474471"}
 
 The odd one out. Your attacks fire on their own, as in the rest of the list, but you build them yourself by connecting organs from the enemies you kill into a tree, and each organ triggers the next one. It's a bit like visual programming with body parts, and a clever twist on the genre.
 
@@ -233,7 +233,7 @@ The odd one out. Your attacks fire on their own, as in the rest of the list, but
 
 ## 25. Army of Ruin
 
-![Army of Ruin: a hero surrounded by a purple and white blast in the middle of a huge red and green army on a snowy field](/static/img/survivors-under-10/army-of-ruin.webp){: width="1000" height="563" loading="lazy"}
+![Army of Ruin: a hero surrounded by a purple and white blast in the middle of a huge red and green army on a snowy field](/static/img/survivors-under-10/army-of-ruin.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/1918040/574904/705eb2b3b5a2484d43561770924a9acdeb3cea9d/1750741043/hls_264_master.m3u8?t=1686239219"}
 
 Big, colourful armies in a 3D style. As in Vampire Survivors, weapons evolve when you combine them with the right trinkets, and you level up skills and gear between missions. It's $3.19 on Steam today, the lowest it's been there.
 
@@ -241,7 +241,7 @@ Big, colourful armies in a 3D style. As in Vampire Survivors, weapons evolve whe
 
 ## 26. Deep Rock Galactic: Survivor (I've played it: 16.3 h)
 
-![Deep Rock Galactic: Survivor: a dwarf in the middle of a cave blasting a swarm of green bugs with orange gunfire](/static/img/survivors-like/deep-rock-galactic-survivor.webp){: width="1000" height="563" loading="lazy"}
+![Deep Rock Galactic: Survivor: a dwarf in the middle of a cave blasting a swarm of green bugs with orange gunfire](/static/img/survivors-like/deep-rock-galactic-survivor.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2321470/1362435163/08f575bd5584259123600c82d91ea6f3b3bbe4f2/1758103181/hls_264_master.m3u8?t=1758177979"}
 
 A spin-off of the co-op dwarf mining shooter. You drop into a cave, your guns fire on their own, and you dig through the rock while waves of alien bugs come at you. Mining the walls changes the fight, because you can open escape routes or create chokepoints. All of my playtime on it counts as Linux playtime, which these days means the Steam Machine.
 
@@ -249,7 +249,7 @@ A spin-off of the co-op dwarf mining shooter. You drop into a cave, your guns fi
 
 ## 27. Karate Survivor (I've played it: 17.6 h)
 
-![Karate Survivor: a martial artist fighting a crowd of thugs in a bar, with motorbikes and broken furniture around](/static/img/survivors-like/karate-survivor.webp){: width="1000" height="563" loading="lazy"}
+![Karate Survivor: a martial artist fighting a crowd of thugs in a bar, with motorbikes and broken furniture around](/static/img/survivors-like/karate-survivor.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3027930/778883/2ea517da8eb8e1f31e7525a037467d7d83654b00/1750823058/hls_264_master.m3u8?t=1736500546"}
 
 Vampire Survivors meets an '80s Hong Kong action movie. Instead of guns and magic you use kicks, punches, throws and whatever furniture is lying around, and each level is a short movie set. It's rated lower than most of the list, but it's my third most-played survivors-like, and it's $1.24 today.
 
@@ -257,7 +257,7 @@ Vampire Survivors meets an '80s Hong Kong action movie. Instead of guns and magi
 
 ## 28. NIMRODS
 
-![NIMRODS: a soldier on a purple alien world firing orange explosions into a huge swarm of yellow bugs](/static/img/survivors-under-10/nimrods.webp){: width="1000" height="563" loading="lazy"}
+![NIMRODS: a soldier on a purple alien world firing orange explosions into a huge swarm of yellow bugs](/static/img/survivors-under-10/nimrods.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2086430/1200397586/c9bf1fd1ef0a79ee3905ae163aaa1bc87c6ce1d9/1792131718/hls_264_master.m3u8?t=1793206649"}
 
 Every run is about building one ridiculous gun. You pick one of 20 guns and add a new part every time you level up, across seven slots from barrel to charm. When you die the run ends, but the gun survives, and you can mount it on a drone in your next run. It's still in Early Access.
 
@@ -265,7 +265,7 @@ Every run is about building one ridiculous gun. You pick one of 20 guns and add 
 
 ## 29. God of Weapons
 
-![God of Weapons: a hero on a dark blue dungeon floor shooting a wave of fire at a group of enemies](/static/img/survivors-under-10/god-of-weapons.webp){: width="1000" height="563" loading="lazy"}
+![God of Weapons: a hero on a dark blue dungeon floor shooting a wave of fire at a group of enemies](/static/img/survivors-under-10/god-of-weapons.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2342950/606639/145844993d396584c44c26738d8d86e5144ccf38/1750813444/hls_264_master.m3u8?t=1694464125"}
 
 Like Brotato, it has a shop between waves, but here your weapons and accessories go into a backpack grid, and where you put them matters. You're climbing a dark tower one floor at a time. It's $2.39 today, its lowest price ever.
 
@@ -273,7 +273,7 @@ Like Brotato, it has a shop between waves, but here your weapons and accessories
 
 ## 30. Jotunnslayer: Hordes of Hel
 
-![Jotunnslayer: Hordes of Hel: a hero in the middle of a glowing purple rune circle, fighting a crowd of creatures on a dark battlefield](/static/img/survivors-under-10/jotunnslayer.webp){: width="1000" height="563" loading="lazy"}
+![Jotunnslayer: Hordes of Hel: a hero in the middle of a glowing purple rune circle, fighting a crowd of creatures on a dark battlefield](/static/img/survivors-under-10/jotunnslayer.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2820820/736493144/649fd2cd4239f134b91d37773d3f29229c97e4a1/1775720393/hls_264_master.m3u8?t=1775739406"}
 
 One of the best-looking 3D games on the list, set in dark Norse worlds. The Viking gods give you blessings as you fight waves of enemies, and each map has objectives to complete and a final boss to beat. A free update in April 2026 added local co-op for two players.
 
@@ -281,7 +281,7 @@ One of the best-looking 3D games on the list, set in dark Norse worlds. The Viki
 
 ## 31. The Spell Brigade
 
-![The Spell Brigade: a party of wizards fighting a giant boss called Krog'wa the Bloated One, with streams of blue and purple spells](/static/img/survivors-under-10/the-spell-brigade.webp){: width="1000" height="563" loading="lazy"}
+![The Spell Brigade: a party of wizards fighting a giant boss called Krog'wa the Bloated One, with streams of blue and purple spells](/static/img/survivors-under-10/the-spell-brigade.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2904000/654571877/7915358fa49c680640380b1df21a45d2161f1c40/1795170659/hls_264_master.m3u8?t=1795615086"}
 
 The online co-op pick: one to four wizards play together online (there's no local co-op), complete team objectives and combine their spells. Friendly fire is on, which is a big part of the fun (and the chaos). If you mostly play alone, the rest of the list is a safer bet.
 
@@ -289,7 +289,7 @@ The online co-op pick: one to four wizards play together online (there's no loca
 
 ## 32. TerraTech Legion
 
-![TerraTech Legion: a block-built battle vehicle firing lasers into a swarm of red robots and a huge boss called the Triarch Warden on a lava planet](/static/img/survivors-under-10/terratech-legion.webp){: width="1000" height="563" loading="lazy"}
+![TerraTech Legion: a block-built battle vehicle firing lasers into a swarm of red robots and a huge boss called the Triarch Warden on a lava planet](/static/img/survivors-under-10/terratech-legion.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3596700/149596689/048d7a73439570fb0038d503e407a647763e8a80/1777412635/hls_264_master.m3u8?t=1777568490"}
 
 A survivors-like from Payload Studios, the team behind TerraTech, built around the series' block-by-block vehicle building. Instead of picking weapons from a list, every level-up gives you new blocks (guns, wheels, boosters, buzzsaws, orbital lasers) that you attach to your vehicle, and where you put them matters: weight and balance change how it drives. Load it with guns and it's a rolling gun platform, or armour the front and ram straight through the robot swarms. There are four planets with a boss at the end of each, plus an endless mode. It came out in April 2026 and is Verified on both machines.
 
@@ -297,7 +297,7 @@ A survivors-like from Payload Studios, the team behind TerraTech, built around t
 
 ## 33. Scarlet Tower
 
-![Scarlet Tower: a hero in a dark purple field with a pink energy pillar and swirling purple crescents](/static/img/survivors-under-10/scarlet-tower.webp){: width="1000" height="563" loading="lazy"}
+![Scarlet Tower: a hero in a dark purple field with a pink energy pillar and swirling purple crescents](/static/img/survivors-under-10/scarlet-tower.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2181720/643036/f548a58689810a41327069673a3fe99af551c16b/1751086474/hls_264_master.m3u8?t=1703196513"}
 
 A gothic survivors-like with a day and night cycle: you hunt during the day and get hunted at night, when stronger monsters and special vendors appear. There are over 70 weapons that you can fuse, plus talent trees, pets and runes. It's $2.49 today.
 
@@ -305,7 +305,7 @@ A gothic survivors-like with a day and night cycle: you hunt during the day and 
 
 ## 34. Achilles: Survivor
 
-![Achilles: Survivor: a hero on a rocky island in a dark sea, fighting through bright explosions and fire](/static/img/survivors-under-10/achilles-survivor.webp){: width="1000" height="563" loading="lazy"}
+![Achilles: Survivor: a hero on a rocky island in a dark sea, fighting through bright explosions and fire](/static/img/survivors-under-10/achilles-survivor.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/2922410/28747768/f10b3e4b8576b607254b44637a04d2eca481c50a/1752484555/hls_264_master.m3u8?t=1752495174"}
 
 Greek myth: you play as Achilles or other heroes freed from Tartarus. Besides your automatic attacks you can build defensive structures, which adds a bit of tower defence to each run. It's in 3D, with a lot of fire on screen.
 
@@ -313,7 +313,7 @@ Greek myth: you play as Achilles or other heroes freed from Tartarus. Besides yo
 
 ## 35. Warhammer Survivors
 
-![Warhammer Survivors: an armoured Warhammer champion on a stone floor fighting a big crowd of red armoured enemies in pixel art](/static/img/survivors-under-10/warhammer-survivors.webp){: width="1000" height="563" loading="lazy"}
+![Warhammer Survivors: an armoured Warhammer champion on a stone floor fighting a big crowd of red armoured enemies in pixel art](/static/img/survivors-under-10/warhammer-survivors.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3669620/363510009/9723f4503ce0b88fe47542b12bb70c015150a326/1796808510/hls_264_master.m3u8?t=1796810861"}
 
 The official Warhammer survivors-like, made by Auroch Digital (Warhammer 40,000: Boltgun) together with poncle, the Vampire Survivors studio. There are over 40 champions from Warhammer 40,000 and Age of Sigmar in animated pixel art. It came out in November 2026 and is rated 77.7%, second-lowest on the list.
 
@@ -321,7 +321,7 @@ The official Warhammer survivors-like, made by Auroch Digital (Warhammer 40,000:
 
 ## 36. R.I.P. - Reincarnation Insurance Program
 
-![R.I.P. - Reincarnation Insurance Program: a fighter on snowy ground swinging glowing blades through a crowd of zombies, with fire bursts and orange explosions all around](/static/img/survivors-under-10/rip-reincarnation-insurance-program.webp){: width="1000" height="563" loading="lazy"}
+![R.I.P. - Reincarnation Insurance Program: a fighter on snowy ground swinging glowing blades through a crowd of zombies, with fire bursts and orange explosions all around](/static/img/survivors-under-10/rip-reincarnation-insurance-program.webp){: width="1000" height="563" loading="lazy" data-trailer="https://video.akamai.steamstatic.com/store_trailers/3985950/423470378/2fd2492c2c32ffe5530a7488276a64120934bcba/1789497320/hls_264_master.m3u8?t=1789518564"}
 
 Vampire Survivors crossed with Diablo-style loot. You're an employee of the Reincarnation Insurance Program, sent in to clear out screen-filling zombie hordes with SMGs, shotguns and rocket launchers. Level-ups give you "Divine Tech" skills with Burn, Freeze and Shock effects, and the guns and gear you pick up come with random stats, sets and rerolls, so much of the game is about building up an overpowered loadout between runs. It came out in September 2026, is Verified on both machines, and at 77.0% it's the lowest-rated game here. At $14.99 it's also one of the priciest, but it's $9.74 in the sale, its lowest price yet.
 

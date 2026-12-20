@@ -530,6 +530,22 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 .prose img { display: block; margin: 1.75rem 0; border-radius: 10px; }
 .post > p:first-child > img:first-child { margin-top: 0; }
 
+/* Steam trailer: poster image with a play button (see enhance.js) */
+.prose .trailer { position: relative; display: block; margin: 1.75rem 0; }
+.prose .trailer img, .prose .trailer video { display: block; margin: 0; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; background: #000; }
+.trailer__play {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.7rem 1.2rem 0.7rem 0.95rem; border: 0; border-radius: 999px;
+  background: rgba(15, 77, 58, 0.88); color: #fff; font: inherit; font-weight: 700;
+  cursor: pointer; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35); transition: background 0.15s, transform 0.15s;
+}
+.trailer__play svg { width: 1.4rem; height: 1.4rem; fill: currentColor; }
+.trailer__play:hover, .trailer__play:focus-visible { background: var(--board-copper); transform: translate(-50%, -50%) scale(1.05); }
+.trailer__play:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.trailer__error { display: block; margin-top: 0.5rem; color: var(--muted); font-size: 0.95rem; }
+.prose p > .trailer + em { display: block; margin-top: -1rem; color: var(--muted); font-style: normal; font-size: 0.95rem; line-height: 1.5; }
+
 /* Caption: an image followed by *italic text* in the same paragraph */
 .prose p > img + em {
   display: block;

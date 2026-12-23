@@ -48,6 +48,9 @@ kew nirvana
 
 The second command finds matching artists, albums or songs and builds a playlist from them. It has gapless playback, a spectrum visualizer, lyrics and a library browser. It takes its colours from the current album cover and shows the cover in full colour if your terminal supports Sixel.
 
+![kew showing a large album cover above track details, a spectrum visualizer and a progress bar](/static/img/photos/shot-kew.webp){: width="570" height="548" loading="lazy"}
+*kew with album art and its spectrum visualizer. Image: kew project, via [The Terminal Index](https://cli.masoko.net/tools/kew/).*
+
 ```bash
 brew install kew       # macOS or Linux
 sudo pacman -S kew     # Arch
@@ -57,6 +60,9 @@ sudo apt install kew   # recent Ubuntu, older version
 ### cmus
 
 [cmus](https://cli.masoko.net/tools/cmus/) has been around since 2004 and still gets releases. It's small and fast, plays local files and has Vim-style keys and commands. There is no album art and no visualizer, so it also suits old machines and SSH sessions.
+
+![cmus library view with artists and albums on the left and the tracks of a Nouvelle Vague album on the right](/static/img/photos/shot-cmus.webp){: width="677" height="436" loading="lazy"}
+*cmus in its library view. The screenshot is from version 2.4.3. Image: cmus project, via [The Terminal Index](https://cli.masoko.net/tools/cmus/).*
 
 Start `cmus`, then add your music with `:add ~/Music`. The keys that matter most:
 
@@ -79,6 +85,9 @@ Version [2.13.1](https://github.com/cmus/cmus/releases), from December 14, fixes
 
 [musikcube](https://cli.masoko.net/tools/musikcube/) is a player and a small streaming server in one. The server is on by default, and the companion Android app, musikdroid, can stream from it or control it remotely. It also runs well on a Raspberry Pi connected to a stereo.
 
+![musikcube with a list of artists on the left, tracks grouped by album on the right and playback controls below](/static/img/photos/shot-musikcube.webp){: width="1369" height="742" loading="lazy"}
+*Browsing by artist in musikcube. Image: musikcube project, via [The Terminal Index](https://cli.masoko.net/tools/musikcube/).*
+
 Keep that server on your local network. The project's own [README](https://github.com/clangen/musikcube) says it isn't safe to expose: there is no TLS, and the password is stored in plain text.
 
 ```bash
@@ -91,6 +100,9 @@ The latest release is from September 2025, but the repository is still active.
 ### termusic
 
 [termusic](https://cli.masoko.net/tools/termusic/) handles podcasts as well as music, and it has a built-in tag editor for cleaning up a messy library. It can also download tracks through [yt-dlp](https://cli.masoko.net/tools/yt-dlp/). Covers show in Kitty and iTerm2 by default, and Sixel needs a build with that feature turned on.
+
+![termusic tag editor with search results for a Madonna song on the left and the lyrics on the right](/static/img/photos/shot-termusic.webp){: width="1600" height="1000" loading="lazy"}
+*termusic's tag editor, looking up tags and lyrics for a song. Image: termusic project, via [The Terminal Index](https://cli.masoko.net/tools/termusic/).*
 
 ```bash
 brew install termusic
@@ -128,6 +140,9 @@ Two things to know before you install:
 
 [spotify_player](https://cli.masoko.net/tools/spotify-player/) is the most complete of the three. It plays music itself or controls another device through Spotify Connect, and it has synced lyrics, cover art, a visualizer, mouse support and a daemon mode.
 
+![spotify_player with a green progress bar at the top and a playlist table of tracks, artists and albums](/static/img/photos/shot-spotify-player.webp){: width="800" height="487" loading="lazy"}
+*spotify_player with a playlist open, from an early version. Image: spotify_player project, via [The Terminal Index](https://cli.masoko.net/tools/spotify-player/).*
+
 ```bash
 brew install spotify_player
 sudo pacman -S spotify-player
@@ -136,6 +151,9 @@ sudo pacman -S spotify-player
 ### ncspot
 
 [ncspot](https://cli.masoko.net/tools/ncspot/) aims to be a simple, light alternative to the official app. It has Vim keys, search, playlists and a queue, and it runs on the BSDs too, where Spotify has no app of its own. Album art is a build option, so your package may not include it.
+
+![ncspot queue view with eleven tracks, the selected one in red, and the current track at the bottom](/static/img/photos/shot-ncspot.webp){: width="840" height="630" loading="lazy"}
+*The ncspot queue. Image: ncspot project, via [The Terminal Index](https://cli.masoko.net/tools/ncspot/).*
 
 ```bash
 brew install ncspot
@@ -146,6 +164,9 @@ winget install hrkfdn.ncspot   # Windows
 ### spotatui
 
 [spotatui](https://cli.masoko.net/tools/spotatui/) began as a fork of spotify-tui, which makes it the natural move if you still use the original. Spotify is now just one of its sources, next to local files, Subsonic/Navidrome, internet radio, YouTube and Qobuz, and one queue can mix tracks from different sources.
+
+![spotatui with a purple synthwave visualizer, album cover, track list and synced lyrics](/static/img/photos/shot-spotatui.webp){: width="1000" height="586" loading="lazy"}
+*spotatui with its Outrun visualizer, one of several styles. Image: spotatui project, via [The Terminal Index](https://cli.masoko.net/tools/spotatui/).*
 
 ```bash
 yay -S spotatui-bin        # Arch (AUR)
@@ -163,6 +184,9 @@ These two don't hold your music. They control a server that does, which is usefu
 ### rmpc
 
 [rmpc](https://cli.masoko.net/tools/rmpc/) is a client for [MPD](https://www.musicpd.org/), the Music Player Daemon. It has a three-column browser like [ranger](https://cli.masoko.net/tools/ranger/), album art, synced lyrics and a visualizer through [cava](https://cli.masoko.net/tools/cava/). You can change every key and most of the layout.
+
+![rmpc with album art on the left, the queue on the right and a pink and blue spectrum visualizer](/static/img/photos/shot-rmpc.webp){: width="1444" height="807" loading="lazy"}
+*rmpc with album art, the queue and the cava visualizer. Image: rmpc project, via [The Terminal Index](https://cli.masoko.net/tools/rmpc/).*
 
 You need MPD running first, so this takes more setup than kew or cmus. In return, the music keeps playing when you close the client.
 

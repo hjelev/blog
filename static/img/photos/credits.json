@@ -286,5 +286,53 @@
  "shot-lyrtui": {
   "own": true,
   "caption": "lyrtui in its album art mode, with the interface coloured to match the cover."
+ },
+ "shot-kew": {
+  "title": "kew project media",
+  "page": "https://cli.masoko.net/tools/kew/",
+  "artist": "kew project",
+  "caption": "kew with album art and its spectrum visualizer."
+ },
+ "shot-cmus": {
+  "title": "cmus project media",
+  "page": "https://cli.masoko.net/tools/cmus/",
+  "artist": "cmus project",
+  "caption": "cmus in its library view. The screenshot is from version 2.4.3."
+ },
+ "shot-musikcube": {
+  "title": "musikcube project media",
+  "page": "https://cli.masoko.net/tools/musikcube/",
+  "artist": "musikcube project",
+  "caption": "Browsing by artist in musikcube."
+ },
+ "shot-termusic": {
+  "title": "termusic project media",
+  "page": "https://cli.masoko.net/tools/termusic/",
+  "artist": "termusic project",
+  "caption": "termusic's tag editor, looking up tags and lyrics for a song."
+ },
+ "shot-spotify-player": {
+  "title": "spotify_player project media",
+  "page": "https://cli.masoko.net/tools/spotify-player/",
+  "artist": "spotify_player project",
+  "caption": "spotify_player with a playlist open, from an early version."
+ },
+ "shot-ncspot": {
+  "title": "ncspot project media",
+  "page": "https://cli.masoko.net/tools/ncspot/",
+  "artist": "ncspot project",
+  "caption": "The ncspot queue."
+ },
+ "shot-spotatui": {
+  "title": "spotatui project media",
+  "page": "https://cli.masoko.net/tools/spotatui/",
+  "artist": "spotatui project",
+  "caption": "spotatui with its Outrun visualizer, one of several styles."
+ },
+ "shot-rmpc": {
+  "title": "rmpc project media",
+  "page": "https://cli.masoko.net/tools/rmpc/",
+  "artist": "rmpc project",
+  "caption": "rmpc with album art, the queue and the cava visualizer."
  }
 }

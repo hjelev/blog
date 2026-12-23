@@ -278,5 +278,13 @@
   "page": "https://commons.wikimedia.org/wiki/File:Locky_ransomware_source_code.jpg",
   "artist": "Christiaan Colen",
   "license": "CC BY-SA 2.0"
+ },
+ "shot-cliamp": {
+  "own": true,
+  "caption": "cliamp playing a folder of demo tracks (version 1.57; the current release is 3.1)."
+ },
+ "shot-lyrtui": {
+  "own": true,
+  "caption": "lyrtui in its album art mode, with the interface coloured to match the cover."
  }
 }

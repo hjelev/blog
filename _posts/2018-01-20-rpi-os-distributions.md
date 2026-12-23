@@ -8,6 +8,7 @@ seo_title: "Raspberry Pi OS Alternatives: Best Operating Systems"
 last_modified_at: 2019-01-22
 image: /static/img/og/rpi-os-header.png
 thumbnail: /static/img/rpi-os-header.svg
+card: /static/img/cards/rpi-os-distributions.webp
 redirect_from:
   - /raspberry-pi/rpi-os-distributions/
 ---

@@ -2,10 +2,11 @@
 title: "“AI Made Self-Hosting Fun Again”: The Argument, the Backlash, and How to Do It Without Breaking Your Homelab"
 date: 2026-11-28
 categories: [selfhosting, linux]
-description: "Jan-Lukas Else's essay hit #1 on Hacker News with 1,100+ points. What he actually argues, where the 500-comment thread pushed back, and a practical setup for letting an AI agent work on your homelab safely."
+description: "What Jan-Lukas Else's essay argues, where Hacker News pushed back, and a practical setup for letting an AI agent work on your homelab safely."
 seo_title: "AI Made Self-Hosting Fun Again: Argument, Backlash, Setup"
 image: /static/img/og/ai-self-hosting-header.png
 thumbnail: /static/img/ai-self-hosting-header.svg
+card: /static/img/cards/ai-made-self-hosting-fun-again.webp
 ---
 
 ![AI made self-hosting fun again: Jan-Lukas Else's essay hit #1 on Hacker News; the safe setup has the agent edit a Git repo while you review and deploy](/static/img/ai-self-hosting-header.svg){: width="1000" height="360"}

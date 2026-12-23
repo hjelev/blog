@@ -5,6 +5,7 @@ categories: [cli, linux, macos]
 description: "The 10 terminal UI tools that gained the most GitHub stars from 10 to 24 November 2026, with what each does, what changed and how to install it."
 image: /static/img/og/trending-tui-header.png
 thumbnail: /static/img/trending-tui-header.svg
+card: /static/img/cards/trending-tui-tools-november-2026.webp
 ---
 
 ![Trending TUI tools: OpenCode, Herdr, Claude Code and Codex gained the most GitHub stars from 10 to 24 November](/static/img/trending-tui-header.svg){: width="1000" height="360"}

@@ -6,6 +6,7 @@ date:   2018-02-24
 categories: python
 image: /static/img/og/flask-babel-header.png
 thumbnail: /static/img/flask-babel-header.svg
+card: /static/img/cards/how-to-translate-your-flask-site.webp
 redirect_from:
   - /python/How-to-translate-your-flask-site/
 ---
@@ -65,7 +66,7 @@ def get_locale():
     return request.accept_languages.best_match(LANGUAGES.keys())
 ```
 
-##Tagging Strings for Translation
+## Tagging Strings for Translation
 
 Once you installed and configured Flask-Babel it’s time to tag all the Strings you want to translate. In a typical Flask app, there will be two types of Strings that require translating. One being hard-coded Strings in your .py files and the other being Strings in your .html Jinja2 templates.
 
@@ -140,3 +141,5 @@ Translate the new strings and compile your locale:
 ```
 $ pybabel compile -d translations
 ```
+
+When the site is ready to go live, here's how to [run several Python apps on one server behind Nginx]({% post_url 2018-01-21-How to Host Multiple Python Apps on the Same Host With Nginx %}). There's also a list of [Python modules I use often]({% post_url 2018-01-20-python-modules-i-use %}).

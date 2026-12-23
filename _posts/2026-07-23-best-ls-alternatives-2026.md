@@ -5,6 +5,7 @@ date: 2026-07-23
 categories: [linux, macos, cli]
 image: /static/img/og/ls-alternatives-header.png
 thumbnail: /static/img/ls-alternatives-header.svg
+card: /static/img/cards/best-ls-alternatives-2026.webp
 redirect_from:
   - /linux/macos/cli/best-ls-alternatives-2026/
 ---

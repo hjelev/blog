@@ -1,17 +1,35 @@
 ---
 title: "Best TUI File Managers in 2026"
-description: "The best terminal file managers in 2026 compared: Shell Buddy, Yazi, ranger, nnn, lf, superfile, Walk and Midnight Commander, and which to pick."
+last_modified_at: 2026-12-23
+seo_title: "Best TUI File Managers for Linux and macOS (2026)"
+description: "The best terminal file managers for Linux and macOS compared in one table: Yazi, ranger, nnn, lf, superfile, Shell Buddy, Walk and Midnight Commander."
 date: 2026-07-23
 categories: [linux, macos, cli]
 image: /static/img/og/tui-file-managers-header.png
 thumbnail: /static/img/tui-file-managers-header.svg
+card: /static/img/cards/best-tui-file-managers-2026.webp
 redirect_from:
   - /linux/macos/cli/best-tui-file-managers-2026/
 ---
 
 ![A three-column terminal file manager showing folders, a selected directory and file previews](/static/img/tui-file-managers-header.svg){: width="1000" height="360"}
 
-Terminal file managers hit a sweet spot for a lot of people: faster than clicking through a GUI file browser, but with a real interface instead of typing `cd` and `ls` over and over. Below are some of the more actively-discussed options going into 2026, including a newer entry worth knowing about — **Shell Buddy**.
+Terminal file managers hit a sweet spot for a lot of people: faster than clicking through a GUI file browser, but with a real interface instead of typing `cd` and `ls` over and over. Below are some of the more actively-discussed options going into 2026, including a newer one, **Shell Buddy**, which I wrote myself, so weigh my opinion of it accordingly.
+
+## The short version
+
+| File manager | Written in | Pick it for |
+|---|---|---|
+| [Yazi](#yazi) | Rust | speed and image previews |
+| [ranger](#ranger) | Python | Vim keys and three-column browsing |
+| [lf](#lf) | Go | a simpler, faster take on ranger |
+| [nnn](#nnn) | C | the smallest footprint |
+| [superfile](#superfile) | Go | a modern look with several panels |
+| [Shell Buddy](#shell-buddy-sb) | Rust | Git and file encryption built in |
+| [Walk](#walk-lk) | Go | jumping between folders quickly |
+| [Midnight Commander](#midnight-commander-mc) | C | a classic two-pane layout |
+
+All of them run on Linux and macOS.
 
 ![The Yazi file manager in a terminal with three panes and a file preview](/static/img/photos/shot-yazi.webp){: width="1600" height="900" loading="lazy"}
 *Yazi browsing this blog's _posts folder, with a live preview of the selected post.*
@@ -101,3 +119,5 @@ If you're not sure where to start:
 - Want the tool that's been stable since before most of the others existed? Try **Midnight Commander**.
 
 Whichever you pick, installing a [Nerd Font]({% post_url 2026-07-23-nerd-fonts-what-why-how-to-install %}) first will make sure icons and status glyphs render correctly instead of showing as boxes.
+
+For more terminal tools, see the [top 10 trending TUI tools]({% post_url 2026-11-25-trending-tui-tools-november-2026 %}) and the [best `ls` alternatives]({% post_url 2026-07-23-best-ls-alternatives-2026 %}).

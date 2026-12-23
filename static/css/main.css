@@ -420,14 +420,22 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 
 .thumb {
   display: block;
-  aspect-ratio: 25 / 9;
+  aspect-ratio: 16 / 9;
   border-radius: 10px;
   overflow: hidden;
   background: var(--housing);
 }
-.thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .thumb--fit { background: #fff; box-shadow: inset 0 0 0 1px var(--border); padding: clamp(0.5rem, 6%, 1.75rem); }
 .thumb--fit img { object-fit: contain; object-position: center; }
+
+/* Homepage: popular row and section titles */
+.list-title { margin: 0 0 1.5rem; font-size: 1.4rem; font-weight: 700; line-height: 1.22; letter-spacing: -0.015em; }
+.popular { margin-bottom: 3.5rem; }
+.cards--popular { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.cards--popular .card { gap: 0.7rem; }
+.cards--popular .card__title { font-size: 1.0625rem; line-height: 1.3; }
+.cards--popular .meta { display: none; }
 
 /* ---- Category pages ------------------------------------------------------ */
 .category-intro { max-width: var(--measure); color: var(--muted); }
@@ -505,6 +513,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 /* ---- Article ------------------------------------------------------------- */
 .content-inner > .post,
 .content-inner > .prose:not(:has(.topic)) { max-width: var(--measure); }
+.author,
 .post-nav,
 .related,
 .disqus-comments { max-width: var(--measure); }
@@ -623,6 +632,12 @@ kbd {
 }
 
 /* ---- After the article --------------------------------------------------- */
+.author { display: flex; align-items: center; gap: 1rem; margin-top: 3rem; padding: 1.25rem 1.5rem; background: var(--surface-2); border-radius: 10px; }
+.author__avatar { flex: none; border-radius: 50%; }
+.author p { margin: 0; line-height: 1.5; }
+.author__name { font-weight: 700; }
+.author__bio { color: var(--muted); font-size: 1rem; }
+.author a { text-decoration: underline; text-underline-offset: 0.2em; }
 .post-nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -762,14 +777,22 @@ kbd {
   .year { grid-template-columns: minmax(0, 1fr); }
   .year__label { position: static; }
   .row { grid-template-columns: minmax(0, 1fr) 12rem; gap: 1.25rem; }
+  .cards--popular { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
   .cards { grid-template-columns: minmax(0, 1fr); gap: 2.75rem; }
+  .cards--popular { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1rem; }
+  .cards--popular .card__title { font-size: 1rem; }
+  .popular { margin-bottom: 2.75rem; }
+  .author { align-items: flex-start; padding: 1.1rem 1.15rem; }
+  .board__inner { gap: 1.5rem; padding-block: 1.25rem 4.25rem; }
+  .board__title { font-size: 2rem; }
+  .board__lede { margin-top: 0.6rem; font-size: 1.05rem; }
   .cards--small { gap: 2rem; }
   .row { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }
   .row .thumb { order: -1; }
-  .pinout { --pad: 1.05rem; --pitch: 2.4rem; }
+  .pinout { --pad: 0.95rem; --pitch: 2rem; }
   .pin__name { font-size: 1rem; }
   .pin__lead { width: 0.75rem; }
   .prose { font-size: 1.0625rem; }

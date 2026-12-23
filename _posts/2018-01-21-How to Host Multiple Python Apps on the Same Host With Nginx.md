@@ -6,6 +6,7 @@ date:   2018-01-21
 categories: linux
 seo_title: "Host Multiple Python Apps on One Server with Nginx"
 thumbnail: /static/img/nginx-multi-apps-header.svg
+card: /static/img/cards/how-to-host-multiple-python-apps-on-the-same-host-with-nginx.webp
 redirect_from:
   - /linux/How-to-Host-Multiple-Python-Apps-on-the-Same-Host-With-Nginx/
 image: /static/img/og/nginx-multi-apps-header.png

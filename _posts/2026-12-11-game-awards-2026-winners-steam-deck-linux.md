@@ -2,10 +2,11 @@
 title: "The Game Awards 2026 on Steam Machine: Which Winners Can You Play?"
 date: 2026-12-11
 categories: [gaming, linux]
-description: "GTA VI swept The Game Awards 2026, but it isn't on PC. Here are the winners that are on Steam, with Steam Machine and ProtonDB ratings for each, what's blocked and why, and which announcements to wishlist."
+description: "GTA VI swept The Game Awards 2026 but isn't on PC. The winners you can play on Steam, with Steam Machine and ProtonDB ratings for each."
 seo_title: "Game Awards 2026 Winners on Steam Machine and Linux"
 image: /static/img/og/game-awards-2026-header.png
 thumbnail: /static/img/game-awards-2026-header.svg
+card: /static/img/cards/game-awards-2026-winners-steam-deck-linux.webp
 hero:
   kicker: "Gaming · The Game Awards"
   title: ["Game Awards 2026", "on Steam Machine"]
@@ -144,3 +145,5 @@ Two Game of the Year nominees also have big discounts right now:
 - **[Resident Evil Requiem](https://store.steampowered.com/app/3764200/){: rel="nofollow"}:** $39.89 (43% off), Steam Machine Verified.
 
 My pick for the holidays is Mina the Hollower: cheap, native on Linux, and Verified on the Steam Machine.
+
+If you want something free, [Path of Exile 2 has just left Early Access]({% post_url 2026-12-14-path-of-exile-2-1-0-release-steam-machine %}) and is Verified too.

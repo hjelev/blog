@@ -6,6 +6,7 @@ description: "PHP2Shell: two exploited, unauthenticated RCE bugs in PHP itself. 
 seo_title: "PHP2Shell and CVE-2026-115560: How to Patch PHP"
 image: /static/img/og/php2shell-header.png
 thumbnail: /static/img/php2shell-header.svg
+card: /static/img/cards/php2shell-php-vulnerabilities-october-2026.webp
 redirect_from:
   - /security/linux/selfhosting/php2shell-php-vulnerabilities-october-2026/
 ---

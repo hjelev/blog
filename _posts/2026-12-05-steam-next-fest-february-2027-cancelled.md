@@ -2,10 +2,11 @@
 title: "Valve Cancels the February 2027 Steam Next Fest: Why, What It Means for Devs, and Where to Find Demos Now"
 date: 2026-12-05
 categories: [gaming, linux]
-description: "Valve has cancelled the February 2027 Steam Next Fest because too many games and demos are waiting for review. What Valve said, the numbers behind the backlog, what indie developers should do now, and how players can still find good demos on Steam, itch.io and Linux."
-seo_title: "Steam Next Fest February 2027 Cancelled: Why and What's Next"
+description: "Valve cancelled the February 2027 Steam Next Fest over a review backlog. What it said, what indie developers should do, and where to find demos."
+seo_title: "Steam Next Fest February 2027 Cancelled: What to Know"
 image: /static/img/og/next-fest-cancel-header.png
 thumbnail: /static/img/next-fest-cancel-header.svg
+card: /static/img/cards/steam-next-fest-february-2027-cancelled.webp
 ---
 
 ![Valve has cancelled the February 2027 Steam Next Fest because of a game and demo review backlog](/static/img/next-fest-cancel-header.svg){: width="1000" height="360"}

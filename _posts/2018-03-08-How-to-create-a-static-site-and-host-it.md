@@ -6,6 +6,7 @@ seo_title: "Pelican Static Site Hosted Free on GitHub Pages"
 date:   2018-03-08
 categories: python
 thumbnail: /static/img/pelican-static-site-header.svg
+card: /static/img/cards/how-to-create-a-static-site-and-host-it.webp
 redirect_from:
   - /python/How-to-create-a-static-site-and-host-it/
 image: /static/img/og/pelican-static-site-header.png

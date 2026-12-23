@@ -2,10 +2,11 @@
 title: "Fortnite Now Runs on Linux (Beta): What Easy Anti-Cheat v2 Needs and Why the Steam Deck Is Left Out"
 date: 2026-12-03
 categories: [gaming, linux]
-description: "Epic's Fortnite beta for Linux runs through Proton with Easy Anti-Cheat v2. What it requires (Secure Boot, TPM 2.0, IOMMU, kernel lockdown), a script to check your PC, which distros work, and why the Steam Deck and Steam Machine can't play."
-seo_title: "Fortnite on Linux: Easy Anti-Cheat v2 Requirements and Check Script"
+description: "What Fortnite's Linux beta needs (Secure Boot, TPM 2.0, IOMMU), a script to check your PC, and why the Steam Deck and Steam Machine can't play."
+seo_title: "Fortnite on Linux: Easy Anti-Cheat v2 Requirements"
 image: /static/img/og/fortnite-linux-header.png
 thumbnail: /static/img/fortnite-linux-header.svg
+card: /static/img/cards/fortnite-linux-easy-anti-cheat-v2.webp
 ---
 
 ![Fortnite runs on Linux in beta through Proton with Easy Anti-Cheat v2, which needs Secure Boot, TPM 2.0 and IOMMU; Steam Deck not supported yet](/static/img/fortnite-linux-header.svg){: width="1000" height="360"}

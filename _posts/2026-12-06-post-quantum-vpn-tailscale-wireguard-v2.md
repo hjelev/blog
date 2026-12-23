@@ -2,10 +2,11 @@
 title: "Post-Quantum VPNs at Home: Tailscale 1.106, WireGuard v2 and the PSK You Can Add Today"
 date: 2026-12-06
 categories: [security, selfhosting, linux]
-description: "Tailscale 1.106 turns on a hybrid ML-KEM handshake and WireGuard's creator has started on v2. What it protects, how to check it, and how to add a WireGuard PSK on Linux and MikroTik."
+description: "Tailscale 1.106 adds a hybrid ML-KEM handshake and WireGuard v2 has started. What it protects, and how to add a WireGuard PSK on Linux and MikroTik."
 seo_title: "Post-Quantum VPN: Tailscale 1.106, WireGuard v2, PSK"
 image: /static/img/og/pq-vpn-header.png
 thumbnail: /static/img/pq-vpn-header.svg
+card: /static/img/cards/post-quantum-vpn-tailscale-wireguard-v2.webp
 ---
 
 ![Post-quantum VPNs at home: Tailscale 1.106 turns on ML-KEM-768 automatically, plain WireGuard can add a 256-bit preshared key today](/static/img/pq-vpn-header.svg){: width="1000" height="360"}

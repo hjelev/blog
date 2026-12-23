@@ -8,6 +8,7 @@ last_modified_at: 2026-10-21
 slug: mount-samba-share-fstab
 image: /static/img/og/samba-fstab-header.png
 thumbnail: /static/img/samba-fstab-header.svg
+card: /static/img/cards/mount-sama-share-fstab.webp
 redirect_from:
   - /linux/mount-sama-share-fstab/
 ---

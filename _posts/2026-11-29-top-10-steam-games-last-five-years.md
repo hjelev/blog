@@ -2,10 +2,11 @@
 title: "My 10 Most-Played Steam Games of the Last Five Years"
 date: 2026-11-29
 categories: [gaming, linux]
-description: "The 10 games I've spent the most hours in out of the 284 I've played since 2021: Valheim, Grim Dawn, The Witcher 3, Assassin's Creed, Diablo IV and more, with Steam Deck ratings."
-seo_title: "My Top 10 Most-Played Steam Games Since 2021 (2,490 Hours)"
+description: "The 10 games I've played most since 2021, from Valheim and Grim Dawn to The Witcher 3 and Diablo IV, with hours and Steam Deck ratings."
+seo_title: "My 10 Most-Played Steam Games Since 2021"
 image: /static/img/og/top-games-header.png
 thumbnail: /static/img/top-games-header.svg
+card: /static/img/cards/top-10-steam-games-last-five-years.webp
 hero:
   kicker: "Gaming · Steam library"
   title: ["My 10 most-played", "games since 2021"]

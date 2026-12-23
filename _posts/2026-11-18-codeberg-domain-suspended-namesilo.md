@@ -2,10 +2,11 @@
 title: "Codeberg Went Dark for Hours Because Its Registrar Put the Domain on Hold"
 date: 2026-11-18
 categories: [selfhosting]
-description: "NameSilo put codeberg.org on clientHold without warning and took the Git host offline for about five hours. What happened, what we still don't know, and what self-hosters and open-source projects can do about registrar risk."
+description: "NameSilo put codeberg.org on clientHold and took the Git host offline for about five hours. What happened, and how to reduce your own registrar risk."
 seo_title: "Codeberg Domain Suspended by NameSilo (clientHold)"
 image: /static/img/og/codeberg-clienthold-header.png
 thumbnail: /static/img/codeberg-clienthold-header.svg
+card: /static/img/cards/codeberg-domain-suspended-namesilo.webp
 ---
 
 ![codeberg.org put on clientHold by its registrar NameSilo from 05:52 to 11:02 UTC, so it stopped resolving](/static/img/codeberg-clienthold-header.svg){: width="1000" height="360"}
@@ -230,6 +231,8 @@ I'll update this post if NameSilo or Codeberg publishes an explanation.
 Codeberg's servers were fine the whole time. What took it down for five hours was a status flag at a registrar, set without a warning and, so far, without an explanation. That should make anyone running a service on their own domain a little uncomfortable, because the same flag exists on yours.
 
 You can't fully protect yourself from a registrar that decides to act first and ask later. But you can notice within the hour instead of when users start emailing, keep your status page somewhere else, and make sure your code and your dependencies live in more than one place. That's what made today a bad morning for Codeberg instead of a lost week.
+
+Another provider worth a second look is Backblaze: [what its new privacy notice means for B2 backups]({% post_url 2026-12-08-backblaze-privacy-notice-ads-b2-backups %}).
 
 ## Sources
 

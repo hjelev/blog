@@ -1,12 +1,14 @@
 ---
 layout: post
-title: "Make Git Remember Your GitHub Credentials"
-description: "Stop typing your GitHub token on every push: store it with a Git credential helper, or embed it in the remote URL with git remote set-url."
+title: "Set Your Git Username and Password Once, and Make Git Remember Them"
+seo_title: "Git: Set and Save Your Username and Password (Token)"
+description: "Set your Git username and password (token) once: the git config commands, credential helpers and GitHub CLI, plus which ones store it in plain text."
 date: 2022-02-08
 categories: linux
-last_modified_at: 2026-10-21
+last_modified_at: 2026-12-23
 image: /static/img/og/git-credentials-header.png
 thumbnail: /static/img/git-credentials-header.svg
+card: /static/img/cards/set-git-origin.webp
 redirect_from:
   - /linux/set-git-origin/
 ---
@@ -14,6 +16,21 @@ redirect_from:
 ![git push asking for a GitHub password and failing, fixed with a credential helper or gh auth login](/static/img/git-credentials-header.svg){: width="1000" height="360"}
 
 GitHub no longer accepts your account password for Git over HTTPS. You need a personal access token, and typing it on every `git push` gets old quickly. Here are three ways to make Git remember it.
+
+## Username, email and password: which is which
+
+Git has two separate settings that both get called "username":
+
+- **Your name and email on commits.** This is only a label and has nothing to do with logging in:
+
+  ```
+  git config --global user.name "Your Name"
+  git config --global user.email "you@example.com"
+  ```
+
+- **Your login for pushing and pulling.** This is your GitHub username plus a personal access token in place of the password. Don't look for a `user.password` setting, because Git doesn't have one. Use one of the three options below.
+
+If you just want the shortest route, go to [option 3](#option-3-the-github-cli-recommended).
 
 ![Two GitHub 'social coding' mugs](/static/img/photos/github-mug.webp){: width="1600" height="900" loading="lazy"}
 *Photo: Jun OHWADA, [CC BY 2.0](https://commons.wikimedia.org/wiki/File:GitHub_Mug_2011_(5645541784).jpg), via Wikimedia Commons.*

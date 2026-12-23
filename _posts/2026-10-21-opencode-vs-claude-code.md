@@ -6,6 +6,7 @@ categories: [linux, macos, cli, ai]
 description: "OpenCode vs Claude Code compared: open-source and model-agnostic vs Anthropic's tightly integrated agent. Features, pricing and which one to pick."
 image: /static/img/og/opencode-vs-claude-code-header.png
 thumbnail: /static/img/opencode-vs-claude-code-header.svg
+card: /static/img/cards/opencode-vs-claude-code.webp
 redirect_from:
   - /linux/macos/cli/ai/opencode-vs-claude-code/
 ---
@@ -139,3 +140,5 @@ A useful detail: OpenCode can use Claude models too. But if you mostly use Claud
 There's also nothing stopping you from using both. A common setup is Claude Code as the daily driver, with OpenCode around for trying other models or running a local one. Since Claude Code can read `AGENTS.md`, one instructions file can serve both tools.
 
 Both run great in a modern terminal. If icons or status glyphs show up as boxes, install a [Nerd Font]({% post_url 2026-07-23-nerd-fonts-what-why-how-to-install %}) first, and if you want a file manager to go with your agent, see [Best TUI File Managers in 2026]({% post_url 2026-07-23-best-tui-file-managers-2026 %}).
+
+For a practical use, see [how AI agents can help run a homelab]({% post_url 2026-11-28-ai-made-self-hosting-fun-again %}).

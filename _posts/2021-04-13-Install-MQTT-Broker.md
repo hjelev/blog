@@ -7,6 +7,7 @@ categories: raspberry-pi
 last_modified_at: 2026-10-21
 image: /static/img/og/mqtt-header.png
 thumbnail: /static/img/mqtt-header.svg
+card: /static/img/cards/install-mqtt-broker.webp
 redirect_from:
   - /raspberry-pi/Install-MQTT-Broker/
 ---

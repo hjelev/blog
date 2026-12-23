@@ -2,10 +2,11 @@
 title: "My 50 Most-Played Pixel-Art Games on Steam, and What Other Players Think of Them"
 date: 2026-12-15
 categories: [gaming, linux]
-description: "The 50 pixel-art games I've played most on Steam, from 199 hours of Planet Centauri to Slain: Back from Hell, with each game's Steam rating, Steam Machine status and lowest-ever price."
-seo_title: "My 50 Most-Played Pixel-Art Steam Games, With Ratings and Lowest Prices"
+description: "The 50 pixel-art games I've played most on Steam, from Planet Centauri to Slain, with Steam ratings, Steam Machine status and lowest prices."
+seo_title: "50 Pixel-Art Steam Games: Ratings and Lowest Prices"
 image: /static/img/og/top-pixel-games-header.png
 thumbnail: /static/img/top-pixel-games-header.svg
+card: /static/img/cards/top-rated-pixel-art-games-by-playtime.webp
 hero:
   kicker: "Gaming · Pixel art"
   title: ["My 50 most-played", "pixel-art games"]

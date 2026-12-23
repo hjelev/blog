@@ -7,6 +7,7 @@ categories: linux
 last_modified_at: 2026-10-21
 image: /static/img/og/my-ubuntu-header.png
 thumbnail: /static/img/my-ubuntu-header.svg
+card: /static/img/cards/how-i-like-my-ubuntu.webp
 redirect_from:
   - /linux/how-i-like-my-ubuntu/
 ---

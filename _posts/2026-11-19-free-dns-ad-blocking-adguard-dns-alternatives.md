@@ -7,6 +7,7 @@ description: "Free public DNS with ad, tracker and malware blocking: AdGuard DNS
 seo_title: "Free Ad-Blocking DNS Servers in 2026 (Tested)"
 image: /static/img/og/free-dns-filtering-header.png
 thumbnail: /static/img/free-dns-filtering-header.svg
+card: /static/img/cards/free-dns-ad-blocking-adguard-dns-alternatives.webp
 ---
 
 ![Free filtering DNS: example.com resolves normally while doubleclick.net gets 0.0.0.0](/static/img/free-dns-filtering-header.svg){: width="1000" height="360"}

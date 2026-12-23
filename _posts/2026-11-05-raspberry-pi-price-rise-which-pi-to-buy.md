@@ -6,6 +6,7 @@ description: "The Pi 5 16GB went from $120 to $385. Current Pi prices, what a fu
 seo_title: "Pi 5 16GB Costs $385: Which Pi to Buy Now"
 image: /static/img/og/rpi-price-rise-header.png
 thumbnail: /static/img/rpi-price-rise-header.svg
+card: /static/img/cards/raspberry-pi-price-rise-which-pi-to-buy.webp
 ---
 
 ![Raspberry Pi 5 16GB price rising from $120 at launch to $385 in November 2026](/static/img/rpi-price-rise-header.svg){: width="1000" height="360"}
@@ -148,6 +149,8 @@ It's still a great fit below that price, especially if you need GPIO or care abo
 Whichever one you buy, you'll want to keep an eye on its temperature and disk space. I wrote a small tool for that, and [this guide shows how to monitor a Pi in Home Assistant]({% post_url 2026-11-05-monitor-raspberry-pi-home-assistant-mqtt %}). It works on x86 mini PCs as well.
 
 *Prices are as of November 5, 2026, and they've been changing often. Check before you buy.*
+
+Already have a Pi? Here are the [operating systems worth trying on it]({% post_url 2018-01-20-rpi-os-distributions %}), and how to [monitor it from Home Assistant]({% post_url 2026-11-05-monitor-raspberry-pi-home-assistant-mqtt %}).
 
 ## Sources
 

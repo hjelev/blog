@@ -6,6 +6,7 @@ description: "Home Assistant 2026.11 replaces HACS with a built-in Marketplace. 
 seo_title: "HACS to Home Assistant Marketplace (2026.11)"
 image: /static/img/og/ha-marketplace-2026-11-header.png
 thumbnail: /static/img/ha-marketplace-2026-11-header.svg
+card: /static/img/cards/home-assistant-2026-11-hacs-marketplace.webp
 ---
 
 ![Home Assistant 2026.11 replaces HACS with the built-in Marketplace](/static/img/ha-marketplace-2026-11-header.svg){: width="1000" height="360"}

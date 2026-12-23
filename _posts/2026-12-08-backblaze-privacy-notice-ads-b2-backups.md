@@ -2,10 +2,11 @@
 title: "Backblaze Now 'Sells or Shares' Data for Ads: What It Means for Your B2 Backups"
 date: 2026-12-08
 categories: [selfhosting, security]
-description: "Backblaze's privacy notice, effective 1 December 2026, lists data sold or shared for targeted ads. What it covers, what it doesn't, how to opt out, and how to make your B2 backups not care."
+description: "Backblaze's December 2026 privacy notice lists data sold or shared for ads. What it covers, how to opt out, and how to protect your B2 backups."
 seo_title: "Backblaze Privacy Notice and Ads: What It Means for B2"
 image: /static/img/og/backblaze-privacy-header.png
 thumbnail: /static/img/backblaze-privacy-header.svg
+card: /static/img/cards/backblaze-privacy-notice-ads-b2-backups.webp
 ---
 
 ![Backblaze's privacy notice now lists data sold or shared for targeted ads; it covers website and account data, and you can opt out](/static/img/backblaze-privacy-header.svg){: width="1000" height="360"}

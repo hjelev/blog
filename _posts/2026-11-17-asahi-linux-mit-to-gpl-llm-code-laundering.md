@@ -2,10 +2,11 @@
 title: "Asahi Linux Drops MIT for the GPL: Can a License Stop LLM Code Laundering?"
 date: 2026-11-17
 categories: [linux, ai]
-description: "Asahi Linux is moving all its code from MIT to GPLv2-or-later after its work was copied and rewritten with LLMs to hide where it came from. What happened, what the GPL actually changes, and what it can't fix."
+description: "Asahi Linux is moving its code from MIT to GPLv2-or-later after LLM rewrites hid where it came from. What the GPL changes, and what it can't fix."
 seo_title: "Asahi Linux Moves from MIT to GPL (LLM Code Laundering)"
 image: /static/img/og/asahi-mit-to-gpl-header.png
 thumbnail: /static/img/asahi-mit-to-gpl-header.svg
+card: /static/img/cards/asahi-linux-mit-to-gpl-llm-code-laundering.webp
 ---
 
 ![Asahi Linux moves its code from the MIT licence to GPL-2.0-or-later](/static/img/asahi-mit-to-gpl-header.svg){: width="1000" height="360"}

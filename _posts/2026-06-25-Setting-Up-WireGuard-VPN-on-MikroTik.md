@@ -7,6 +7,7 @@ date: 2026-06-25
 categories: linux
 image: /static/img/og/wireguard-header.png
 thumbnail: /static/img/wireguard-header.svg
+card: /static/img/cards/setting-up-wireguard-vpn-on-mikrotik.webp
 redirect_from:
   - /linux/Setting-Up-WireGuard-VPN-on-MikroTik/
 ---

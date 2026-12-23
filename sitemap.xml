@@ -1,0 +1,18 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%} Replaces jekyll-sitemap's file so the noindex /pageN/ archives stay out. {%- endcomment -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for post in site.posts %}
+{%- unless post.sitemap == false or post.noindex %}
+<url><loc>{{ post.url | absolute_url | xml_escape }}</loc><lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod></url>
+{%- endunless %}
+{%- endfor %}
+{%- for p in site.html_pages %}
+{%- unless p.sitemap == false or p.noindex or p.url contains "/page" or p.url == "/404.html" %}
+<url><loc>{{ p.url | replace: "/index.html", "/" | absolute_url | xml_escape }}</loc></url>
+{%- endunless %}
+{%- endfor %}
+</urlset>

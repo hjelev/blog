@@ -2,10 +2,11 @@
 title: "Last.fm API Now Needs Pro: What Still Works on 1 December, and How to Move to ListenBrainz"
 date: 2026-11-28
 categories: [selfhosting]
-description: "From 1 December 2026, most Last.fm API calls need a Pro subscription. Scrobbling stays free. What breaks for Navidrome and multi-scrobbler, and how to export your history."
+description: "Most Last.fm API calls need Pro from 1 December 2026. What breaks for Navidrome and multi-scrobbler, and how to export your listening history."
 seo_title: "Last.fm API Requires Pro: What Breaks and What to Do"
 image: /static/img/og/lastfm-api-pro-header.png
 thumbnail: /static/img/lastfm-api-pro-header.svg
+card: /static/img/cards/lastfm-api-pro-required-alternatives.webp
 ---
 
 ![Last.fm API now needs Pro from 1 December 2026: track.scrobble and updateNowPlaying stay free, user.getRecentTracks and creating a new API key need Pro, paid by whoever owns the key](/static/img/lastfm-api-pro-header.svg){: width="1000" height="360"}
@@ -104,3 +105,5 @@ If you use Last.fm every day for its stats and you run your own tools on top of 
 Whatever you decide, run the export first. Having a copy of your history means you can choose later without losing anything.
 
 *Reddit made a similar move this month: [Reddit RSS feeds are gone, and here's what still works]({% post_url 2026-11-28-reddit-rss-feeds-discontinued-alternatives %}).*
+
+*Plex changed its data source around the same time: [how to switch from TheTVDB to TMDB]({% post_url 2026-11-28-plex-thetvdb-ending-switch-to-tmdb %}).*

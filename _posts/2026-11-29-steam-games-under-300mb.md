@@ -2,10 +2,11 @@
 title: "20 Steam Games Under 300 MB I've Sunk 480 Hours Into"
 date: 2026-11-29
 categories: [gaming, linux]
-description: "The 20 most-played games in my Steam library that install in under 300 MB: Banished, Risk of Rain, Spelunky, SteamWorld Dig and more, with sizes and Steam Deck ratings."
-seo_title: "20 Small Steam Games Under 300 MB Worth Playing (Steam Deck Friendly)"
+description: "My 20 most-played Steam games that install in under 300 MB: Banished, Risk of Rain, Spelunky and more, with sizes and Steam Deck ratings."
+seo_title: "20 Small Steam Games Under 300 MB Worth Playing"
 image: /static/img/og/small-steam-games-header.png
 thumbnail: /static/img/small-steam-games-header.svg
+card: /static/img/cards/steam-games-under-300mb.webp
 hero:
   kicker: "Gaming · Steam library"
   title: ["20 small games,", "480 hours"]

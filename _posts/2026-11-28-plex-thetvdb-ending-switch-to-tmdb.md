@@ -2,10 +2,11 @@
 title: "Plex Drops TheTVDB on 3 December: Which Shows to Switch to TMDB, and Which to Leave Alone"
 date: 2026-11-28
 categories: [selfhosting]
-description: "Plex stops using TheTVDB for metadata on 3 December 2026. How to switch aired-order shows to TMDB, why DVD and absolute-order shows (and most anime) shouldn't move yet, and your other options."
+description: "Plex stopped using TheTVDB for metadata on 3 December 2026. How to switch shows to TMDB, and why DVD-order shows and most anime shouldn't move yet."
 seo_title: "Plex Ends TheTVDB Support: How to Switch to TMDB Safely"
 image: /static/img/og/plex-thetvdb-header.png
 thumbnail: /static/img/plex-thetvdb-header.svg
+card: /static/img/cards/plex-thetvdb-ending-switch-to-tmdb.webp
 ---
 
 ![Plex drops TheTVDB on 3 December 2026: switch aired-order shows to TMDB, leave DVD and absolute-order shows on TheTVDB for now](/static/img/plex-thetvdb-header.svg){: width="1000" height="360"}

@@ -6,6 +6,7 @@ description: "Shirudo blocks exploits with signed eBPF upatches until you can pa
 seo_title: "Shirudo eBPF Shields: Requirements and Limits"
 image: /static/img/og/shirudo-header.png
 thumbnail: /static/img/shirudo-header.svg
+card: /static/img/cards/shirudo-ebpf-shields-openai-cisco.webp
 ---
 
 ![Shirudo: a signed upatch blocks a bug's code path while all other eBPF is refused](/static/img/shirudo-header.svg){: width="1000" height="360"}

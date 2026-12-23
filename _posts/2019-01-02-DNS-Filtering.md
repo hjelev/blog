@@ -1,13 +1,14 @@
 ---
 layout: post
 title: "DNS Filtering: Block Ads and Malware with Free DNS Servers"
-description: "Free filtering DNS services compared: AdGuard DNS, CleanBrowsing, OpenDNS FamilyShield, Quad9 and self-hosted Pi-hole, with the server IPs to use."
+description: "Free filtering DNS services compared: AdGuard DNS, CleanBrowsing, OpenDNS, Quad9, LibreDNS, OpenBLD, dnswarden and Pi-hole, with the addresses to use."
 seo_title: "Block Ads and Malware with Free Filtering DNS Servers"
 date:   2019-01-02
 categories: windows
-last_modified_at: 2026-10-21
+last_modified_at: 2026-12-23
 image: /static/img/og/dns-filtering-header.png
 thumbnail: /static/img/dns-filtering-header.svg
+card: /static/img/cards/dns-filtering.webp
 redirect_from:
   - /windows/DNS-Filtering/
 ---
@@ -16,7 +17,10 @@ redirect_from:
 
 ## Block ads and protect your network from malware by changing your DNS provider.
 
-It is very easy to block more than 90% of the ads you see when you browse the web or use applications on your phone. All you have to do is use filtered dns service.
+It is very easy to block more than 90% of the ads you see when you browse the web or use applications on your phone. All you have to do is use a filtered DNS service.
+
+*Looking for this year's pick? I compared the current services in [free ad-blocking DNS servers in 2026]({% post_url 2026-11-19-free-dns-ad-blocking-adguard-dns-alternatives %}). This page is the longer list, including the smaller providers.*
+
 There are a couple of them lately and they all offer slightly different services. Some of them block advertisement and malware-serving domains other also offer "Family protection". 
 
 ![A multiple exposure of Times Square billboards: neon Coca-Cola, McDonald's and TGI Fridays ads layered over each other](/static/img/photos/times-square-neon-ads.webp){: width="1600" height="900" loading="lazy"}
@@ -28,7 +32,7 @@ The easiest way to change the DNS provider for your home network is to change yo
 
 If you have a phone running Android 9 or newer you can set a custom "Private DNS" server that will be used no matter what network you are connected to so you can block ads even when you are outside of your home network. 
 
-![Matrix of AdGuard DNS, Epsilon Eight, CleanBrowsing, OpenDNS FamilyShield, Quad9, Cloudflare for Families and Pi-hole by whether they block ads, malware and adult content](/static/img/dns-filtering-compare.svg){: width="1000" height="636"}
+![Matrix of AdGuard DNS, LibreDNS, CleanBrowsing, OpenDNS FamilyShield, Quad9, Cloudflare for Families and Pi-hole by whether they block ads, malware and adult content](/static/img/dns-filtering-compare.svg){: width="1000" height="636"}
 
 ## Ad Guard
 <https://adguard-dns.io/en/public-dns.html>{:target="_blank"}
@@ -51,13 +55,38 @@ For Android Private DNS use `dns.adguard-dns.com` (or `family.adguard-dns.com` f
 
 ![Android Private DNS settings with the provider hostname set to dns.adguard-dns.com](/static/img/dns-filtering-android.svg){: width="1000" height="380"}
 
-## PrivateDNS - EPSILON EIGHT 
+## LibreDNS
 
-<https://www.epsiloneight.com/private-dns>{:target="_blank"}
+<https://libredns.gr/>{:target="_blank"}
 
-Block over 114k advertisement and malware-serving domains
+A small public resolver run by the LibreOps community. It's encrypted DNS only, and the ad-blocking version has its own address:
 
-* Preferred DNS server: **138.68.250.168** 
+* Ads and trackers blocked, DNS over HTTPS: `https://doh.libredns.gr/noads`
+* Ads and trackers blocked, DNS over TLS (Android Private DNS): `noads.libredns.gr`
+* No filtering: `https://doh.libredns.gr/dns-query` or `dot.libredns.gr`
+
+## OpenBLD
+
+<https://openbld.net/>{:target="_blank"}
+
+Free, with no account. It concentrates on malware, phishing and tracking rather than on ads. There are two modes:
+
+* **ADA**, recommended for most people: `https://ada.openbld.net/dns-query`, or `ada.openbld.net` for DNS over TLS
+* **RIC**, stricter, and can break some sites: `https://ric.openbld.net/dns-query`, or `ric.openbld.net`
+
+OpenBLD warns that its IP addresses can change, so use the hostnames.
+
+## dnswarden
+
+<https://github.com/bhanupratapys/dnswarden>{:target="_blank"}
+
+A one-person project that says it keeps no query logs and is run on a best-effort basis, with no uptime promise. I wouldn't make it the only resolver for a whole house.
+
+* Ads and trackers: `https://dns.dnswarden.com/adblock`, or `adblock.dns.dnswarden.com` for DNS over TLS
+* Adult content, ads and trackers: `https://dns.dnswarden.com/adultfilter`, or `adultfilter.dns.dnswarden.com`
+* No filtering: `https://dns.dnswarden.com/uncensored`
+
+*I haven't tested these three myself. The addresses come from the providers, so check their pages before you rely on one.*
 
 ## CleanBrowsing DNS
 

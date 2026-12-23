@@ -2,12 +2,28 @@
 layout: default
 title: Masoko's Blog and Notes
 ---
+{%- if paginator.page == 1 %}
+<section class="popular" aria-labelledby="popular">
+  <h2 class="list-title" id="popular">Popular</h2>
+  <ul class="cards cards--popular">
+    {%- for slug in site.data.popular %}
+    {%- assign url = "/" | append: slug | append: "/" %}
+    {%- assign post = site.posts | where: "url", url | first %}
+    {%- if post %}
+    {% include post_card.html post=post level="h3" brief=true eager=true %}
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+</section>
+<h2 class="list-title">Latest posts</h2>
+{%- endif %}
 <ul class="cards">
   {%- for post in paginator.posts %}
   {%- assign lead = false %}{% assign eager = false %}
   {%- if forloop.first and paginator.page == 1 %}{% assign lead = true %}{% endif %}
-  {%- if forloop.index <= 3 %}{% assign eager = true %}{% endif %}
-  {% include post_card.html post=post lead=lead eager=eager %}
+  {%- if forloop.first %}{% assign eager = true %}{% endif %}
+  {% if paginator.page == 1 %}{% assign level = "h3" %}{% else %}{% assign level = "h2" %}{% endif %}
+  {% include post_card.html post=post lead=lead eager=eager level=level %}
   {%- endfor %}
 </ul>
 

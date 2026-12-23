@@ -2,10 +2,11 @@
 title: "Host Your Website for Free With Your Own Domain (No Ads, No Catch)"
 date: 2026-11-18
 categories: [selfhosting]
-description: "GitHub Pages, Cloudflare, Codeberg Pages, GitLab Pages, Netlify and more: free static hosting with HTTPS, no ads and your own domain. Limits, DNS setup and gotchas."
+description: "GitHub Pages, Cloudflare, Codeberg, GitLab, Netlify and more: free static hosting with HTTPS, no ads and your own domain. Limits, DNS setup and gotchas."
 seo_title: "Free Website Hosting With a Custom Domain (No Ads)"
 image: /static/img/og/free-hosting-custom-domain-header.png
 thumbnail: /static/img/free-hosting-custom-domain-header.svg
+card: /static/img/cards/free-static-site-hosting-custom-domain.webp
 ---
 
 ![Free static hosting with your own domain: example.com pointed at GitHub Pages, Cloudflare, Codeberg or GitLab](/static/img/free-hosting-custom-domain-header.svg){: width="1000" height="360"}

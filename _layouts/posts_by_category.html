@@ -10,6 +10,7 @@ layout: default
 <nav class="chips" aria-label="Categories">
   {%- for category in site.categories %}
     {%- assign slug = category[0] %}
+    {%- if category[1].size < 2 and slug != page.categories %}{% continue %}{% endif %}
     <a class="chip{% if slug == page.categories %} is-active{% endif %}" href="{{ site.baseurl }}/category/{{ slug }}/"{% if slug == page.categories %} aria-current="page"{% endif %}>{{ site.data.topics[slug] | default: slug }}</a>
   {%- endfor %}
 </nav>

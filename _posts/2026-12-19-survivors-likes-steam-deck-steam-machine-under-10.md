@@ -2,10 +2,11 @@
 title: "36 Survivors-Likes for the Steam Deck and Steam Machine, Most Under $10"
 date: 2026-12-19
 categories: [gaming, linux]
-description: "36 Vampire Survivors-style games ranked by Steam rating, from HoloCure and Picayune Dreams to Megabonk, with Steam Deck and Steam Machine status, today's sale price and the lowest price ever for each."
-seo_title: "36 Survivors-Likes for Steam Deck and Steam Machine, Most Under $10"
+description: "36 Vampire Survivors-style games ranked by Steam rating, from HoloCure to Megabonk, with Steam Deck and Steam Machine status and lowest prices."
+seo_title: "36 Survivors-Likes for Steam Deck and Steam Machine"
 image: /static/img/og/survivors-under-10-header.png
 thumbnail: /static/img/survivors-under-10-header.svg
+card: /static/img/cards/survivors-likes-steam-deck-steam-machine-under-10.webp
 hero:
   kicker: "Gaming · Survivors-likes"
   title: ["36 survivors-likes", "for the couch"]

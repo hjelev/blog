@@ -10,6 +10,7 @@ redirect_from:
 seo_title: "Ubuntu Customizations from the CLI with gsettings"
 image: /static/img/og/ubuntu-gsettings-header.png
 thumbnail: /static/img/ubuntu-gsettings-header.svg
+card: /static/img/cards/ubuntu-customizations-cli.webp
 ---
 
 ![Ubuntu dock and terminal: gsettings commands for minimize-on-click and dock transparency](/static/img/ubuntu-gsettings-header.svg){: width="1000" height="360"}

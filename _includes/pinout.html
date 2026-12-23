@@ -4,6 +4,7 @@
 {%- endcomment -%}
 {%- assign pins = "" | split: "" -%}
 {%- for category in site.categories -%}
+  {%- if category[1].size < 2 -%}{%- continue -%}{%- endif -%}
   {%- capture pin %}{{ 1000 | minus: category[1].size }}|{{ category[0] }}{% endcapture -%}
   {%- assign pins = pins | push: pin -%}
 {%- endfor -%}

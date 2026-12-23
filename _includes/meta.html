@@ -8,9 +8,10 @@
         {%- elsif paginator and paginator.page > 1 %}
         <title>Masoko's Blog – Page {{ paginator.page }} of {{ paginator.total_pages }}</title>
         {%- else %}
-        <title>{{ page.seo_title | default: page.title }} | Masoko</title>
+        {%- comment -%} Drop the site suffix when it would push the title past what Google shows. {%- endcomment -%}
+        {%- assign doc_title = page.seo_title | default: page.title %}
+        <title>{{ doc_title }}{% if doc_title.size <= 52 %} | Masoko{% endif %}</title>
         {%- endif %}
-        <meta name="author" content="{{ site.author }}" />
         {%- if page.noindex or paginator.page > 1 %}
         <meta name="robots" content="noindex, follow">
         {%- endif %}
@@ -21,3 +22,4 @@
           override the defaults (excerpt and /static/img/og-card.png).
         {%- endcomment -%}
         {%- seo title=false %}
+        {%- include breadcrumbs.html %}

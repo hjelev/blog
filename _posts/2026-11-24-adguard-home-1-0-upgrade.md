@@ -6,6 +6,7 @@ description: "AdGuard Home 1.0 upgrade guide: new UI, Quad9 default dropped, rem
 seo_title: "AdGuard Home 1.0: Upgrade, Breakages and Rollback"
 image: /static/img/og/adguard-home-1-0-header.png
 thumbnail: /static/img/adguard-home-1-0-header.svg
+card: /static/img/cards/adguard-home-1-0-upgrade.webp
 ---
 
 ![AdGuard Home upgrade from 0.107.80 to 1.0.0 with config schema 35](/static/img/adguard-home-1-0-header.svg){: width="1000" height="360"}

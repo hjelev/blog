@@ -6,6 +6,7 @@ date:   2018-01-20
 categories: python
 image: /static/img/og/python-modules-header.png
 thumbnail: /static/img/python-modules-header.svg
+card: /static/img/cards/python-modules-i-use.webp
 redirect_from:
   - /python/python-modules-i-use/
 ---
@@ -38,5 +39,7 @@ redirect_from:
 - [Paho-MQTT](https://pypi.python.org/pypi/paho-mqtt) - MQTT Python client library, which implements versions 3.1 and 3.1.1 of the MQTT protocol.
 
 - [Fabric](http://www.fabfile.org/) - Fabric is a Python (2.5-2.7) library and command-line tool for streamlining the use of SSH for application deployment or systems administration tasks.
+
+Building something with Flask? See how to [translate a Flask site with Babel]({% post_url 2018-02-24-How-to-translate-your-flask-site %}) and how to [host several Python apps on one server with Nginx]({% post_url 2018-01-21-How to Host Multiple Python Apps on the Same Host With Nginx %}).
 
 [//]: # "- []() - "

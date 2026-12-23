@@ -6,6 +6,7 @@ categories: windows
 seo_title: "Free Windows Software I Install on Every PC"
 image: /static/img/og/free-windows-software-header.png
 thumbnail: /static/img/free-windows-software-header.svg
+card: /static/img/cards/free-windows-software.webp
 redirect_from:
   - /windows/free-windows-software/
 ---
@@ -59,6 +60,7 @@ redirect_from:
 
 - [Minimal ADB and Fastboot Tool](https://androidmtk.com/download-minimal-adb-and-fastboot-tool){:target="_blank"} - The total installation of Minimal ADB and Fastboot tool is around 2 mb only (where as android sdk package takes more than 500 mb).
 
+Setting up a home PC or media box? You can also make [Windows 10 log in automatically]({% post_url 2018-12-31-How-to-make-win-10-auto-login %}).
+
 [//]: # "- [](){:target="_blank"} - "
 [//]: # "- [](){:target="_blank"} - "
-   

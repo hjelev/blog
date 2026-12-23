@@ -7,6 +7,7 @@ categories: windows
 last_modified_at: 2026-10-21
 image: /static/img/og/win-autologin-header.png
 thumbnail: /static/img/win-autologin-header.svg
+card: /static/img/cards/how-to-make-win-10-auto-login.webp
 redirect_from:
   - /windows/How-to-make-win-10-auto-login/
 ---
@@ -45,3 +46,5 @@ Run netplwiz again and tick the checkbox, or click **Disable** in Autologon.
 ## Is it safe?
 
 Anyone who can physically reach the PC gets into your account, and so does anyone who steals it if the disk isn't encrypted. It's fine for a home media PC or a desktop that never leaves the house. Don't use it on a laptop.
+
+Next, here's [the free Windows software I install on every PC]({% post_url 2018-01-15-free-windows-software %}).

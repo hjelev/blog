@@ -2,10 +2,11 @@
 title: "Path of Exile 2 Is Out of Early Access: What's in 1.0, and How It Runs on Linux"
 date: 2026-12-14
 categories: [gaming, linux]
-description: "Path of Exile 2 left Early Access on December 11 and is now free-to-play. Here's what version 1.0 adds, what happens to your Early Access characters, and how it runs on the Steam Machine and Linux."
+description: "Path of Exile 2 is out of Early Access and free-to-play. What version 1.0 adds, what happens to old characters, and how it runs on Linux."
 seo_title: "Path of Exile 2 1.0 Release on Steam Machine and Linux"
 image: /static/img/og/poe2-1-0-header.png
 thumbnail: /static/img/poe2-1-0-header.svg
+card: /static/img/cards/path-of-exile-2-1-0-release-steam-machine.webp
 hero:
   kicker: "Gaming · Path of Exile 2"
   title: ["Path of Exile 2", "is out of beta"]
@@ -86,3 +87,5 @@ A launch this big wasn't smooth. Players reported [long login queues, Mac client
 It costs nothing, it's Verified on the Steam Machine, and the campaign is finally complete. The only real cost is 155 GB of disk space. The [Steam Winter Sale]({% post_url 2026-12-01-steam-winter-sale-2026-prep %}) starts on 17 December, but it doesn't matter here because the game is free. I'd skip the stash tabs and cosmetics until you know you'll stick with it.
 
 The original Path of Exile is still running too, and the two games don't share characters. If you only have room for one ARPG on your drive, the sequel is now the obvious pick.
+
+For more to play, see [which Game Awards 2026 winners run on the Steam Machine]({% post_url 2026-12-11-game-awards-2026-winners-steam-deck-linux %}).

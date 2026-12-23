@@ -8,6 +8,7 @@ noindex: true
 sitemap: false
 image: /static/img/og/rpi-software-header.png
 thumbnail: /static/img/rpi-software-header.svg
+card: /static/img/cards/rpi-software.webp
 redirect_from:
   - /raspberry-pi/rpi-software/
 ---

@@ -9,19 +9,32 @@ layout: default
   {%- endfor %}
 </article>
 
-{%- assign similar = 0 -%}
-{%- capture related -%}
+{% include author_box.html %}
+
+{%- comment -%}
+  Related posts: most shared categories first, then nearest in time, so older
+  posts get links too. Liquid can't sort by a computed value, so sort strings of
+  "<20 - shared>|<1000 + distance>|<index>".
+{%- endcomment -%}
+{%- assign here = 0 -%}
+{%- for post in site.posts -%}{%- if post.url == page.url -%}{%- assign here = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign ranked = "" | split: "" -%}
 {%- for post in site.posts -%}
-  {%- if similar < 4 and post.url != page.url -%}
-    {%- assign shared = false -%}
-    {%- for tag in post.categories -%}
-      {%- if page.categories contains tag -%}{%- assign shared = true -%}{%- endif -%}
-    {%- endfor -%}
-    {%- if shared -%}
-      {%- assign similar = similar | plus: 1 -%}
-      {% include post_card.html post=post level="h3" brief=true %}
-    {%- endif -%}
+  {%- if post.url == page.url or post.noindex -%}{%- continue -%}{%- endif -%}
+  {%- assign shared = 0 -%}
+  {%- for tag in post.categories -%}{%- if page.categories contains tag -%}{%- assign shared = shared | plus: 1 -%}{%- endif -%}{%- endfor -%}
+  {%- if shared > 0 -%}
+    {%- capture key -%}{{ 20 | minus: shared }}|{{ forloop.index0 | minus: here | abs | plus: 1000 }}|{{ forloop.index0 }}{%- endcapture -%}
+    {%- assign ranked = ranked | push: key -%}
   {%- endif -%}
+{%- endfor -%}
+{%- assign ranked = ranked | sort -%}
+{%- assign similar = ranked.size -%}
+{%- capture related -%}
+{%- for key in ranked limit: 4 -%}
+  {%- assign i = key | split: "|" | last | plus: 0 -%}
+  {%- assign rel = site.posts[i] %}
+  {% include post_card.html post=rel level="h3" brief=true %}
 {%- endfor -%}
 {%- endcapture -%}
 

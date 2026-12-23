@@ -6,6 +6,7 @@ description: "Let's Encrypt cuts certificate lifetimes to 64 days on Feb 10, 202
 seo_title: "Let's Encrypt 64-Day Certs: Is Your Homelab Ready?"
 image: /static/img/og/le-64-day-header.png
 thumbnail: /static/img/le-64-day-header.svg
+card: /static/img/cards/lets-encrypt-64-day-certificates.webp
 redirect_from:
   - /linux/selfhosting/lets-encrypt-64-day-certificates/
 ---

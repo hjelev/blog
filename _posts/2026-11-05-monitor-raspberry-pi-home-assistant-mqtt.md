@@ -6,6 +6,7 @@ description: "Track Raspberry Pi temperature, disk, memory and power problems in
 seo_title: "Monitor a Raspberry Pi in Home Assistant"
 image: /static/img/og/rpi-mqtt-monitor-header.png
 thumbnail: /static/img/rpi-mqtt-monitor-header.svg
+card: /static/img/cards/monitor-raspberry-pi-home-assistant-mqtt.webp
 ---
 
 ![rpi-mqtt-monitor: a Raspberry Pi publishes temperature and power status over MQTT to Home Assistant](/static/img/rpi-mqtt-monitor-header.svg){: width="1000" height="360"}

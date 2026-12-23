@@ -6,6 +6,7 @@ categories: linux
 description: How I installed a Let's Encrypt certificate with certbot for a Home Assistant instance behind an nginx reverse proxy.
 seo_title: "Let's Encrypt Certificates with Certbot and Nginx"
 thumbnail: /static/img/letsencrypt-certbot-header.svg
+card: /static/img/cards/letsencrypt-certificates.webp
 redirect_from:
   - /linux/LetsEncrypt-Certificates/
 image: /static/img/og/letsencrypt-certbot-header.png

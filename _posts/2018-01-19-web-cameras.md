@@ -7,6 +7,7 @@ categories: webcams
 noindex: true
 sitemap: false
 thumbnail: /static/img/web-cameras-header.svg
+card: /static/img/cards/web-cameras.webp
 redirect_from:
   - /webcams/web-cameras/
 image: /static/img/og/web-cameras-header.png

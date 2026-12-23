@@ -11,6 +11,7 @@ redirect_from:
 last_modified_at: 2026-07-23
 image: /static/img/og/squeezelite-header.png
 thumbnail: /static/img/squeezelite-header.svg
+card: /static/img/cards/squeezelite-wont-mix-with-user-audio.webp
 ---
 
 ![Squeezelite as a system service blocks other audio; as a user autostart app it mixes through PipeWire](/static/img/squeezelite-header.svg){: width="1000" height="360"}
@@ -98,4 +99,6 @@ We create a configuration file that tells your desktop environment to launch Squ
 1.  **Log out** of your desktop session.
 2.  **Log back in.**
 
-Squeezelite will now start automatically in the background as your user, correctly connecting to the **PipeWire** mixing server. You can now stream music to Squeezelite while simultaneously watching a YouTube video or listening to other audio in your browser\! 
+Squeezelite will now start automatically in the background as your user, correctly connecting to the **PipeWire** mixing server. You can now stream music to Squeezelite while simultaneously watching a YouTube video or listening to other audio in your browser\!
+
+Using a Bluetooth speaker for this? You can [rename it in Ubuntu]({% post_url 2022-10-11-ubuntu-rename-bluetooth-device %}) so it's easier to spot in the output list.

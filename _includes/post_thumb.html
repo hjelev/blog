@@ -1,7 +1,11 @@
-{%- comment -%} Image for a post in a list. Pass post=; header SVGs and screenshots fill the box, logos are fitted on white. {%- endcomment -%}
-{%- if include.post.thumbnail %}
-  {%- if include.post.thumbnail contains '-header.svg' or include.post.thumbnail contains 'screenshot' %}{% assign thumb_mod = 'cover' %}{% else %}{% assign thumb_mod = 'fit' %}{% endif %}
+{%- comment -%}
+  Image for a post in a list. Pass post=. `card:` (800x450, no text in it, in
+  /static/img/cards/) is preferred; `thumbnail:` is the fallback.
+{%- endcomment -%}
+{%- assign thumb_src = include.post.card | default: include.post.thumbnail -%}
+{%- if thumb_src %}
+  {%- if include.post.card or thumb_src contains '-header.svg' or thumb_src contains 'screenshot' %}{% assign thumb_mod = 'cover' %}{% else %}{% assign thumb_mod = 'fit' %}{% endif %}
   <a class="thumb thumb--{{ thumb_mod }}" href="{{ include.post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-    <img src="{{ include.post.thumbnail | relative_url }}" alt="" width="500" height="180" {% if include.eager != true %}loading="lazy" {% endif %}decoding="async">
+    <img src="{{ thumb_src | relative_url }}" alt="" width="800" height="450" {% if include.eager != true %}loading="lazy" {% endif %}decoding="async">
   </a>
 {%- endif %}

@@ -2,10 +2,11 @@
 title: "Steam Winter Sale 2026: Dates, Buy Now or Wait, and 12 Games Worth Wishlisting"
 date: 2026-12-01
 categories: [gaming, linux]
-description: "The Steam Winter Sale 2026 runs 17 December to 4 January. When it starts in your time zone, how to decide whether to buy now or wait, the refund trick, Steam Awards voting, and 12 Steam Deck-friendly games from my library to wishlist."
-seo_title: "Steam Winter Sale 2026 Dates (Dec 17 – Jan 4) and What to Wishlist"
+description: "The Steam Winter Sale 2026 runs 17 December to 4 January. Start times, whether to buy now or wait, the refund trick, and 12 games to wishlist."
+seo_title: "Steam Winter Sale 2026: Dates and What to Wishlist"
 image: /static/img/og/steam-winter-sale-header.png
 thumbnail: /static/img/steam-winter-sale-header.svg
+card: /static/img/cards/steam-winter-sale-2026-prep.webp
 hero:
   kicker: "Gaming · Steam sale"
   title: ["Steam Winter Sale", "2026: get ready"]
@@ -223,3 +224,5 @@ The lowest tracked prices can include other key stores and bundles, so the Winte
 I took my Steam library from the Web API (`IPlayerService/GetOwnedGames`), sorted it by playtime, and removed games that were already in my last three gaming posts. For the 70 most-played games left, I took the US price and discount from the Steam store API, the Steam Deck rating from Valve's compatibility report, and the lowest tracked price from the [CheapShark API](https://apidocs.cheapshark.com/){: rel="nofollow"}. Then I picked 12 paid games that work on the Deck. All prices were checked on 1 December 2026 and will change.
 
 *Screenshots are from each game's Steam store page.*
+
+*Demo season has changed as well: [Steam Next Fest in February 2027 is cancelled]({% post_url 2026-12-05-steam-next-fest-february-2027-cancelled %}).*

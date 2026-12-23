@@ -10,6 +10,7 @@ redirect_from:
 last_modified_at: 2026-10-21
 seo_title: "Useful Linux CLI Tools: fd, jq, bat, eza, btop"
 thumbnail: /static/img/useful-cli-tools-header.svg
+card: /static/img/cards/useful-cli-tools.webp
 image: /static/img/og/useful-cli-tools-header.png
 ---
 
@@ -147,3 +148,5 @@ HTTPie is a command-line HTTP client. Its goal is to make CLI interaction with w
 ```bash
 sudo apt install httpie
 ```
+
+For newer picks, see the [top 10 trending TUI tools]({% post_url 2026-11-25-trending-tui-tools-november-2026 %}).

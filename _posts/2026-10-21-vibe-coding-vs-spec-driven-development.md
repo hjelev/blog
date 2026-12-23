@@ -5,6 +5,7 @@ categories: [ai, cli]
 description: "Vibe coding vs spec-driven development: two ways of working with AI coding agents, what each is good at, and when to switch between them."
 image: /static/img/og/vibe-vs-spec-header.png
 thumbnail: /static/img/vibe-vs-spec-header.svg
+card: /static/img/cards/vibe-coding-vs-spec-driven-development.webp
 redirect_from:
   - /ai/cli/vibe-coding-vs-spec-driven-development/
 ---
@@ -124,3 +125,5 @@ The "out of scope" section and the acceptance criteria do most of the work. They
 ## Conclusion
 
 Vibe coding and spec-driven development aren't rivals so much as two ends of a dial. Vibe coding is perfect for exploring and for code you'll throw away. Spec-driven development is what keeps AI-written code maintainable once other people, real users, or real money depend on it. Pick the setting based on what's at stake, and don't be afraid to move along the dial as a project grows up.
+
+AI-written code raises licensing questions too: [Asahi Linux moved from MIT to GPL]({% post_url 2026-11-17-asahi-linux-mit-to-gpl-llm-code-laundering %}) after its work was rewritten with LLMs.

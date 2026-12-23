@@ -6,6 +6,7 @@ description: "Android 17 apps time out on 192.168.x.x servers? It's the new ACCE
 seo_title: "Android 17 Can't Reach Local Server? Fix It"
 image: /static/img/og/android-17-local-network-header.png
 thumbnail: /static/img/android-17-local-network-header.svg
+card: /static/img/cards/android-17-local-network-permission-self-hosted.webp
 ---
 
 ![Android 17 versus your homelab: a phone running an app that targets SDK 37 is blocked from reaching a server at 192.168.1.10; the fix is Nearby devices, Allow](/static/img/android-17-local-network-header.svg){: width="1000" height="360"}

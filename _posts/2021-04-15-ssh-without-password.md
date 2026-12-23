@@ -7,6 +7,7 @@ categories: linux
 last_modified_at: 2026-10-21
 image: /static/img/og/ssh-keys-header.png
 thumbnail: /static/img/ssh-keys-header.svg
+card: /static/img/cards/ssh-without-password.webp
 redirect_from:
   - /linux/ssh-without-password/
 ---
@@ -77,3 +78,5 @@ sudo systemctl restart ssh
 ```
 
 Keep your current session open and test from a second terminal before you log out, so a typo can't lock you out.
+
+With SSH sorted, you can also [make Git remember your username and token]({% post_url 2022-04-29-set-git-origin %}), or [mount a Samba share at boot]({% post_url 2022-02-09-mount-sama-share-fstab %}).

@@ -2,10 +2,11 @@
 title: "Reddit Killed RSS: How to Keep Following Subreddits in Your Feed Reader"
 date: 2026-11-28
 categories: [selfhosting]
-description: "Reddit's RSS feeds stopped working in November 2026. What the old .rss URLs return now, why your reader may not warn you, and what still works: RSS-Bridge, Redlib, Lemmy."
+description: "Reddit's RSS feeds stopped working in November 2026. What the old .rss URLs return now, and what still works: RSS-Bridge, Redlib and Lemmy."
 seo_title: "Reddit RSS Feeds Discontinued: What Still Works"
 image: /static/img/og/reddit-rss-shutdown-header.png
 thumbnail: /static/img/reddit-rss-shutdown-header.svg
+card: /static/img/cards/reddit-rss-feeds-discontinued-alternatives.webp
 ---
 
 ![Reddit RSS is gone: /r/selfhosted/.rss now returns 404 with an empty Atom feed](/static/img/reddit-rss-shutdown-header.svg){: width="1000" height="360"}

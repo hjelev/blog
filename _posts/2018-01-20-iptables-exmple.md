@@ -7,6 +7,7 @@ categories: linux
 slug: iptables-example
 image: /static/img/og/iptables-header.png
 thumbnail: /static/img/iptables-header.svg
+card: /static/img/cards/iptables-exmple.webp
 redirect_from:
   - /linux/iptables-exmple/
 ---

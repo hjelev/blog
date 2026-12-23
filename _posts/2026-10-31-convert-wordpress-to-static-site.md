@@ -6,6 +6,7 @@ description: "Turn WordPress into static HTML: export with Simply Static or migr
 seo_title: "WordPress to Static Site: Stop Patching PHP"
 image: /static/img/og/wp-to-static-header.png
 thumbnail: /static/img/wp-to-static-header.svg
+card: /static/img/cards/convert-wordpress-to-static-site.webp
 redirect_from:
   - /linux/selfhosting/convert-wordpress-to-static-site/
 ---

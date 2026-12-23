@@ -3,9 +3,10 @@ title: "Every Vampire Survivors-Style Game I Own, Sorted by How Much I've Played
 date: 2026-12-19
 categories: [gaming, linux]
 description: "The 8 survivors-like games I own, from 23 hours of Vampire Survivors to Bioprototype, with each game's Steam rating, Steam Machine status and lowest-ever price."
-seo_title: "8 Survivors-Like Steam Games Ranked by My Playtime, With Ratings and Prices"
+seo_title: "8 Games Like Vampire Survivors, Ranked by Playtime"
 image: /static/img/og/survivors-like-header.png
 thumbnail: /static/img/survivors-like-header.svg
+card: /static/img/cards/vampire-survivors-like-games-by-playtime.webp
 hero:
   kicker: "Gaming · Survivors-likes"
   title: ["Every Vampire Survivors-", "style game I own"]
@@ -134,3 +135,5 @@ Seven of the eight are Verified, HoloCure is Playable, and none of them needs a 
 They're also a good fit for short sessions: a run takes 10 to 30 minutes, and you always unlock something new for the next one. If you like one of them, you'll probably like the others, and since most cost under $5 you can try them all without spending much. Some of these also appear in my list of [the pixel-art games I've played most]({% post_url 2026-12-15-top-rated-pixel-art-games-by-playtime %}).
 
 *Screenshots are from each game's Steam store page. Playtime is from my Steam library on December 19, 2026, except HoloCure's, which is my own count. Ratings are positive reviews as a share of all reviews in all languages, from SteamSpy's copy of Steam's review counts (Bioprototype from Steam directly, rounded). HoloCure's rating is from SteamSpy too. Lowest and current prices are US prices from IsThereAnyDeal and Steam.*
+
+Want more like these? I also ranked [36 survivors-likes for the Steam Deck and Steam Machine]({% post_url 2026-12-19-survivors-likes-steam-deck-steam-machine-under-10 %}), most of them under $10.

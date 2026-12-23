@@ -10,6 +10,7 @@ redirect_from:
 last_modified_at: 2026-10-21
 image: /static/img/og/bt-rename-header.png
 thumbnail: /static/img/bt-rename-header.svg
+card: /static/img/cards/ubuntu-rename-bluetooth-device.webp
 ---
 
 ![Renaming a paired Bluetooth device from S530 to S530 Blue in Ubuntu](/static/img/bt-rename-header.svg){: width="1000" height="360"}

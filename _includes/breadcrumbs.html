@@ -1,0 +1,8 @@
+{%- comment -%} BreadcrumbList for posts (Home > first category > post) and category pages (Home > category). {%- endcomment -%}
+{%- if page.layout == "post" or page.layout == "posts_by_category" -%}
+{%- if page.layout == "post" %}{% assign crumb = page.categories | first %}{% else %}{% assign crumb = page.categories %}{% endif -%}
+{%- assign crumb_name = site.data.topics[crumb] | default: crumb %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{{ "/" | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":{{ crumb_name | jsonify }},"item":{{ "/category/" | append: crumb | append: "/" | absolute_url | jsonify }}}{% if page.layout == "post" %},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}{% endif %}]}
+</script>
+{%- endif -%}

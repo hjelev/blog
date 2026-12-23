@@ -8,6 +8,7 @@ categories: raspberry-pi
 last_modified_at: 2021-11-17
 image: /static/img/og/multi-room-audio-header.png
 thumbnail: /static/img/multi-room-audio-header.svg
+card: /static/img/cards/multi-room-audio-system-with-rpis.webp
 redirect_from:
   - /raspberry-pi/multi-room-audio-system-with-rpis/
 ---
@@ -180,3 +181,5 @@ The easiest way is to use the web interface located at http://lms_server_ip:9000
  ![Logitec Media Server web interface](/static/img/Logitech-Media-Server-500x366.png){: width="500" height="366"}
 
 You can also use a phone application to play your music. The best I found for android phones is [squeezer](https://play.google.com/store/apps/details?id=uk.org.ngo.squeezer){:target="_blank"}. It automatically discovers my LSM when on the same network and allows me to control most of the functions of the server.
+
+If you also run Squeezelite on a desktop PC, here's how to [stop it from blocking your other audio]({% post_url 2025-10-12-squeezelite-wont-mix-with-user-audio %}).

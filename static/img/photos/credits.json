@@ -334,5 +334,45 @@
   "page": "https://cli.masoko.net/tools/rmpc/",
   "artist": "rmpc project",
   "caption": "rmpc with album art, the queue and the cava visualizer."
+ },
+ "shot-tidemail": {
+  "title": "TideMail project media",
+  "page": "https://cli.masoko.net/tools/tidemail/",
+  "artist": "TideMail project",
+  "caption": "TideMail with its unified inbox and tags."
+ },
+ "shot-matcha": {
+  "title": "Matcha project media",
+  "page": "https://cli.masoko.net/tools/matcha/",
+  "artist": "Matcha project",
+  "caption": "Matcha's split view."
+ },
+ "shot-meli": {
+  "title": "meli project media",
+  "page": "https://cli.masoko.net/tools/meli/",
+  "artist": "meli project",
+  "caption": "meli's compact list, in an older version."
+ },
+ "shot-himalaya": {
+  "title": "Himalaya project media",
+  "page": "https://cli.masoko.net/tools/himalaya/",
+  "artist": "Himalaya project",
+  "caption": "Listing an inbox with Himalaya."
+ },
+ "shot-tmail": {
+  "own": true,
+  "caption": "tmail 1.0.6 with its built-in sample mailbox."
+ },
+ "shot-aerc": {
+  "own": true,
+  "caption": "aerc 0.22.0 with a patch from a demo mailbox, in its Nord style."
+ },
+ "shot-neomutt": {
+  "own": true,
+  "caption": "NeoMutt 20260616 with the same demo mailbox and about 20 lines of config."
+ },
+ "shot-alpine": {
+  "own": true,
+  "caption": "Alpine 2.26 with the demo mailbox, title bar cropped."
  }
 }

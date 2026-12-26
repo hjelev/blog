@@ -228,6 +228,6 @@ If you see empty boxes instead of icons, that's a font problem: [install a Nerd 
 - **Only Spotify:** spotify_player, or ncspot if you want something lighter.
 - **A home server:** rmpc for MPD, lyrtui for Lyrion.
 
-For more terminal tools, see the [best TUI file managers]({% post_url 2026-07-23-best-tui-file-managers-2026 %}), the [trending TUI tools]({% post_url 2026-11-25-trending-tui-tools-november-2026 %}) and all the [terminal music players](https://cli.masoko.net/collections/terminal-music-players/) on The Terminal Index. Its [music category](https://cli.masoko.net/categories/music-audio/) also covers visualizers and other audio tools.
+For more terminal tools, see the [best TUI email clients]({% post_url 2026-12-26-best-tui-email-clients-2026 %}), the [best TUI file managers]({% post_url 2026-07-23-best-tui-file-managers-2026 %}), the [trending TUI tools]({% post_url 2026-11-25-trending-tui-tools-november-2026 %}) and all the [terminal music players](https://cli.masoko.net/collections/terminal-music-players/) on The Terminal Index. Its [music category](https://cli.masoko.net/categories/music-audio/) also covers visualizers and other audio tools.
 
 *Versions, features and install commands checked on December 23, 2026 against each project's README, releases and package pages. I haven't run all ten side by side.*

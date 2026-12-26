@@ -120,4 +120,4 @@ If you're not sure where to start:
 
 Whichever you pick, installing a [Nerd Font]({% post_url 2026-07-23-nerd-fonts-what-why-how-to-install %}) first will make sure icons and status glyphs render correctly instead of showing as boxes.
 
-For more terminal tools, see the [best TUI music players]({% post_url 2026-12-23-best-tui-music-players-2026 %}), the [top 10 trending TUI tools]({% post_url 2026-11-25-trending-tui-tools-november-2026 %}) and the [best `ls` alternatives]({% post_url 2026-07-23-best-ls-alternatives-2026 %}).
+For more terminal tools, see the [best TUI email clients]({% post_url 2026-12-26-best-tui-email-clients-2026 %}), the [best TUI music players]({% post_url 2026-12-23-best-tui-music-players-2026 %}), the [top 10 trending TUI tools]({% post_url 2026-11-25-trending-tui-tools-november-2026 %}) and the [best `ls` alternatives]({% post_url 2026-07-23-best-ls-alternatives-2026 %}).

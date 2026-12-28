@@ -374,5 +374,13 @@
  "shot-alpine": {
   "own": true,
   "caption": "Alpine 2.26 with the demo mailbox, title bar cropped."
+ },
+ "claude-code-alternatives-agents": {
+  "own": true,
+  "caption": "Codex CLI 0.180.0 and OpenCode 2.6.7 on first start."
+ },
+ "shot-codex-start": {
+  "own": true,
+  "caption": "Codex CLI 0.180.0 on first start."
  }
 }
